@@ -4888,6 +4888,191 @@
         "pt": "Radar semanal de ideias de produtos e canais"
       },
       "version": "0.1.0"
+    },
+    {
+      "accent_dark": "#ff4d5e",
+      "accent_light": "#c92a2a",
+      "description": {
+        "de": "Ändern Sie, was in einem Video zu sehen ist, mit Modellen, die auf Ihrem PC laufen: Malen Sie eine Maske oder lassen Sie ein Motiv verfolgen, schreiben Sie, was Sie möchten, und außerhalb der Maske bleibt jedes Pixel das Original. Neu malen, den Bildausschnitt erweitern, entfernte Gesichter schärfen, Sprechern neue Sätze geben und MAGI-2-Clips mit Ihrem Higgsfield-Schlüssel erstellen.",
+        "en": "Change what is inside a video with models that run on your PC: paint a mask or let a subject be tracked, write what you want, and outside the mask every pixel stays the original. Repaint, widen the frame, sharpen distant faces, give a speaker new lines, and make MAGI-2 clips with your Higgsfield key.",
+        "es": "Cambia lo que hay dentro de un vídeo con modelos que se ejecutan en tu PC: pinta una máscara o deja que se siga a un sujeto, escribe lo que quieres, y fuera de la máscara cada píxel sigue siendo el original. Repinta, amplía el encuadre, define caras lejanas, da nuevas frases a quien habla y crea clips MAGI-2 con tu clave de Higgsfield.",
+        "fr": "Changez ce qu'il y a dans une vidéo avec des modèles qui tournent sur votre PC : peignez un masque ou faites suivre un sujet, écrivez ce que vous voulez, et hors du masque chaque pixel reste l'original. Repeindre, élargir le cadre, rendre nets les visages lointains, donner de nouvelles répliques à qui parle et créer des clips MAGI-2 avec votre clé Higgsfield.",
+        "it": "Cambia ciò che c'è dentro un video con modelli che girano sul tuo PC: disegni una maschera o fai seguire un soggetto, scrivi cosa vuoi, e fuori dalla maschera ogni pixel resta quello originale. Ridipingi, allarga l'inquadratura, rendi nitidi i volti lontani, dai nuove battute a chi parla e crea clip MAGI-2 con la tua chiave Higgsfield.",
+        "ja": "PCで動くモデルで動画の中身を変えます。マスクを描くか被写体を追跡させ、望む内容を書くだけで、マスクの外のピクセルはすべて元のままです。描き直し、画角の拡張、遠くの顔の鮮明化、話す人の新しいセリフ、そしてHiggsfieldのキーでMAGI-2クリップの生成もできます。",
+        "pl": "Zmieniaj to, co jest w filmie, modelami działającymi na Twoim PC: namaluj maskę albo pozwól śledzić obiekt, napisz, czego chcesz, a poza maską każdy piksel zostaje oryginalny. Przemaluj, poszerz kadr, wyostrz odległe twarze, daj mówiącemu nowe kwestie i twórz klipy MAGI-2 swoim kluczem Higgsfield.",
+        "pt": "Mude o que há dentro de um vídeo com modelos que rodam no seu PC: pinte uma máscara ou deixe um objeto ser rastreado, escreva o que quer, e fora da máscara cada pixel continua o original. Repinte, amplie o enquadramento, deixe nítidos rostos distantes, dê novas falas a quem fala e crie clipes MAGI-2 com sua chave Higgsfield."
+      },
+      "features": [
+        {
+          "text": {
+            "de": "Malen Sie die Maske mit Pinsel, Rechteck und Ellipse oder setzen Sie ein paar Punkte auf ein Motiv: SAM 3.1 verfolgt es über den ganzen Abschnitt, vor und nach dem markierten Bild.",
+            "en": "Paint the mask with brush, rectangle and ellipse, or put a few points on a subject: SAM 3.1 follows it through the whole stretch, before and after the frame you marked.",
+            "es": "Pinta la máscara con pincel, rectángulo y elipse, o pon unos puntos sobre un sujeto: SAM 3.1 lo sigue en todo el tramo, antes y después del fotograma marcado.",
+            "fr": "Peignez le masque au pinceau, au rectangle ou à l'ellipse, ou placez quelques points sur un sujet : SAM 3.1 le suit sur tout le passage, avant et après l'image marquée.",
+            "it": "Disegni la maschera con pennello, rettangolo ed ellisse, oppure metti qualche punto su un soggetto: SAM 3.1 lo segue per tutto il tratto, prima e dopo il fotogramma che hai segnato.",
+            "ja": "ブラシ、矩形、楕円でマスクを描くか、被写体にいくつか点を置くだけ。SAM 3.1が印を付けたフレームの前後を含め、区間全体で追跡します。",
+            "pl": "Namaluj maskę pędzlem, prostokątem i elipsą albo postaw kilka punktów na obiekcie: SAM 3.1 śledzi go w całym fragmencie, przed i po zaznaczonej klatce.",
+            "pt": "Pinte a máscara com pincel, retângulo e elipse, ou coloque alguns pontos num objeto: o SAM 3.1 o acompanha por todo o trecho, antes e depois do quadro marcado."
+          },
+          "title": {
+            "de": "Maske oder Verfolgung",
+            "en": "Mask it or track it",
+            "es": "Máscara o seguimiento",
+            "fr": "Masque ou suivi",
+            "it": "Maschera o tracciamento",
+            "ja": "マスクか追跡",
+            "pl": "Maska lub śledzenie",
+            "pt": "Máscara ou rastreamento"
+          }
+        },
+        {
+          "text": {
+            "de": "LTX-2.5 erzeugt den Inhalt der Maske in jedem Bild neu oder fügt Ränder um das Bild hinzu, mit einer Naht, die man nicht sieht. Außerhalb der Maske bleibt das Original, Pixel für Pixel.",
+            "en": "LTX-2.5 regenerates what is in the mask for every frame, or adds edges around the picture with a seam you do not see. Outside the mask the original stays, pixel for pixel.",
+            "es": "LTX-2.5 regenera lo que está en la máscara en cada fotograma, o añade bordes alrededor de la imagen con una unión que no se ve. Fuera de la máscara queda el original, píxel a píxel.",
+            "fr": "LTX-2.5 régénère ce qui est dans le masque à chaque image, ou ajoute des bords autour de l'image avec une jointure invisible. Hors du masque, l'original reste, pixel pour pixel.",
+            "it": "LTX-2.5 rigenera ciò che è nella maschera in ogni fotogramma, oppure aggiunge bordi intorno all'immagine con una giunzione che non si vede. Fuori dalla maschera resta l'originale, pixel per pixel.",
+            "ja": "LTX-2.5がマスク内を全フレームで生成し直すか、継ぎ目の見えない形で画像の周囲を広げます。マスクの外は元のまま、ピクセル単位で変わりません。",
+            "pl": "LTX-2.5 generuje od nowa to, co jest w masce, w każdej klatce, albo dodaje krawędzie wokół obrazu z niewidocznym łączeniem. Poza maską zostaje oryginał, piksel w piksel.",
+            "pt": "O LTX-2.5 regenera o que está na máscara em cada quadro, ou acrescenta bordas ao redor da imagem com uma emenda que não se vê. Fora da máscara fica o original, pixel por pixel."
+          },
+          "title": {
+            "de": "Neu malen und erweitern",
+            "en": "Repaint and widen",
+            "es": "Repintar y ampliar",
+            "fr": "Repeindre et élargir",
+            "it": "Ridipingi e allarga",
+            "ja": "描き直しと拡張",
+            "pl": "Przemaluj i poszerz",
+            "pt": "Repintar e ampliar"
+          }
+        },
+        {
+          "text": {
+            "de": "Ein kleines Gesicht wird in voller Modellauflösung neu erzeugt und wieder eingesetzt. Mit neuen Sätzen sagt ein Sprecher andere Worte, mit neu gemachtem Mund und neuer Stimme.",
+            "en": "A small face is re-rendered at the model's full size and pasted back in place. New lines give a speaker other words, with the mouth and the voice redone.",
+            "es": "Una cara pequeña se vuelve a generar a la resolución completa del modelo y se coloca en su sitio. Con frases nuevas, quien habla dice otras palabras, con la boca y la voz rehechas.",
+            "fr": "Un petit visage est refait à la pleine résolution du modèle puis remis en place. Avec de nouvelles répliques, qui parle dit d'autres mots, avec la bouche et la voix refaites.",
+            "it": "Un volto piccolo viene rifatto alla risoluzione piena del modello e rimesso al suo posto. Nuove battute dà a chi parla altre parole, con bocca e voce rifatte.",
+            "ja": "小さな顔をモデルの最大解像度で作り直し、元の位置に戻します。新しいセリフでは、話す人に別の言葉を、口の動きと声ごと与えます。",
+            "pl": "Mała twarz jest generowana w pełnej rozdzielczości modelu i wstawiana z powrotem. Z nowymi kwestiami mówiący wypowiada inne słowa, z nowymi ruchami ust i głosem.",
+            "pt": "Um rosto pequeno é refeito na resolução total do modelo e devolvido ao lugar. Com falas novas, quem fala diz outras palavras, com boca e voz refeitas."
+          },
+          "title": {
+            "de": "Entfernte Gesichter, neue Sätze",
+            "en": "Distant faces, new lines",
+            "es": "Caras lejanas, nuevas frases",
+            "fr": "Visages lointains, nouvelles répliques",
+            "it": "Volti lontani, nuove battute",
+            "ja": "遠くの顔、新しいセリフ",
+            "pl": "Odległe twarze, nowe kwestie",
+            "pt": "Rostos distantes, novas falas"
+          }
+        },
+        {
+          "text": {
+            "de": "ComfyUI und die Modelle werden aus der App in einen Ordner Ihrer Wahl installiert, mit vorher angezeigter Größe: etwa 45 GB, für eine NVIDIA-Karte mit 16 GB. Nichts wird versendet.",
+            "en": "ComfyUI and the models install from the app into a folder you choose, with the size shown first: about 45 GB, for an NVIDIA card with 16 GB. Nothing is sent out.",
+            "es": "ComfyUI y los modelos se instalan desde la app en una carpeta que eliges, mostrando antes el tamaño: unos 45 GB, para una tarjeta NVIDIA de 16 GB. Nada sale de tu PC.",
+            "fr": "ComfyUI et les modèles s'installent depuis l'app dans un dossier de votre choix, la taille affichée d'abord : environ 45 Go, pour une carte NVIDIA de 16 Go. Rien n'est envoyé.",
+            "it": "ComfyUI e i modelli si installano dall'app in una cartella a tua scelta, con la dimensione mostrata prima: circa 45 GB, per una scheda NVIDIA da 16 GB. Niente viene inviato fuori.",
+            "ja": "ComfyUIとモデルはアプリから好きなフォルダーにインストールでき、事前にサイズが表示されます。約45 GB、16 GBのNVIDIAカード向けです。外部には何も送信しません。",
+            "pl": "ComfyUI i modele instalują się z aplikacji w wybranym folderze, z rozmiarem pokazanym wcześniej: około 45 GB, dla karty NVIDIA z 16 GB. Nic nie jest wysyłane.",
+            "pt": "O ComfyUI e os modelos são instalados pelo app numa pasta que você escolhe, com o tamanho mostrado antes: cerca de 45 GB, para uma placa NVIDIA de 16 GB. Nada é enviado."
+          },
+          "title": {
+            "de": "Alles auf Ihrem PC",
+            "en": "Everything on your PC",
+            "es": "Todo en tu PC",
+            "fr": "Tout sur votre PC",
+            "it": "Tutto sul tuo PC",
+            "ja": "すべてPC上で",
+            "pl": "Wszystko na Twoim PC",
+            "pt": "Tudo no seu PC"
+          }
+        },
+        {
+          "text": {
+            "de": "Neue Clips mit Ton, die den Abschnitt fortsetzen, von einem Bild ausgehen oder ihm als Referenz folgen, erstellt von MAGI-2 auf Higgsfield mit Ihrem eigenen Schlüssel. Die Kosten werden vor dem Senden angezeigt.",
+            "en": "New clips with sound that continue the stretch, start from a frame or follow it as reference, made by MAGI-2 on Higgsfield with your own key. The cost is shown before anything is sent.",
+            "es": "Clips nuevos con sonido que continúan el tramo, parten de un fotograma o lo siguen como referencia, hechos por MAGI-2 en Higgsfield con tu propia clave. El coste se muestra antes de enviar nada.",
+            "fr": "De nouveaux clips avec du son qui prolongent le passage, partent d'une image ou le suivent comme référence, faits par MAGI-2 sur Higgsfield avec votre propre clé. Le coût est affiché avant tout envoi.",
+            "it": "Clip nuove con audio che continuano il tratto, partono da un fotogramma o lo seguono come riferimento, fatte da MAGI-2 su Higgsfield con la tua chiave. Il costo è mostrato prima di inviare.",
+            "ja": "区間の続き、1フレームからの生成、区間を参照にした生成など、音声付きの新しいクリップをHiggsfieldのMAGI-2で自分のキーを使って作れます。送信前に費用が表示されます。",
+            "pl": "Nowe klipy z dźwiękiem, które kontynuują fragment, zaczynają się od klatki albo podążają za nim jako odniesienie, tworzone przez MAGI-2 w Higgsfield Twoim kluczem. Koszt jest pokazany przed wysłaniem.",
+            "pt": "Clipes novos com som que continuam o trecho, partem de um quadro ou o seguem como referência, feitos pelo MAGI-2 na Higgsfield com sua própria chave. O custo aparece antes de enviar."
+          },
+          "title": {
+            "de": "MAGI-2 mit Ihrem Schlüssel",
+            "en": "MAGI-2 with your key",
+            "es": "MAGI-2 con tu clave",
+            "fr": "MAGI-2 avec votre clé",
+            "it": "MAGI-2 con la tua chiave",
+            "ja": "自分のキーでMAGI-2",
+            "pl": "MAGI-2 z Twoim kluczem",
+            "pt": "MAGI-2 com sua chave"
+          }
+        },
+        {
+          "text": {
+            "de": "Mit KI bearbeiten auf einem Clip in Rouges-AetherNLE öffnet ihn hier auf seinem Abschnitt; die fertige Bearbeitung geht mit einem Klick zurück ins Projekt und auf die Zeitleiste.",
+            "en": "Edit with AI on a clip in Rouges-AetherNLE opens it here on its stretch; the finished edit goes back into the project and onto the timeline with one click.",
+            "es": "Editar con IA en un clip de Rouges-AetherNLE lo abre aquí en su tramo; la edición terminada vuelve al proyecto y a la línea de tiempo con un clic.",
+            "fr": "Modifier avec l'IA sur un clip de Rouges-AetherNLE l'ouvre ici sur son passage ; la modification finie retourne dans le projet et sur la timeline en un clic.",
+            "it": "Modifica con AI su una clip di Rouges-AetherNLE la apre qui sul suo tratto; la modifica finita torna nel progetto e in timeline con un clic.",
+            "ja": "Rouges-AetherNLEのクリップで「AIで編集」を選ぶと、その区間がここで開きます。仕上がった編集はワンクリックでプロジェクトとタイムラインに戻ります。",
+            "pl": "Edytuj z AI na klipie w Rouges-AetherNLE otwiera go tutaj na jego fragmencie; gotowa edycja wraca do projektu i na oś czasu jednym kliknięciem.",
+            "pt": "Editar com IA num clipe do Rouges-AetherNLE o abre aqui no seu trecho; a edição pronta volta ao projeto e à linha do tempo com um clique."
+          },
+          "title": {
+            "de": "Mit AetherNLE",
+            "en": "With AetherNLE",
+            "es": "Con AetherNLE",
+            "fr": "Avec AetherNLE",
+            "it": "Con AetherNLE",
+            "ja": "AetherNLEと連携",
+            "pl": "Z AetherNLE",
+            "pt": "Com o AetherNLE"
+          }
+        }
+      ],
+      "icon": "aiedit",
+      "id": "aveditor",
+      "name": "AVEditor",
+      "package": {
+        "exe": "RougesAVEditor.exe",
+        "sha256": "a8b161a140a66152996ea5132881f250042e606325932f04ad2e2c7e30627725",
+        "size": 83167524,
+        "url": "https://github.com/rouges78/Rouges-Suite/releases/download/aveditor-v0.1.0/aveditor-0.1.0.zip"
+      },
+      "screenshots": [
+        {
+          "caption": {
+            "de": "Neu malen in einem Science-Fiction-Gang: die Maske über der Lampe und der Prompt, der sie ändert",
+            "en": "Repaint on a sci-fi corridor: the mask over the lamp and the prompt that changes it",
+            "es": "Repintar en un pasillo de ciencia ficción: la máscara sobre la lámpara y el prompt que la cambia",
+            "fr": "Repeindre sur un couloir de science-fiction : le masque sur la lampe et le prompt qui la change",
+            "it": "Ridipingi su un corridoio sci-fi: la maschera sulla lampada e il prompt che la cambia",
+            "ja": "SF風の通路で描き直し：ランプに掛けたマスクと、それを変えるプロンプト",
+            "pl": "Przemalowanie w korytarzu sci-fi: maska na lampie i prompt, który ją zmienia",
+            "pt": "Repintar num corredor de ficção científica: a máscara sobre a lâmpada e o prompt que a muda"
+          },
+          "sha256": "86e568385df323c86671be55ece40ff17a7f08ecbc5fbf18e4196208a52e94c2",
+          "size": 1145579,
+          "url": "https://raw.githubusercontent.com/rouges78/Rouges-Suite/main/assets/screenshots/aveditor-1-86e56838.png"
+        }
+      ],
+      "subtitle": {
+        "de": "Videobearbeitung mit KI, auf Ihrem PC",
+        "en": "AI video editing, on your PC",
+        "es": "Edición de vídeo con IA, en tu PC",
+        "fr": "Montage vidéo avec l'IA, sur votre PC",
+        "it": "Modifica video con l'IA, sul tuo PC",
+        "ja": "PCで動くAI動画編集",
+        "pl": "Edycja wideo z AI, na Twoim PC",
+        "pt": "Edição de vídeo com IA, no seu PC"
+      },
+      "version": "0.1.0"
     }
   ],
   "launcher": {
@@ -4910,5 +5095,5 @@
       "version": "0.1.20"
     }
   ],
-  "serial": 205
+  "serial": 206
 }
