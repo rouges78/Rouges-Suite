@@ -73,6 +73,7 @@ It downloads the same `RougesSetup.exe`, checks its SHA-256 and runs it.
 | <img src="assets/icons/docuextract.svg" width="40" alt=""> | **Rouges-DocuExtract** | Data from Italian identity documents to CSV: reads identity cards, driving licences, passports and health cards from images and PDFs with OCR on your PC, shows the confidence of every field and exports to CSV or to the Alloggiati Web file. |
 | <img src="assets/icons/ccard.svg" width="40" alt=""> | **Rouges-CCard** | Subscriptions and recurring charges: finds your subscriptions in CSV and PDF bank statements, sums them per month and per year, flags price increases and helps you cancel them, with a check on the next statements. All local and encrypted. |
 | <img src="assets/icons/studiomok.svg" width="40" alt=""> | **Rouges-StudioMok** | AI images, 3D models and video on a node canvas: from a prompt or a picture to multi-views, props extracted one per node, 3D models and clips, with your own fal.ai, Google or OpenAI keys or locally with ComfyUI. Every file stays on your PC. |
+| <img src="assets/icons/aveditor.svg" width="40" alt=""> | **Rouges-AVEditor** | AI video editing on your PC: paint a mask or track a subject, then repaint it, widen the frame, sharpen distant faces or give a speaker new lines with LTX-2.5, and outside the mask every pixel stays the original. MAGI-2 clips through Higgsfield with your own key, and Edit with AI from Rouges-AetherNLE. |
 | <img src="assets/icons/gameledger.svg" width="40" alt=""> | **Rouges-GameLedger** | Video game production, in the browser: design docs, assets, roadmap, sprints and bugs linked together, separated by project. |
 
 ## Why a launcher
@@ -83,7 +84,7 @@ It downloads the same `RougesSetup.exe`, checks its SHA-256 and runs it.
 - **Clean.** Apps live in `%LOCALAPPDATA%\Rouges`, with a Start menu shortcut and a normal entry in
   *Settings → Apps → Installed apps*. No admin rights, no services, nothing running in the background.
 - **Safe.** The app catalog is signed and every package is checked (see below).
-- **Yours.** Eight languages (English, Italiano, Español, Français, Deutsch, Português, Polski, 日本語), and 11 themes, high contrast included.
+- **Yours.** English or Italian, and 11 themes, high contrast included.
 
 ## Security
 
