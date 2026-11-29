@@ -83,7 +83,7 @@ It downloads the same `RougesSetup.exe`, checks its SHA-256 and runs it.
 - **Clean.** Apps live in `%LOCALAPPDATA%\Rouges`, with a Start menu shortcut and a normal entry in
   *Settings → Apps → Installed apps*. No admin rights, no services, nothing running in the background.
 - **Safe.** The app catalog is signed and every package is checked (see below).
-- **Yours.** English or Italian, and 11 themes, high contrast included.
+- **Yours.** Eight languages (English, Italiano, Español, Français, Deutsch, Português, Polski, 日本語), and 11 themes, high contrast included.
 
 ## Security
 
