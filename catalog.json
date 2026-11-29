@@ -2814,9 +2814,9 @@
       "name": "TwinFinder",
       "package": {
         "exe": "RougesTwinFinder.exe",
-        "sha256": "224a4f24aa9df6e7228980141b597557e9d40d0ac10bbe9f174dca34d4662678",
-        "size": 2892543,
-        "url": "https://github.com/rouges78/Rouges-Suite/releases/download/twinfinder-v0.2.0/twinfinder-0.2.0.zip"
+        "sha256": "2116e20571f9d530e82d14eea5d8981e922d4410a09a3e7cc4ceb41df1dce256",
+        "size": 2914165,
+        "url": "https://github.com/rouges78/Rouges-Suite/releases/download/twinfinder-v0.2.1/twinfinder-0.2.1.zip"
       },
       "screenshots": [
         {
@@ -2860,7 +2860,7 @@
         "pl": "Zduplikowane pliki i osierocone zasoby",
         "pt": "Arquivos duplicados e assets órfãos"
       },
-      "version": "0.2.0"
+      "version": "0.2.1"
     },
     {
       "accent_dark": "#a9e34b",
@@ -5270,5 +5270,5 @@
       "version": "0.1.20"
     }
   ],
-  "serial": 210
+  "serial": 211
 }
