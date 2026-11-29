@@ -5073,6 +5073,169 @@
         "pt": "Edição de vídeo com IA, no seu PC"
       },
       "version": "0.1.0"
+    },
+    {
+      "accent_dark": "#fcc419",
+      "accent_light": "#b35c00",
+      "description": {
+        "de": "Findet gelöschte Dateien, die noch in der $MFT von NTFS-Laufwerken beschrieben sind, samt Originalordner, zeigt, wie viel von jeder noch intakt ist (auch TRIM bei SSDs), bietet eine Vorschau und stellt sie auf einem anderen Laufwerk wieder her, ohne je auf das untersuchte zu schreiben.",
+        "en": "Finds the deleted files still described in the $MFT of NTFS disks, with their original folder, tells how much of each is still intact (TRIM on SSDs included), previews them and recovers them to another disk, never writing to the one it scans.",
+        "es": "Encuentra los archivos eliminados que aún describe la $MFT de los discos NTFS, con su carpeta original, indica cuánto de cada uno sigue intacto (incluido el TRIM de los SSD), muestra una vista previa y los recupera en otro disco, sin escribir nunca en el que analiza.",
+        "fr": "Trouve les fichiers supprimés encore décrits dans la $MFT des disques NTFS, avec leur dossier d'origine, indique ce qui reste intact de chacun (TRIM des SSD compris), en affiche un aperçu et les récupère sur un autre disque, sans jamais écrire sur celui analysé.",
+        "it": "Trova i file eliminati ancora descritti nella $MFT dei dischi NTFS, con la cartella d'origine, dice quanto di ognuno è ancora intatto (anche il TRIM degli SSD), ne mostra l'anteprima e li recupera su un altro disco, senza mai scrivere su quello analizzato.",
+        "ja": "NTFS ディスクの $MFT にまだ記録されている削除済みファイルを元のフォルダーとともに見つけ、それぞれがどれだけ無傷で残っているか（SSD の TRIM も含めて）を示し、プレビューしたうえで別のディスクに復元します。スキャン中のディスクには一切書き込みません。",
+        "pl": "Znajduje usunięte pliki wciąż opisane w $MFT dysków NTFS, wraz z ich pierwotnym folderem, pokazuje, ile z każdego pozostało nienaruszone (także przy TRIM na dyskach SSD), wyświetla podgląd i odzyskuje je na inny dysk, nigdy nie zapisując na skanowanym.",
+        "pt": "Encontra os arquivos excluídos ainda descritos na $MFT dos discos NTFS, com a pasta de origem, diz quanto de cada um ainda está intacto (incluindo o TRIM dos SSDs), mostra uma prévia e os recupera em outro disco, sem nunca gravar no disco analisado."
+      },
+      "features": [
+        {
+          "text": {
+            "de": "Liest die $MFT auch fragmentiert, repariert jeden Datensatz vor dem Lesen und stellt den Originalordner jeder Datei wieder her, auch in Ordnern, die ebenfalls gelöscht wurden.",
+            "en": "Reads the $MFT even when it is fragmented, repairs each record before reading it and rebuilds the original folder of every file, also inside folders that were deleted too.",
+            "es": "Lee la $MFT aunque esté fragmentada, repara cada registro antes de leerlo y reconstruye la carpeta original de cada archivo, también dentro de carpetas que también se eliminaron.",
+            "fr": "Lit la $MFT même fragmentée, répare chaque enregistrement avant de le lire et reconstruit le dossier d'origine de chaque fichier, y compris dans des dossiers eux aussi supprimés.",
+            "it": "Legge la $MFT anche quando è frammentata, ripara ogni record prima di leggerlo e ricostruisce la cartella d'origine di ogni file, anche dentro cartelle eliminate a loro volta.",
+            "ja": "断片化した $MFT も読み取り、各レコードを読む前に修復して、削除されたフォルダーの中にあるものも含め、各ファイルの元のフォルダーを復元します。",
+            "pl": "Odczytuje $MFT nawet pofragmentowaną, naprawia każdy rekord przed odczytem i odtwarza pierwotny folder każdego pliku, także w folderach, które również usunięto.",
+            "pt": "Lê a $MFT mesmo fragmentada, repara cada registro antes de lê-lo e reconstrói a pasta de origem de cada arquivo, inclusive dentro de pastas que também foram excluídas."
+          },
+          "title": {
+            "de": "Jede Datei, die die $MFT noch beschreibt",
+            "en": "Every file the $MFT still describes",
+            "es": "Todos los archivos que la $MFT aún describe",
+            "fr": "Tous les fichiers encore décrits par la $MFT",
+            "it": "Tutti i file che la $MFT descrive ancora",
+            "ja": "$MFT に残るすべてのファイル",
+            "pl": "Każdy plik wciąż opisany w $MFT",
+            "pt": "Todos os arquivos que a $MFT ainda descreve"
+          }
+        },
+        {
+          "text": {
+            "de": "Die Cluster jeder Datei werden mit der Belegungstabelle des Laufwerks abgeglichen: sehr gut, gut, teilweise oder überschrieben, bevor Sie Zeit in die Wiederherstellung stecken.",
+            "en": "Each file's clusters are checked against the disk's allocation map: excellent, good, partial or overwritten, before you spend time recovering it.",
+            "es": "Los clústeres de cada archivo se comparan con el mapa de asignación del disco: excelente, bueno, parcial o sobrescrito, antes de perder tiempo recuperándolo.",
+            "fr": "Les clusters de chaque fichier sont comparés à la carte d'allocation du disque : excellent, bon, partiel ou écrasé, avant de perdre du temps à le récupérer.",
+            "it": "I cluster di ogni file vengono confrontati con la mappa di allocazione del disco: ottimo, buono, parziale o sovrascritto, prima di perdere tempo a recuperarlo.",
+            "ja": "各ファイルのクラスターをディスクの割り当てマップと照合し、復元に時間をかける前に「最良」「良好」「一部」「上書き済み」を判定します。",
+            "pl": "Klastry każdego pliku są porównywane z mapą alokacji dysku: bardzo dobry, dobry, częściowy lub nadpisany, zanim stracisz czas na jego odzyskiwanie.",
+            "pt": "Os clusters de cada arquivo são comparados com o mapa de alocação do disco: ótimo, bom, parcial ou sobrescrito, antes de você perder tempo recuperando-o."
+          },
+          "title": {
+            "de": "Wie viel noch da ist",
+            "en": "How much is still there",
+            "es": "Cuánto queda de verdad",
+            "fr": "Ce qu'il en reste vraiment",
+            "it": "Quanto ne resta davvero",
+            "ja": "どれだけ残っているか",
+            "pl": "Ile naprawdę zostało",
+            "pt": "Quanto ainda resta"
+          }
+        },
+        {
+          "text": {
+            "de": "Auf einer SSD kann ein freier Cluster schon gelöscht sein. Von jeder Datei werden einige Cluster gelesen, sodass nur scheinbar intakte Dateien als gelöscht markiert werden.",
+            "en": "On an SSD a free cluster may already be wiped. A few clusters of each file are sampled, so files that only look intact are marked as wiped.",
+            "es": "En un SSD, un clúster libre puede estar ya borrado. Se leen algunos clústeres de cada archivo, así los que solo parecen intactos se marcan como borrados.",
+            "fr": "Sur un SSD, un cluster libre peut déjà avoir été effacé. Quelques clusters de chaque fichier sont lus, et ceux qui ne sont intacts qu'en apparence sont signalés comme effacés.",
+            "it": "Su un SSD un cluster libero può essere già stato azzerato. Vengono letti alcuni cluster di ogni file, così quelli che sembrano solo intatti risultano azzerati.",
+            "ja": "SSD では空きクラスターがすでに消去されていることがあります。各ファイルのクラスターをいくつか読み取り、無傷に見えるだけのファイルは消去済みとして表示します。",
+            "pl": "Na dysku SSD wolny klaster mógł już zostać wyczyszczony. Odczytywanych jest kilka klastrów każdego pliku, więc pliki tylko pozornie nienaruszone są oznaczane jako wyczyszczone.",
+            "pt": "Num SSD, um cluster livre pode já ter sido apagado. Alguns clusters de cada arquivo são lidos, e os que só parecem intactos são marcados como apagados."
+          },
+          "title": {
+            "de": "Berücksichtigt TRIM bei SSDs",
+            "en": "Knows about SSD TRIM",
+            "es": "Tiene en cuenta el TRIM de los SSD",
+            "fr": "Tient compte du TRIM des SSD",
+            "it": "Conosce il TRIM degli SSD",
+            "ja": "SSD の TRIM にも対応",
+            "pl": "Uwzględnia TRIM na dyskach SSD",
+            "pt": "Leva em conta o TRIM dos SSDs"
+          }
+        },
+        {
+          "text": {
+            "de": "Fotos, Text oder die ersten Bytes jeder Datei, direkt vom Laufwerk gelesen, mit Filtern nach Zustand, Typ und Name, auch bei Hunderttausenden von Dateien.",
+            "en": "Photos, text or the first bytes of each file, read straight from the disk, with filters by condition, type and name over hundreds of thousands of files.",
+            "es": "Fotos, texto o los primeros bytes de cada archivo, leídos directamente del disco, con filtros por estado, tipo y nombre incluso entre cientos de miles de archivos.",
+            "fr": "Photos, texte ou premiers octets de chaque fichier, lus directement sur le disque, avec des filtres par état, type et nom, même sur des centaines de milliers de fichiers.",
+            "it": "Foto, testo o i primi byte di ogni file, letti direttamente dal disco, con filtri per stato, tipo e nome anche su centinaia di migliaia di file.",
+            "ja": "写真、テキスト、または各ファイルの先頭バイトをディスクから直接読み取って表示。数十万件のファイルでも状態・種類・名前で絞り込めます。",
+            "pl": "Zdjęcia, tekst lub pierwsze bajty każdego pliku, odczytane prosto z dysku, z filtrami według stanu, typu i nazwy nawet wśród setek tysięcy plików.",
+            "pt": "Fotos, texto ou os primeiros bytes de cada arquivo, lidos direto do disco, com filtros por estado, tipo e nome mesmo entre centenas de milhares de arquivos."
+          },
+          "title": {
+            "de": "Vorschau vor der Wiederherstellung",
+            "en": "Preview before recovering",
+            "es": "Vista previa antes de recuperar",
+            "fr": "Aperçu avant la récupération",
+            "it": "Anteprima prima del recupero",
+            "ja": "復元前にプレビュー",
+            "pl": "Podgląd przed odzyskaniem",
+            "pt": "Prévia antes de recuperar"
+          }
+        },
+        {
+          "text": {
+            "de": "Dateien werden nur auf ein anderes Laufwerk wiederhergestellt, mit ihrem Datum und auf Wunsch mit ihren Originalordnern. Nichts wird überschrieben, und unlesbare Sektoren werden mit Nullen gefüllt und gemeldet.",
+            "en": "Files are recovered to another disk only, with their date and, if you want, their original folders. Nothing is overwritten, and unreadable sectors are filled with zeros and reported.",
+            "es": "Los archivos se recuperan solo en otro disco, con su fecha y, si quieres, sus carpetas originales. No se sobrescribe nada, y los sectores ilegibles se rellenan con ceros y se indican.",
+            "fr": "Les fichiers ne sont récupérés que sur un autre disque, avec leur date et, si vous le souhaitez, leurs dossiers d'origine. Rien n'est écrasé, et les secteurs illisibles sont remplis de zéros et signalés.",
+            "it": "I file si recuperano solo su un altro disco, con la loro data e, se vuoi, le cartelle originali. Niente viene sovrascritto, e i settori illeggibili vengono riempiti di zeri e segnalati.",
+            "ja": "ファイルは別のディスクにのみ復元され、日付と、必要なら元のフォルダー構成も保たれます。上書きは一切なく、読み取れないセクターはゼロで埋めて報告します。",
+            "pl": "Pliki są odzyskiwane tylko na inny dysk, z ich datą i, jeśli chcesz, z pierwotnymi folderami. Nic nie jest nadpisywane, a nieczytelne sektory są wypełniane zerami i zgłaszane.",
+            "pt": "Os arquivos são recuperados só em outro disco, com a data e, se quiser, as pastas originais. Nada é sobrescrito, e os setores ilegíveis são preenchidos com zeros e indicados."
+          },
+          "title": {
+            "de": "Schreibt nie auf das untersuchte Laufwerk",
+            "en": "Never writes to the scanned disk",
+            "es": "Nunca escribe en el disco analizado",
+            "fr": "N'écrit jamais sur le disque analysé",
+            "it": "Non scrive mai sul disco analizzato",
+            "ja": "スキャン中のディスクには書き込まない",
+            "pl": "Nigdy nie zapisuje na skanowanym dysku",
+            "pt": "Nunca grava no disco analisado"
+          }
+        }
+      ],
+      "icon": "lifebuoy",
+      "id": "recoveryall",
+      "name": "RecoVeryAll",
+      "package": {
+        "exe": "RougesRecoVeryAll.exe",
+        "sha256": "df41d0f7745ee7fc88d51543e6caeda1ef67e0436c3056c6848fde0e300d22bf",
+        "size": 1992878,
+        "url": "https://github.com/rouges78/Rouges-Suite/releases/download/recoveryall-v0.1.0/recoveryall-0.1.0.zip"
+      },
+      "screenshots": [
+        {
+          "caption": {
+            "de": "Gelöschte Dateien mit Originalordner und Zustand, dazu die Vorschau eines Fotos vor der Wiederherstellung",
+            "en": "Deleted files with their original folder and condition, and the preview of a photo before recovering it",
+            "es": "Archivos eliminados con su carpeta original y su estado, y la vista previa de una foto antes de recuperarla",
+            "fr": "Fichiers supprimés avec leur dossier d'origine et leur état, et l'aperçu d'une photo avant de la récupérer",
+            "it": "File eliminati con la cartella d'origine e lo stato, e l'anteprima di una foto prima di recuperarla",
+            "ja": "削除済みファイルと元のフォルダー・状態の一覧、復元前の写真のプレビュー",
+            "pl": "Usunięte pliki z pierwotnym folderem i stanem oraz podgląd zdjęcia przed jego odzyskaniem",
+            "pt": "Arquivos excluídos com a pasta de origem e o estado, e a prévia de uma foto antes de recuperá-la"
+          },
+          "sha256": "54955f4fcafa851bd396be4b1769628cbd4c8eb0e83f65b5e749ff62d1ff232c",
+          "size": 208999,
+          "url": "https://raw.githubusercontent.com/rouges78/Rouges-Suite/main/assets/screenshots/recoveryall-1-54955f4f.png"
+        }
+      ],
+      "subtitle": {
+        "de": "Wiederherstellung gelöschter Dateien",
+        "en": "Deleted file recovery",
+        "es": "Recuperación de archivos eliminados",
+        "fr": "Récupération de fichiers supprimés",
+        "it": "Recupero dei file eliminati",
+        "ja": "削除したファイルの復元",
+        "pl": "Odzyskiwanie usuniętych plików",
+        "pt": "Recuperação de arquivos excluídos"
+      },
+      "version": "0.1.0"
     }
   ],
   "launcher": {
@@ -5101,5 +5264,5 @@
       "version": "0.1.20"
     }
   ],
-  "serial": 208
+  "serial": 209
 }
