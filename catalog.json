@@ -2273,9 +2273,9 @@
       "name": "ScanLanPc",
       "package": {
         "exe": "RougesScanLanPc.exe",
-        "sha256": "f53f4ceef1a68029b63fa9f51e11666f60e79759455641a8973cd192652a9f56",
-        "size": 4374922,
-        "url": "https://github.com/rouges78/Rouges-Suite/releases/download/scanlan-v0.2.14/scanlan-0.2.14.zip"
+        "sha256": "1e0fed4acf74cd849984000b120dd8f9dff92c880b7bd8bf46c9543caaacebef",
+        "size": 4412502,
+        "url": "https://github.com/rouges78/Rouges-Suite/releases/download/scanlan-v0.2.15/scanlan-0.2.15.zip"
       },
       "screenshots": [
         {
@@ -2304,7 +2304,7 @@
         "pl": "Skaner sieci LAN i diagnostyka komputerów",
         "pt": "Scanner de rede local e diagnóstico de PCs"
       },
-      "version": "0.2.14"
+      "version": "0.2.15"
     },
     {
       "accent_dark": "#a9e34b",
@@ -5101,5 +5101,5 @@
       "version": "0.1.20"
     }
   ],
-  "serial": 207
+  "serial": 208
 }
