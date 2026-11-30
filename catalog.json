@@ -4595,14 +4595,14 @@
         },
         {
           "text": {
-            "de": "Nano Banana, GPT Image, Tripo, Hunyuan3D, Veo und Seedance über fal.ai, Google oder OpenAI mit Ihren eigenen Schlüsseln, gespeichert in der Windows-Anmeldeinformationsverwaltung. Läufe mit mehreren Generierungen fragen vorher nach.",
-            "en": "Nano Banana, GPT Image, Tripo, Hunyuan3D, Veo and Seedance through fal.ai, Google or OpenAI with your own keys, kept in the Windows Credential Manager. Runs of several generations ask first.",
-            "es": "Nano Banana, GPT Image, Tripo, Hunyuan3D, Veo y Seedance a través de fal.ai, Google u OpenAI con tus propias claves, guardadas en el Administrador de credenciales de Windows. Las ejecuciones de varias generaciones piden confirmación antes.",
-            "fr": "Nano Banana, GPT Image, Tripo, Hunyuan3D, Veo et Seedance via fal.ai, Google ou OpenAI avec vos propres clés, conservées dans le Gestionnaire d'identification Windows. Les exécutions de plusieurs générations demandent d'abord confirmation.",
-            "it": "Nano Banana, GPT Image, Tripo, Hunyuan3D, Veo e Seedance tramite fal.ai, Google o OpenAI con le tue chiavi, custodite nel Gestore credenziali di Windows. Le esecuzioni con più generazioni chiedono prima.",
-            "ja": "Nano Banana、GPT Image、Tripo、Hunyuan3D、Veo、Seedance を、Windows 資格情報マネージャーに保存した自分のキーで fal.ai、Google、OpenAI 経由で利用。複数生成する実行は事前に確認を求めます。",
-            "pl": "Nano Banana, GPT Image, Tripo, Hunyuan3D, Veo i Seedance przez fal.ai, Google lub OpenAI z własnymi kluczami, przechowywanymi w Menedżerze poświadczeń systemu Windows. Przebiegi z kilkoma generacjami najpierw pytają.",
-            "pt": "Nano Banana, GPT Image, Tripo, Hunyuan3D, Veo e Seedance via fal.ai, Google ou OpenAI com as suas próprias chaves, guardadas no Gerenciador de Credenciais do Windows. Execuções de várias gerações pedem confirmação antes."
+            "de": "Nano Banana, GPT Image, Tripo, Hunyuan3D, Meshy, Veo und Seedance über fal.ai, Google oder OpenAI mit Ihren eigenen Schlüsseln, gespeichert in der Windows-Anmeldeinformationsverwaltung und mit einem kostenlosen Aufruf geprüft. Jeder Lauf zeigt vorher seine Kosten, und eine Ausgabengrenze pro Sitzung fragt, bevor sie überschritten wird.",
+            "en": "Nano Banana, GPT Image, Tripo, Hunyuan3D, Meshy, Veo and Seedance through fal.ai, Google or OpenAI with your own keys, kept in the Windows Credential Manager and checked with a free call. Every run shows its cost first, and a spending cap per session asks before going over it.",
+            "es": "Nano Banana, GPT Image, Tripo, Hunyuan3D, Meshy, Veo y Seedance a través de fal.ai, Google u OpenAI con tus propias claves, guardadas en el Administrador de credenciales de Windows y comprobadas con una llamada gratuita. Cada ejecución muestra antes su coste, y un tope de gasto por sesión pregunta antes de superarlo.",
+            "fr": "Nano Banana, GPT Image, Tripo, Hunyuan3D, Meshy, Veo et Seedance via fal.ai, Google ou OpenAI avec vos propres clés, conservées dans le Gestionnaire d'identification Windows et vérifiées par un appel gratuit. Chaque exécution affiche d'abord son coût, et un plafond de dépense par session demande avant de le dépasser.",
+            "it": "Nano Banana, GPT Image, Tripo, Hunyuan3D, Meshy, Veo e Seedance tramite fal.ai, Google o OpenAI con le tue chiavi, custodite nel Gestore credenziali di Windows e verificate con una chiamata gratuita. Ogni esecuzione mostra prima quanto costa, e un tetto di spesa per sessione chiede prima di superarlo.",
+            "ja": "Nano Banana、GPT Image、Tripo、Hunyuan3D、Meshy、Veo、Seedance を、自分のキーで fal.ai、Google、OpenAI 経由で利用。キーは Windows 資格情報マネージャーに保存され、無料の呼び出しで確認できます。実行前に費用を表示し、セッションごとの上限を超える前に確認します。",
+            "pl": "Nano Banana, GPT Image, Tripo, Hunyuan3D, Meshy, Veo i Seedance przez fal.ai, Google lub OpenAI z własnymi kluczami, przechowywanymi w Menedżerze poświadczeń systemu Windows i sprawdzanymi bezpłatnym wywołaniem. Każde uruchomienie najpierw pokazuje koszt, a limit wydatków na sesję pyta przed jego przekroczeniem.",
+            "pt": "Nano Banana, GPT Image, Tripo, Hunyuan3D, Meshy, Veo e Seedance via fal.ai, Google ou OpenAI com as suas próprias chaves, guardadas no Gerenciador de Credenciais do Windows e verificadas com uma chamada gratuita. Cada execução mostra antes o custo, e um teto de gastos por sessão pergunta antes de ultrapassá-lo."
           },
           "title": {
             "de": "Ihre Schlüssel, kein Abo",
@@ -4661,14 +4661,14 @@
         },
         {
           "text": {
-            "de": "Jedes Ergebnis wird im Projektordner gespeichert. 3D-Viewer mit Textur, Clay, Normalen und Drahtgitter; Export als GLB, OBJ, STL oder FBX; Riggen und Animieren in ActionForge mit einem Klick. Im Demomodus lässt sich alles kostenlos ausprobieren.",
-            "en": "Every result is saved in the project folder. 3D viewer with texture, clay, normals and wireframe; export to GLB, OBJ, STL or FBX; rig and animate in ActionForge with one click. Demo mode tries everything for free.",
-            "es": "Cada resultado se guarda en la carpeta del proyecto. Visor 3D con textura, arcilla, normales y wireframe; exportación a GLB, OBJ, STL o FBX; rig y animación en ActionForge con un clic. El modo demo lo prueba todo gratis.",
-            "fr": "Chaque résultat est enregistré dans le dossier du projet. Visionneuse 3D avec texture, argile, normales et filaire ; export en GLB, OBJ, STL ou FBX ; rigging et animation dans ActionForge en un clic. Le mode démo permet de tout essayer gratuitement.",
-            "it": "Ogni risultato è salvato nella cartella del progetto. Visore 3D con texture, argilla, normali e wireframe; export in GLB, OBJ, STL o FBX; rig e animazioni in ActionForge con un clic. La modalità demo prova tutto gratis.",
-            "ja": "結果はすべてプロジェクト フォルダーに保存。テクスチャ、クレイ、法線、ワイヤーフレーム表示の 3D ビューアー。GLB、OBJ、STL、FBX に書き出し、ワンクリックで ActionForge でリグとアニメーション。デモ モードですべての機能を無料で試せます。",
-            "pl": "Każdy wynik jest zapisywany w folderze projektu. Przeglądarka 3D z teksturą, glinką, normalnymi i siatką; eksport do GLB, OBJ, STL lub FBX; rig i animacja w ActionForge jednym kliknięciem. Tryb demo pozwala wypróbować wszystko za darmo.",
-            "pt": "Cada resultado é salvo na pasta do projeto. Visualizador 3D com textura, argila, normais e wireframe; exportação para GLB, OBJ, STL ou FBX; rig e animação no ActionForge com um clique. O modo demo experimenta tudo de graça."
+            "de": "Jedes Ergebnis wird im Projektordner gespeichert, und ein bereits bezahltes Ergebnis geht nie verloren: Scheitert ein Download oder schließt sich die App, holt Erneut versuchen es kostenlos. 3D-Viewer mit Textur, Clay, Normalen und Drahtgitter; Export als GLB, OBJ, STL oder FBX. Im Demomodus lässt sich alles kostenlos ausprobieren.",
+            "en": "Every result is saved in the project folder, and a result already paid for is never lost: if a download fails or the app closes, Retry fetches it again for free. 3D viewer with texture, clay, normals and wireframe; export to GLB, OBJ, STL or FBX. Demo mode tries everything for free.",
+            "es": "Cada resultado se guarda en la carpeta del proyecto, y un resultado ya pagado nunca se pierde: si una descarga falla o la app se cierra, Reintentar lo recupera gratis. Visor 3D con textura, arcilla, normales y wireframe; exportación a GLB, OBJ, STL o FBX. El modo demo lo prueba todo gratis.",
+            "fr": "Chaque résultat est enregistré dans le dossier du projet, et un résultat déjà payé n'est jamais perdu : si un téléchargement échoue ou si l'app se ferme, Réessayer le récupère gratuitement. Visionneuse 3D avec texture, argile, normales et filaire ; export en GLB, OBJ, STL ou FBX. Le mode démo permet de tout essayer gratuitement.",
+            "it": "Ogni risultato è salvato nella cartella del progetto, e un risultato già pagato non va mai perso: se un download non riesce o l'app si chiude, Riprova lo recupera gratis. Visore 3D con texture, argilla, normali e wireframe; export in GLB, OBJ, STL o FBX. La modalità demo prova tutto gratis.",
+            "ja": "結果はすべてプロジェクト フォルダーに保存。支払い済みの結果は失われません。ダウンロードに失敗したりアプリが閉じたりしても、「再試行」で無料で取り戻せます。テクスチャ、クレイ、法線、ワイヤーフレーム表示の 3D ビューアー。GLB、OBJ、STL、FBX に書き出し。デモ モードですべての機能を無料で試せます。",
+            "pl": "Każdy wynik jest zapisywany w folderze projektu, a opłacony wynik nigdy nie przepada: jeśli pobieranie się nie uda lub aplikacja się zamknie, Ponów odzyska go za darmo. Przeglądarka 3D z teksturą, glinką, normalnymi i siatką; eksport do GLB, OBJ, STL lub FBX. Tryb demo pozwala wypróbować wszystko za darmo.",
+            "pt": "Cada resultado é salvo na pasta do projeto, e um resultado já pago nunca se perde: se um download falhar ou o app fechar, Tentar de novo o recupera de graça. Visualizador 3D com textura, argila, normais e wireframe; exportação para GLB, OBJ, STL ou FBX. O modo demo experimenta tudo de graça."
           },
           "title": {
             "de": "Dateien auf Ihrem PC",
@@ -4694,18 +4694,18 @@
       "screenshots": [
         {
           "caption": {
-            "de": "Der Kleidungs-Workflow im Demomodus: angezogene Figur, ein Knoten pro Kleidungsstück und ein 3D-Modell für jedes",
-            "en": "The clothing workflow in demo mode: dressed character, one node per garment and a 3D model for each",
-            "es": "El flujo de ropa en modo demo: personaje vestido, un nodo por prenda y un modelo 3D para cada una",
-            "fr": "Le workflow vêtements en mode démo : personnage habillé, un nœud par vêtement et un modèle 3D pour chacun",
-            "it": "Il flusso dei vestiti in modalità demo: personaggio vestito, un nodo per capo e un modello 3D per ognuno",
-            "ja": "デモ モードの衣装ワークフロー: 服を着たキャラクター、衣服ごとに 1 ノード、それぞれの 3D モデル",
-            "pl": "Workflow ubrań w trybie demo: ubrana postać, jeden węzeł na część garderoby i model 3D dla każdej",
-            "pt": "O workflow de roupas no modo demo: personagem vestido, um nó por peça e um modelo 3D para cada"
+            "de": "Der Workflow für eine animierte Spielfigur im Demomodus: Hintergrund entfernt, Low-Poly-3D-Modell, dann Skelett und Animationen",
+            "en": "The animated game character workflow in demo mode: background removed, low-poly 3D model, then skeleton and animations",
+            "es": "El flujo del personaje animado para un juego en modo demo: fondo eliminado, modelo 3D low-poly y luego esqueleto y animaciones",
+            "fr": "Le workflow du personnage animé pour un jeu en mode démo : arrière-plan supprimé, modèle 3D low-poly, puis squelette et animations",
+            "it": "Il flusso del personaggio animato per un gioco in modalità demo: sfondo rimosso, modello 3D low-poly, poi scheletro e animazioni",
+            "ja": "デモ モードのゲーム用アニメーション キャラクター ワークフロー: 背景を除去し、ローポリ 3D モデル、そしてスケルトンとアニメーション",
+            "pl": "Workflow animowanej postaci do gry w trybie demo: usunięte tło, model 3D low-poly, potem szkielet i animacje",
+            "pt": "O workflow do personagem animado para um jogo no modo demo: fundo removido, modelo 3D low-poly e depois esqueleto e animações"
           },
-          "sha256": "b43c95e16594202665c32b27e18e8e6cb79e90a0e289aad5f46d21d2eb1bea48",
-          "size": 579470,
-          "url": "https://raw.githubusercontent.com/rouges78/Rouges-Suite/main/assets/screenshots/studiomok-1-b43c95e1.png"
+          "sha256": "276da405cbd31034e877a18ff65346885f5c1a56e7ed1cf29876cf2e581b4765",
+          "size": 265278,
+          "url": "https://raw.githubusercontent.com/rouges78/Rouges-Suite/main/assets/screenshots/studiomok-1-276da405.png"
         }
       ],
       "subtitle": {
@@ -5270,5 +5270,5 @@
       "version": "0.1.20"
     }
   ],
-  "serial": 216
+  "serial": 217
 }
