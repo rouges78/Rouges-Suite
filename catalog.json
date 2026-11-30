@@ -3199,9 +3199,9 @@
       "name": "Snap",
       "package": {
         "exe": "RougesSnap.exe",
-        "sha256": "2f93a4f8919ba199ea69a195b7231760b0a3c67163a6aaf352f5ea63a95e3b1b",
-        "size": 7608784,
-        "url": "https://github.com/rouges78/Rouges-Suite/releases/download/snap-v0.4.0/snap-0.4.0.zip"
+        "sha256": "c136d9550c28107e55142eb919125358e09c2d3bd401778602b63f10c63b08f5",
+        "size": 7854207,
+        "url": "https://github.com/rouges78/Rouges-Suite/releases/download/snap-v0.4.2/snap-0.4.2.zip"
       },
       "screenshots": [
         {
@@ -3230,7 +3230,7 @@
         "pl": "Zrzuty ekranu, adnotacje i nagrywanie",
         "pt": "Capturas de tela, anotações e gravação"
       },
-      "version": "0.4.0"
+      "version": "0.4.2"
     },
     {
       "accent_dark": "#f06bd0",
@@ -5270,5 +5270,5 @@
       "version": "0.1.20"
     }
   ],
-  "serial": 214
+  "serial": 215
 }
