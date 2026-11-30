@@ -4687,9 +4687,9 @@
       "name": "StudioMok",
       "package": {
         "exe": "RougesStudioMok.exe",
-        "sha256": "0da597603e6519aaf49aa5f9ce5e7796a475fd289799c6caf8a3147ea6a61d2a",
-        "size": 3943930,
-        "url": "https://github.com/rouges78/Rouges-Suite/releases/download/studiomok-v0.1.2/studiomok-0.1.2.zip"
+        "sha256": "62b3d0abca70ebda8e7f06dcca3dac55ad67a275aabc6cb7fba8782e3f734e6d",
+        "size": 4024364,
+        "url": "https://github.com/rouges78/Rouges-Suite/releases/download/studiomok-v0.1.3/studiomok-0.1.3.zip"
       },
       "screenshots": [
         {
@@ -4718,7 +4718,7 @@
         "pl": "Obrazy, modele 3D i wideo z AI na kanwie węzłów",
         "pt": "Imagens, modelos 3D e vídeo com IA, em um canvas de nós"
       },
-      "version": "0.1.2"
+      "version": "0.1.3"
     },
     {
       "accent_dark": "#8ce99a",
@@ -5270,5 +5270,5 @@
       "version": "0.1.20"
     }
   ],
-  "serial": 215
+  "serial": 216
 }
