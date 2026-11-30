@@ -5204,9 +5204,9 @@
       "name": "RecoVeryAll",
       "package": {
         "exe": "RougesRecoVeryAll.exe",
-        "sha256": "df41d0f7745ee7fc88d51543e6caeda1ef67e0436c3056c6848fde0e300d22bf",
-        "size": 1992878,
-        "url": "https://github.com/rouges78/Rouges-Suite/releases/download/recoveryall-v0.1.0/recoveryall-0.1.0.zip"
+        "sha256": "088c9471d3623ffc4dd1acc80ef2b7283ae10d6fcb3df7aae29c97e1a75efb68",
+        "size": 2091952,
+        "url": "https://github.com/rouges78/Rouges-Suite/releases/download/recoveryall-v0.1.1/recoveryall-0.1.1.zip"
       },
       "screenshots": [
         {
@@ -5235,7 +5235,7 @@
         "pl": "Odzyskiwanie usuniętych plików",
         "pt": "Recuperação de arquivos excluídos"
       },
-      "version": "0.1.0"
+      "version": "0.1.1"
     }
   ],
   "launcher": {
@@ -5270,5 +5270,5 @@
       "version": "0.1.20"
     }
   ],
-  "serial": 211
+  "serial": 212
 }
