@@ -4872,9 +4872,9 @@
       "name": "Market",
       "package": {
         "exe": "RougesMarket.exe",
-        "sha256": "ff4a013d33f0a8a9297139d4d3d40d48dff0ee8f7b163771fc1868809715c5f8",
-        "size": 3911667,
-        "url": "https://github.com/rouges78/Rouges-Suite/releases/download/market-v0.1.0/market-0.1.0.zip"
+        "sha256": "f619aef12411ef1a6049428078d4988dc4f9074998121b3a3b8590f172eb69b3",
+        "size": 4127063,
+        "url": "https://github.com/rouges78/Rouges-Suite/releases/download/market-v0.1.1/market-0.1.1.zip"
       },
       "screenshots": [],
       "subtitle": {
@@ -4887,7 +4887,7 @@
         "pl": "Cotygodniowy radar pomysłów na produkty i kanały",
         "pt": "Radar semanal de ideias de produtos e canais"
       },
-      "version": "0.1.0"
+      "version": "0.1.1"
     },
     {
       "accent_dark": "#ff4d5e",
@@ -5270,5 +5270,5 @@
       "version": "0.1.20"
     }
   ],
-  "serial": 212
+  "serial": 213
 }
