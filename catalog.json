@@ -5236,6 +5236,147 @@
         "pt": "Recuperação de arquivos excluídos"
       },
       "version": "0.1.1"
+    },
+    {
+      "accent_dark": "#ff3b4a",
+      "accent_light": "#d0182c",
+      "description": {
+        "de": "Motion Capture aus einem einzigen Video ist unterwegs. Schon jetzt öffnet die App BVH- und SMPL-X-/SMPL-H-Bewegungen, zeigt sie in 3D neben dem Video, verhindert rutschende Füße und Hände und exportiert als BVH oder GLB für Blender und Unreal Engine, auch auf Ihr eigenes Rig retargetet.",
+        "en": "Motion capture from a single video is on its way. Today it opens BVH and SMPL-X / SMPL-H motions, shows them in 3D next to the video, stops feet and hands from sliding, and exports to BVH or GLB for Blender and Unreal Engine, also retargeted onto your own rig.",
+        "es": "La captura de movimiento desde un solo vídeo está en camino. Hoy abre movimientos BVH y SMPL-X / SMPL-H, los muestra en 3D junto al vídeo, evita que pies y manos se deslicen y exporta a BVH o GLB para Blender y Unreal Engine, también retargeteados a tu propio rig.",
+        "fr": "La capture de mouvement à partir d'une seule vidéo arrive bientôt. Aujourd'hui, elle ouvre des mouvements BVH et SMPL-X / SMPL-H, les affiche en 3D à côté de la vidéo, empêche les pieds et les mains de glisser et exporte en BVH ou GLB pour Blender et Unreal Engine, y compris reciblés sur votre propre rig.",
+        "it": "Il motion capture da un solo video è in arrivo. Oggi apre movimenti BVH e SMPL-X / SMPL-H, li mostra in 3D accanto al video, ferma lo scivolamento di piedi e mani ed esporta in BVH o GLB per Blender e Unreal Engine, anche retargettati sul tuo rig.",
+        "ja": "1 本の動画からのモーションキャプチャは開発中です。現在は BVH と SMPL-X / SMPL-H のモーションを開き、動画の横に 3D で表示し、足と手の滑りを止めて、Blender と Unreal Engine 向けに BVH または GLB で書き出せます。自分のリグへのリターゲットにも対応しています。",
+        "pl": "Motion capture z jednego wideo jest w drodze. Już teraz otwiera ruchy BVH i SMPL-X / SMPL-H, pokazuje je w 3D obok wideo, zatrzymuje ślizganie się stóp i dłoni oraz eksportuje do BVH lub GLB dla Blendera i Unreal Engine, także z retargetingiem na Twój własny rig.",
+        "pt": "A captura de movimento a partir de um único vídeo está a caminho. Hoje abre movimentos BVH e SMPL-X / SMPL-H, mostra-os em 3D ao lado do vídeo, impede que pés e mãos deslizem e exporta para BVH ou GLB para Blender e Unreal Engine, também retargetizados para o seu próprio rig."
+      },
+      "features": [
+        {
+          "text": {
+            "de": "Kontakte von Füßen und Händen werden automatisch erkannt und lassen sich auf der Zeitleiste zeichnen oder korrigieren; die Gliedmaßen werden per IK oder mit NVIDIAs Kimodo-Methode korrigiert, die die Korrektur in die übrige Bewegung einbettet.",
+            "en": "Contacts of feet and hands are found on their own and can be drawn or fixed on the timeline; the limbs are corrected with IK or with NVIDIA's Kimodo method, which blends the fix into the rest of the motion.",
+            "es": "Los contactos de pies y manos se detectan solos y se pueden dibujar o corregir en la línea de tiempo; las extremidades se corrigen con IK o con el método Kimodo de NVIDIA, que integra la corrección en el resto del movimiento.",
+            "fr": "Les contacts des pieds et des mains sont détectés seuls et peuvent être tracés ou corrigés sur la timeline ; les membres sont corrigés par IK ou avec la méthode Kimodo de NVIDIA, qui raccorde la correction au reste du mouvement.",
+            "it": "I contatti di piedi e mani vengono trovati da soli e si possono tracciare o correggere sulla timeline; gli arti vengono corretti con l'IK o con il metodo Kimodo di NVIDIA, che raccorda la correzione al resto del movimento.",
+            "ja": "足と手の接地は自動で検出され、タイムライン上で描いたり修正したりできます。手足は IK、または修正を動き全体になじませる NVIDIA の Kimodo 方式で補正されます。",
+            "pl": "Kontakty stóp i dłoni są wykrywane automatycznie i można je rysować lub poprawiać na osi czasu; kończyny są korygowane przez IK lub metodą Kimodo firmy NVIDIA, która wtapia poprawkę w resztę ruchu.",
+            "pt": "Os contatos de pés e mãos são detectados sozinhos e podem ser desenhados ou corrigidos na linha do tempo; os membros são corrigidos com IK ou com o método Kimodo da NVIDIA, que integra a correção ao resto do movimento."
+          },
+          "title": {
+            "de": "Füße, die am Boden bleiben",
+            "en": "Feet that stay on the ground",
+            "es": "Pies que se quedan en el suelo",
+            "fr": "Des pieds qui restent au sol",
+            "it": "Piedi che restano a terra",
+            "ja": "地面から離れない足",
+            "pl": "Stopy, które zostają na ziemi",
+            "pt": "Pés que ficam no chão"
+          }
+        },
+        {
+          "text": {
+            "de": "Export als BVH oder GLB mit Skelett und Animation. Über die Befehlszeile werden Bewegungen auf UE5-Manny- und -Quinn-, MetaHuman- oder Mixamo-Rigs retargetet, mit bearbeitbaren Profilen.",
+            "en": "Export to BVH or GLB with skeleton and animation. From the command line, motions are retargeted onto UE5 Manny and Quinn, MetaHuman or Mixamo rigs, with profiles you can edit.",
+            "es": "Exporta a BVH o GLB con esqueleto y animación. Desde la línea de comandos, los movimientos se retargetean a rigs UE5 Manny y Quinn, MetaHuman o Mixamo, con perfiles editables.",
+            "fr": "Export en BVH ou en GLB avec squelette et animation. En ligne de commande, les mouvements sont reciblés sur les rigs UE5 Manny et Quinn, MetaHuman ou Mixamo, avec des profils modifiables.",
+            "it": "Esporta in BVH o in GLB con scheletro e animazione. Da riga di comando i movimenti si retargettano sui rig UE5 Manny e Quinn, MetaHuman o Mixamo, con profili modificabili.",
+            "ja": "スケルトンとアニメーション付きで BVH または GLB に書き出し。コマンドラインから、編集可能なプロファイルで UE5 の Manny・Quinn、MetaHuman、Mixamo のリグにリターゲットできます。",
+            "pl": "Eksport do BVH lub GLB ze szkieletem i animacją. Z wiersza poleceń ruchy są przenoszone na rigi UE5 Manny i Quinn, MetaHuman lub Mixamo, z edytowalnymi profilami.",
+            "pt": "Exporta para BVH ou GLB com esqueleto e animação. Pela linha de comando, os movimentos são retargetizados para rigs UE5 Manny e Quinn, MetaHuman ou Mixamo, com perfis editáveis."
+          },
+          "title": {
+            "de": "Auf Ihr eigenes Rig",
+            "en": "Onto your own rig",
+            "es": "En tu propio rig",
+            "fr": "Sur votre propre rig",
+            "it": "Sul tuo rig",
+            "ja": "自分のリグへ",
+            "pl": "Na Twój własny rig",
+            "pt": "No seu próprio rig"
+          }
+        },
+        {
+          "text": {
+            "de": "Auch lange 1080p-Videos Bild für Bild durchgehen, synchron mit dem 3D-Viewport und der Zeitleiste. FFmpeg ist enthalten.",
+            "en": "Scrub even long 1080p videos frame by frame, in sync with the 3D viewport and the timeline. FFmpeg is included.",
+            "es": "Recorre fotograma a fotograma incluso vídeos largos en 1080p, sincronizados con el visor 3D y la línea de tiempo. FFmpeg viene incluido.",
+            "fr": "Parcourez image par image même de longues vidéos 1080p, synchronisées avec la vue 3D et la timeline. FFmpeg est inclus.",
+            "it": "Scorri frame per frame anche video lunghi a 1080p, sincronizzati con il viewport 3D e la timeline. FFmpeg è incluso.",
+            "ja": "長い 1080p 動画もコマ送りで確認でき、3D ビューポートとタイムラインに同期します。FFmpeg を同梱しています。",
+            "pl": "Przeglądaj klatka po klatce nawet długie filmy 1080p, zsynchronizowane z widokiem 3D i osią czasu. FFmpeg jest dołączony.",
+            "pt": "Percorra quadro a quadro até vídeos longos em 1080p, sincronizados com o visor 3D e a linha do tempo. O FFmpeg vem incluído."
+          },
+          "title": {
+            "de": "Video und Bewegung nebeneinander",
+            "en": "Video and motion side by side",
+            "es": "Vídeo y movimiento lado a lado",
+            "fr": "Vidéo et mouvement côte à côte",
+            "it": "Video e movimento affiancati",
+            "ja": "動画とモーションを並べて",
+            "pl": "Wideo i ruch obok siebie",
+            "pt": "Vídeo e movimento lado a lado"
+          }
+        },
+        {
+          "text": {
+            "de": "Körper, Hände und Gesicht aus einer einzigen Kamera mit den neuesten Forschungsmodellen, ausgeführt auf Ihrer Grafikkarte mit Gewichten, die Sie selbst herunterladen. Noch nicht verfügbar.",
+            "en": "Body, hands and face from a single camera with the latest research models, run on your graphics card with weights you download yourself. Not available yet.",
+            "es": "Cuerpo, manos y cara desde una sola cámara con los modelos de investigación más recientes, ejecutados en tu tarjeta gráfica con pesos que descargas tú. Aún no disponible.",
+            "fr": "Corps, mains et visage à partir d'une seule caméra avec les modèles de recherche les plus récents, exécutés sur votre carte graphique avec des poids que vous téléchargez vous-même. Pas encore disponible.",
+            "it": "Corpo, mani e viso da una sola telecamera con i modelli di ricerca più recenti, eseguiti sulla tua scheda grafica con pesi che scarichi tu. Non ancora disponibile.",
+            "ja": "最新の研究モデルで 1 台のカメラから体・手・顔を推定し、自分でダウンロードした重みでグラフィックカード上で実行します。まだ利用できません。",
+            "pl": "Ciało, dłonie i twarz z jednej kamery dzięki najnowszym modelom badawczym, uruchamianym na Twojej karcie graficznej z wagami pobieranymi samodzielnie. Jeszcze niedostępne.",
+            "pt": "Corpo, mãos e rosto a partir de uma única câmera com os modelos de pesquisa mais recentes, executados na sua placa de vídeo com pesos que você mesmo baixa. Ainda não disponível."
+          },
+          "title": {
+            "de": "Motion Capture aus Video, in Entwicklung",
+            "en": "Motion capture from video, in development",
+            "es": "Captura de movimiento desde vídeo, en desarrollo",
+            "fr": "Capture de mouvement depuis la vidéo, en développement",
+            "it": "Motion capture da video, in sviluppo",
+            "ja": "動画からのモーションキャプチャ（開発中）",
+            "pl": "Motion capture z wideo, w przygotowaniu",
+            "pt": "Captura de movimento a partir de vídeo, em desenvolvimento"
+          }
+        }
+      ],
+      "icon": "mocap",
+      "id": "mocap",
+      "name": "MoCap",
+      "package": {
+        "exe": "RougesMoCap.exe",
+        "sha256": "f9e6222edf99fcc7d9973f16beb69e6b907430b5222f632aecffaff4be825f58",
+        "size": 86927673,
+        "url": "https://github.com/rouges78/Rouges-Suite/releases/download/mocap-v0.1.0/mocap-0.1.0.zip"
+      },
+      "screenshots": [
+        {
+          "caption": {
+            "de": "Ein Gang im 3D-Viewport, der linke Fuß von der Kontaktsperre festgehalten, die Fußkontakte auf der Zeitleiste",
+            "en": "A walk in the 3D viewport, with the left foot held still by the contact lock and the foot contacts on the timeline",
+            "es": "Una caminata en el visor 3D, con el pie izquierdo inmovilizado por el bloqueo de contactos y los contactos de los pies en la línea de tiempo",
+            "fr": "Une marche dans la vue 3D, avec le pied gauche maintenu immobile par le verrouillage des contacts et les contacts des pieds sur la timeline",
+            "it": "Una camminata nel viewport 3D, con il piede sinistro tenuto fermo dal blocco dei contatti e i contatti dei piedi sulla timeline",
+            "ja": "3D ビューポートの歩行。左足は接地ロックで固定され、足の接地はタイムラインに表示",
+            "pl": "Chód w widoku 3D: lewa stopa unieruchomiona przez blokadę kontaktu, kontakty stóp na osi czasu",
+            "pt": "Uma caminhada no visor 3D, com o pé esquerdo imobilizado pelo bloqueio de contatos e os contatos dos pés na linha do tempo"
+          },
+          "sha256": "3738af8cdd6c07850f6dbbb115b61244b1ca2d2eb611cdd1ad17ff268ba83cc9",
+          "size": 287717,
+          "url": "https://raw.githubusercontent.com/rouges78/Rouges-Suite/main/assets/screenshots/mocap-1-3738af8c.png"
+        }
+      ],
+      "subtitle": {
+        "de": "Motion Capture und Bewegungsbereinigung",
+        "en": "Motion capture and motion cleanup",
+        "es": "Captura de movimiento y limpieza de animaciones",
+        "fr": "Capture de mouvement et nettoyage des animations",
+        "it": "Motion capture e pulizia dei movimenti",
+        "ja": "モーションキャプチャとモーションの修正",
+        "pl": "Motion capture i czyszczenie ruchu",
+        "pt": "Captura de movimento e limpeza de animações"
+      },
+      "version": "0.1.0"
     }
   ],
   "launcher": {
@@ -5270,5 +5411,5 @@
       "version": "0.1.20"
     }
   ],
-  "serial": 218
+  "serial": 219
 }
