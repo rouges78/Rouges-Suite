@@ -5377,6 +5377,147 @@
         "pt": "Captura de movimento e limpeza de animações"
       },
       "version": "0.1.0"
+    },
+    {
+      "accent_dark": "#d4b483",
+      "accent_light": "#7a5c2e",
+      "description": {
+        "de": "Schreiben Sie Spielbücher mit nummerierten Abschnitten, die durch Entscheidungen verbunden sind, sehen Sie die Geschichte als Karte, geben Sie dem Leser einen Charakterbogen, spielen Sie das Buch in der App und exportieren Sie es als PDF, EPUB oder spielbares HTML. Früher GameBook Studio.",
+        "en": "Write gamebooks with numbered paragraphs linked by choices, see the story as a map, give the reader a character sheet, play the book inside the app and export it to PDF, EPUB or playable HTML. Formerly GameBook Studio.",
+        "es": "Escribe librojuegos con párrafos numerados unidos por decisiones, mira la historia como un mapa, da al lector una hoja de personaje, juega el libro dentro de la aplicación y expórtalo a PDF, EPUB o HTML jugable. Antes GameBook Studio.",
+        "fr": "Écrivez des livres-jeux aux paragraphes numérotés reliés par des choix, voyez l'histoire comme une carte, donnez au lecteur une fiche de personnage, jouez le livre dans l'application et exportez-le en PDF, EPUB ou HTML jouable. Anciennement GameBook Studio.",
+        "it": "Scrivi librogame con paragrafi numerati collegati da scelte, guarda la storia come una mappa, dai al lettore una scheda del personaggio, gioca il libro dentro l'app ed esportalo in PDF, EPUB o HTML giocabile. Nato come GameBook Studio.",
+        "ja": "選択肢でつながる番号付きパラグラフでゲームブックを書き、物語をマップで眺め、読者にキャラクターシートを用意し、アプリ内で本をプレイして、PDF・EPUB・プレイ可能な HTML に書き出せます。旧 GameBook Studio。",
+        "pl": "Pisz paragrafówki z numerowanymi akapitami połączonymi wyborami, oglądaj historię jako mapę, daj czytelnikowi kartę postaci, zagraj w książkę w aplikacji i wyeksportuj ją do PDF, EPUB lub grywalnego HTML. Dawniej GameBook Studio.",
+        "pt": "Escreva livros-jogo com parágrafos numerados ligados por escolhas, veja a história como um mapa, dê ao leitor uma ficha de personagem, jogue o livro dentro do app e exporte-o para PDF, EPUB ou HTML jogável. Antes GameBook Studio."
+      },
+      "features": [
+        {
+          "text": {
+            "de": "Jeder Abschnitt hat seine Entscheidungen, jede führt zu einem anderen Abschnitt. Die Karte zeigt das ganze Buch, und Prüfen findet Abschnitte, die niemand erreicht, und Entscheidungen, die ins Leere führen.",
+            "en": "Every paragraph has its choices, each leading to another paragraph. The map shows the whole book, and Check finds paragraphs nobody reaches and choices that lead nowhere.",
+            "es": "Cada párrafo tiene sus decisiones, y cada una lleva a otro párrafo. El mapa muestra el libro entero, y Verificar encuentra párrafos a los que nadie llega y decisiones que no llevan a ninguna parte.",
+            "fr": "Chaque paragraphe a ses choix, chacun menant à un autre paragraphe. La carte montre tout le livre, et Vérifier trouve les paragraphes que personne n'atteint et les choix qui ne mènent nulle part.",
+            "it": "Ogni paragrafo ha le sue scelte, e ognuna porta a un altro paragrafo. La mappa mostra il libro intero, e Verifica trova i paragrafi che nessuno raggiunge e le scelte che non portano da nessuna parte.",
+            "ja": "各パラグラフに選択肢があり、それぞれ別のパラグラフへつながります。マップで本全体を見渡せ、「チェック」で誰も到達しないパラグラフや行き先のない選択肢を見つけます。",
+            "pl": "Każdy akapit ma swoje wybory, a każdy prowadzi do innego akapitu. Mapa pokazuje całą książkę, a Sprawdź znajduje akapity, do których nikt nie dociera, i wybory prowadzące donikąd.",
+            "pt": "Cada parágrafo tem as suas escolhas, e cada uma leva a outro parágrafo. O mapa mostra o livro inteiro, e Verificar encontra parágrafos que ninguém alcança e escolhas que não levam a lugar nenhum."
+          },
+          "title": {
+            "de": "Entscheidungen, die die Geschichte verbinden",
+            "en": "Choices that link the story",
+            "es": "Decisiones que unen la historia",
+            "fr": "Des choix qui relient l'histoire",
+            "it": "Scelte che collegano la storia",
+            "ja": "物語をつなぐ選択肢",
+            "pl": "Wybory, które łączą historię",
+            "pt": "Escolhas que ligam a história"
+          }
+        },
+        {
+          "text": {
+            "de": "Spielen Sie Ihr Spielbuch in der App wie der Leser, mit Charakterbogen, Inventar und Würfeln: dieselbe Engine wie das spielbare HTML, das Sie exportieren.",
+            "en": "Play your gamebook inside the app as the reader will, with character sheet, inventory and dice: the same engine as the playable HTML you export.",
+            "es": "Juega tu librojuego dentro de la aplicación como lo hará el lector, con hoja de personaje, inventario y dados: el mismo motor que el HTML jugable que exportas.",
+            "fr": "Jouez votre livre-jeu dans l'application comme le lecteur, avec fiche, inventaire et dés : le même moteur que le HTML jouable que vous exportez.",
+            "it": "Giochi il tuo librogame dentro l'app come lo giocherà il lettore, con scheda, inventario e dadi: lo stesso motore dell'HTML giocabile che esporti.",
+            "ja": "キャラクターシート・持ち物・ダイス付きで、読者と同じようにアプリ内でゲームブックをプレイできます。書き出すプレイ可能な HTML と同じエンジンです。",
+            "pl": "Zagraj w swoją paragrafówkę w aplikacji tak jak czytelnik, z kartą postaci, ekwipunkiem i kośćmi: ten sam silnik co grywalny HTML, który eksportujesz.",
+            "pt": "Jogue o seu livro-jogo dentro do app como o leitor, com ficha, inventário e dados: o mesmo motor do HTML jogável que você exporta."
+          },
+          "title": {
+            "de": "Das Buch spielen",
+            "en": "Play the book",
+            "es": "Juega el libro",
+            "fr": "Jouez le livre",
+            "it": "Prova il libro",
+            "ja": "本をプレイ",
+            "pl": "Zagraj w książkę",
+            "pt": "Jogue o livro"
+          }
+        },
+        {
+          "text": {
+            "de": "PDF, DOCX, EPUB, spielbares HTML (auch für Visual Novels), TXT, JSON und XLSX. Mit Twine 2 erstellte Geschichten kommen mit Links als Entscheidungen herein.",
+            "en": "PDF, DOCX, EPUB, playable HTML (also for visual novels), TXT, JSON and XLSX. Stories made with Twine 2 come in with their links turned into choices.",
+            "es": "PDF, DOCX, EPUB, HTML jugable (también para novelas visuales), TXT, JSON y XLSX. Las historias hechas con Twine 2 entran con sus enlaces convertidos en decisiones.",
+            "fr": "PDF, DOCX, EPUB, HTML jouable (aussi pour les visual novels), TXT, JSON et XLSX. Les histoires faites avec Twine 2 arrivent avec leurs liens transformés en choix.",
+            "it": "PDF, DOCX, EPUB, HTML giocabile (anche per le visual novel), TXT, JSON e XLSX. Le storie fatte con Twine 2 entrano con i collegamenti trasformati in scelte.",
+            "ja": "PDF、DOCX、EPUB、プレイ可能な HTML（ビジュアルノベルにも対応）、TXT、JSON、XLSX。Twine 2 の物語はリンクを選択肢に変えて読み込めます。",
+            "pl": "PDF, DOCX, EPUB, grywalny HTML (także dla visual noveli), TXT, JSON i XLSX. Historie z Twine 2 wchodzą z linkami zamienionymi na wybory.",
+            "pt": "PDF, DOCX, EPUB, HTML jogável (também para visual novels), TXT, JSON e XLSX. Histórias feitas com Twine 2 entram com os links transformados em escolhas."
+          },
+          "title": {
+            "de": "Export und Import",
+            "en": "Export and import",
+            "es": "Exporta e importa",
+            "fr": "Export et import",
+            "it": "Esporta e importa",
+            "ja": "書き出しと読み込み",
+            "pl": "Eksport i import",
+            "pt": "Exporte e importe"
+          }
+        },
+        {
+          "text": {
+            "de": "Der Text speichert sich beim Schreiben, Sicherungen laufen von selbst, und wenn die Buchdatenbank beschädigt ist, bietet die App an, die letzte Sicherung wiederherzustellen, statt sich zu schließen.",
+            "en": "Text saves itself as you write, backups run on their own, and if the book database is ever damaged the app offers to restore the latest backup instead of closing.",
+            "es": "El texto se guarda mientras escribes, las copias de seguridad se hacen solas y, si la base de datos de libros se daña, la aplicación ofrece restaurar la última copia en lugar de cerrarse.",
+            "fr": "Le texte s'enregistre pendant que vous écrivez, les sauvegardes se font seules, et si la base des livres est endommagée l'application propose de restaurer la dernière sauvegarde au lieu de se fermer.",
+            "it": "Il testo si salva mentre scrivi, i backup partono da soli, e se il database dei libri si danneggia l'app propone di ripristinare l'ultimo backup invece di chiudersi.",
+            "ja": "書きながら自動保存され、バックアップも自動で行われます。本のデータベースが壊れても、アプリは終了せずに最新のバックアップの復元を提案します。",
+            "pl": "Tekst zapisuje się podczas pisania, kopie zapasowe robią się same, a gdy baza książek ulegnie uszkodzeniu, aplikacja proponuje przywrócenie ostatniej kopii zamiast się zamykać.",
+            "pt": "O texto se salva enquanto você escreve, os backups acontecem sozinhos e, se o banco de dados dos livros se danificar, o app oferece restaurar o último backup em vez de fechar."
+          },
+          "title": {
+            "de": "Nichts geht verloren",
+            "en": "Nothing lost",
+            "es": "Nada se pierde",
+            "fr": "Rien ne se perd",
+            "it": "Niente va perso",
+            "ja": "何も失わない",
+            "pl": "Nic nie ginie",
+            "pt": "Nada se perde"
+          }
+        }
+      ],
+      "icon": "gamebook",
+      "id": "gamebook",
+      "name": "GamebookStudio",
+      "package": {
+        "exe": "RougesGamebookStudio.exe",
+        "sha256": "19fbef28909cb314487253dc86ab2f54c702b2b1f093f2b89c0f07f6b9a75c7a",
+        "size": 3459759,
+        "url": "https://github.com/rouges78/Rouges-Suite/releases/download/gamebook-v2.0.0/gamebook-2.0.0.zip"
+      },
+      "screenshots": [
+        {
+          "caption": {
+            "de": "Der Editor: die Abschnitte des Beispielbuchs, der Text und das Entscheidungs-Panel mit dem Ziel jeder Entscheidung",
+            "en": "The editor: the paragraphs of the example book, the text, and the Choices panel with where each choice leads",
+            "es": "El editor: los párrafos del libro de ejemplo, el texto y el panel Decisiones con el destino de cada decisión",
+            "fr": "L'éditeur : les paragraphes du livre d'exemple, le texte et le panneau Choix avec la destination de chaque choix",
+            "it": "L'editor: i paragrafi del libro d'esempio, il testo e il pannello Scelte con la destinazione di ogni scelta",
+            "ja": "エディター：サンプル本のパラグラフ、本文、各選択肢の行き先を示す「選択肢」パネル",
+            "pl": "Edytor: akapity przykładowej książki, tekst i panel Wybory z celem każdego wyboru",
+            "pt": "O editor: os parágrafos do livro de exemplo, o texto e o painel Escolhas com o destino de cada escolha"
+          },
+          "sha256": "bca5952bed740738860c09400657e74692f3abc0d1648963093475b399d5d1c6",
+          "size": 317079,
+          "url": "https://raw.githubusercontent.com/rouges78/Rouges-Suite/main/assets/screenshots/gamebook-1-bca5952b.png"
+        }
+      ],
+      "subtitle": {
+        "de": "Spielbücher und Visual Novels",
+        "en": "Gamebooks and visual novels",
+        "es": "Librojuegos y novelas visuales",
+        "fr": "Livres-jeux et visual novels",
+        "it": "Librogame e visual novel",
+        "ja": "ゲームブックとビジュアルノベル",
+        "pl": "Paragrafówki i visual novele",
+        "pt": "Livros-jogo e visual novels"
+      },
+      "version": "2.0.0"
     }
   ],
   "launcher": {
@@ -5417,5 +5558,5 @@
       "version": "0.1.20"
     }
   ],
-  "serial": 220
+  "serial": 221
 }
