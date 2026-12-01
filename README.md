@@ -49,7 +49,7 @@ It downloads the same `RougesSetup.exe`, checks its SHA-256 and runs it.
 
 | | App | |
 |:-:|---|---|
-| <img src="assets/icons/ftp.svg" width="40" alt=""> | **Rouges-FTP** | FTP, FTPS and SFTP file transfer: dual pane, parallel queue with resume, saved sites. |
+| <img src="assets/icons/ftp.svg" width="40" alt=""> | **Rouges-FTP** | FTP, FTPS and SFTP file transfer: dual pane, parallel queue with resume, saved sites with passwords in the Windows Credential Manager, and sites imported from or exported to FileZilla. |
 | <img src="assets/icons/mail.svg" width="40" alt=""> | **Rouges-LightMail** | Lightweight email: a fast, minimal desktop client. |
 | <img src="assets/icons/browser.svg" width="40" alt=""> | **Rouges-Browser** | Light, tracker-free browsing: vertical tabs, spaces, a native tracker shield, split view. |
 | <img src="assets/icons/futurenote.svg" width="40" alt=""> | **Rouges-FutureNote** | Text editor and notes: a session that is never lost, multi-cursor, fluid Markdown, local AI. |
@@ -72,9 +72,13 @@ It downloads the same `RougesSetup.exe`, checks its SHA-256 and runs it.
 | <img src="assets/icons/call.svg" width="40" alt=""> | **Rouges-Call** | Calls from PC to PC, up to 5 people: send a code and you are talking, with voice, screen sharing at 60 FPS, webcam, files and local recording going straight between the computers, no account and no server in the middle. |
 | <img src="assets/icons/docuextract.svg" width="40" alt=""> | **Rouges-DocuExtract** | Data from Italian identity documents to CSV: reads identity cards, driving licences, passports and health cards from images and PDFs with OCR on your PC, shows the confidence of every field and exports to CSV or to the Alloggiati Web file. |
 | <img src="assets/icons/ccard.svg" width="40" alt=""> | **Rouges-CCard** | Subscriptions and recurring charges: finds your subscriptions in CSV and PDF bank statements, sums them per month and per year, flags price increases and helps you cancel them, with a check on the next statements. All local and encrypted. |
+| <img src="assets/icons/market.svg" width="40" alt=""> | **Rouges-Market** | Weekly radar of product and channel ideas: every week it reads YouTube, Reddit and Product Hunt, keeps the signals that stand out and asks the AI engine you choose, on your PC or in the cloud, for up to 5 concrete ideas with demand, competition and effort scores. |
 | <img src="assets/icons/studiomok.svg" width="40" alt=""> | **Rouges-StudioMok** | AI images, 3D models and video on a node canvas: from a prompt or a picture to multi-views, props extracted one per node, 3D models and clips, with your own fal.ai, Google or OpenAI keys or locally with ComfyUI. Every file stays on your PC. |
 | <img src="assets/icons/aveditor.svg" width="40" alt=""> | **Rouges-AVEditor** | AI video editing on your PC: paint a mask or track a subject, then repaint it, widen the frame, sharpen distant faces or give a speaker new lines with LTX-2.5, and outside the mask every pixel stays the original. MAGI-2 clips through Higgsfield with your own key, and Edit with AI from Rouges-AetherNLE. |
 | <img src="assets/icons/gameledger.svg" width="40" alt=""> | **Rouges-GameLedger** | Video game production, in the browser: design docs, assets, roadmap, sprints and bugs linked together, separated by project. |
+| <img src="assets/icons/recoveryall.svg" width="40" alt=""> | **Rouges-RecoVeryAll** | Deleted file recovery: finds the deleted files still described in the $MFT of NTFS disks, with their original folder, tells how much of each is still intact (TRIM on SSDs included), previews them and recovers them to another disk, never writing to the one it scans. |
+| <img src="assets/icons/mocap.svg" width="40" alt=""> | **Rouges-MoCap** | Motion capture and motion cleanup: opens BVH and SMPL-X / SMPL-H motions, shows them in 3D next to the video, stops feet and hands from sliding, and exports to BVH or GLB for Blender and Unreal Engine, also retargeted onto your own rig. Motion capture from a single video is on its way. |
+| <img src="assets/icons/gamebook.svg" width="40" alt=""> | **Rouges-GamebookStudio** | Gamebooks and visual novels: write gamebooks with numbered paragraphs linked by choices, see the story as a map, give the reader a character sheet, play the book inside the app and export it to PDF, EPUB or playable HTML. |
 
 ## Why a launcher
 
@@ -84,7 +88,7 @@ It downloads the same `RougesSetup.exe`, checks its SHA-256 and runs it.
 - **Clean.** Apps live in `%LOCALAPPDATA%\Rouges`, with a Start menu shortcut and a normal entry in
   *Settings → Apps → Installed apps*. No admin rights, no services, nothing running in the background.
 - **Safe.** The app catalog is signed and every package is checked (see below).
-- **Yours.** English or Italian, and 11 themes, high contrast included.
+- **Yours.** Eight languages and 11 themes, high contrast included.
 
 ## Security
 

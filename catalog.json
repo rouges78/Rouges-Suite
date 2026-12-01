@@ -82,6 +82,28 @@
         },
         {
           "text": {
+            "de": "Importiert die Server aus FileZilla samt Ordnern und Passwörtern und exportiert Ihre in seinem Format, mit oder ohne Passwörter.",
+            "en": "Import the sites of FileZilla, folders and passwords included, and export yours in its format, with or without passwords.",
+            "es": "Importa los sitios de FileZilla, con carpetas y contraseñas, y exporta los tuyos en su formato, con o sin contraseñas.",
+            "fr": "Importez les sites de FileZilla, dossiers et mots de passe compris, et exportez les vôtres dans son format, avec ou sans mots de passe.",
+            "it": "Importa i siti di FileZilla, con cartelle e password, ed esporta i tuoi nel suo formato, con o senza password.",
+            "ja": "FileZilla のサイトをフォルダーやパスワードごとインポートし、自分のサイトをその形式でパスワードの有無を選んでエクスポート。",
+            "pl": "Importuj witryny z FileZilli razem z folderami i hasłami, a swoje eksportuj w jej formacie, z hasłami lub bez.",
+            "pt": "Importe os sites do FileZilla, com pastas e senhas, e exporte os seus no formato dele, com ou sem senhas."
+          },
+          "title": {
+            "de": "Server von und zu FileZilla",
+            "en": "Sites from and to FileZilla",
+            "es": "Sitios desde y hacia FileZilla",
+            "fr": "Sites depuis et vers FileZilla",
+            "it": "Siti da e verso FileZilla",
+            "ja": "FileZilla とのサイトの受け渡し",
+            "pl": "Witryny z i do FileZilli",
+            "pt": "Sites de e para o FileZilla"
+          }
+        },
+        {
+          "text": {
             "de": "Das Durchsuchen nutzt eine eigene Verbindung, sodass Ordner nie hängen, während die Warteschlange über 1 bis 10 parallele Verbindungen läuft.",
             "en": "Browsing uses its own connection, so folders never freeze while the queue runs on 1 to 10 parallel connections.",
             "es": "La navegación usa su propia conexión, así que las carpetas nunca se congelan mientras la cola trabaja con 1 a 10 conexiones paralelas.",
@@ -5558,5 +5580,5 @@
       "version": "0.1.20"
     }
   ],
-  "serial": 222
+  "serial": 223
 }

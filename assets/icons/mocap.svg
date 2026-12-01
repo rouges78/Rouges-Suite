@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+  <!-- Rouges-MoCap: a running skeleton in white with motion-capture markers in the suite's red, on a Rouge Noir background. Same as the app's own icon (assets/icons/app-icon.svg in Rouges-MoKap). -->
+  <rect x="8" y="8" width="240" height="240" rx="44" fill="#0f0f10"/>
+  <rect x="8.5" y="8.5" width="239" height="239" rx="43.5" fill="none" stroke="#3a3a40" stroke-width="3"/>
+  <g transform="translate(24 24) scale(6.5)"><circle cx="17.6" cy="4.2" r="2.4" fill="#f2f2f2"/><path d="M17.0 8.6 L15.5 17.0 M16.6 11.0 L11.5 14.0 L8.0 11.0 M16.6 11.0 L21.5 13.5 L24.5 10.0 M15.5 17.0 L11.0 21.5 L7.5 26.5 M15.5 17.0 L20.0 22.0 L19.0 28.0" fill="none" stroke="#f2f2f2" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><g fill="#ff3b4a" stroke="#0f0f10" stroke-width="0.8"><circle cx="11.5" cy="14.0" r="1.65"/><circle cx="21.5" cy="13.5" r="1.65"/><circle cx="15.5" cy="17.0" r="1.65"/><circle cx="11.0" cy="21.5" r="1.65"/><circle cx="20.0" cy="22.0" r="1.65"/></g></g>
+</svg>
