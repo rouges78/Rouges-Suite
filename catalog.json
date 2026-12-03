@@ -942,9 +942,9 @@
       "name": "Pc2Pc",
       "package": {
         "exe": "RougesPc2Pc.exe",
-        "sha256": "43b25683d016014241c42ed9b5273b918b74ae434770c71460291f2f9da4e057",
-        "size": 13290156,
-        "url": "https://github.com/rouges78/Rouges-Suite/releases/download/pc2pc-v0.7.1/pc2pc-0.7.1.zip"
+        "sha256": "3c913943778e8a53f9dd559f7dece4f61cba27cc847e90414cdf2b593f4a99ce",
+        "size": 13401944,
+        "url": "https://github.com/rouges78/Rouges-Suite/releases/download/pc2pc-v0.7.2/pc2pc-0.7.2.zip"
       },
       "screenshots": [
         {
@@ -973,7 +973,7 @@
         "pl": "Lekki pulpit zdalny",
         "pt": "Área de trabalho remota leve"
       },
-      "version": "0.7.1"
+      "version": "0.7.2"
     },
     {
       "accent_dark": "#f783ac",
@@ -5580,5 +5580,5 @@
       "version": "0.1.20"
     }
   ],
-  "serial": 226
+  "serial": 227
 }
