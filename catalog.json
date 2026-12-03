@@ -403,9 +403,9 @@
       "name": "Browser",
       "package": {
         "exe": "RougesBrowser.exe",
-        "sha256": "6295d77acce58e9c8c99c8f999a2a00d7caf60c6fa46f74a958ae9f6bc2a2165",
-        "size": 4258637,
-        "url": "https://github.com/rouges78/Rouges-Suite/releases/download/browser-v0.5.9/browser-0.5.9.zip"
+        "sha256": "3d019576b7a8d861bb28e302ccc4564faa5ef8808ba715ddb59ced151331f6bc",
+        "size": 4280644,
+        "url": "https://github.com/rouges78/Rouges-Suite/releases/download/browser-v0.6.0/browser-0.6.0.zip"
       },
       "screenshots": [],
       "subtitle": {
@@ -418,7 +418,7 @@
         "pl": "Lekkie przeglądanie bez trackerów",
         "pt": "Navegação leve e sem rastreadores"
       },
-      "version": "0.5.9"
+      "version": "0.6.0"
     },
     {
       "accent_dark": "#ffd43b",
@@ -5580,5 +5580,5 @@
       "version": "0.1.20"
     }
   ],
-  "serial": 224
+  "serial": 225
 }
