@@ -2476,8 +2476,8 @@
         }
       ],
       "icon": "editor",
-      "id": "aethernle",
-      "name": "AetherNLE",
+      "id": "montage",
+      "name": "Montage",
       "package": {
         "exe": "RougesAetherNLE.exe",
         "sha256": "5b8bd62e302ad9f3d8dd53fff059acb9f558b5abbffd29545349044ef5fe09a9",
@@ -5543,12 +5543,18 @@
     }
   ],
   "launcher": {
-    "sha256": "d108d896738a55b6a17dbf090e52f289f91e80c27e43a324090e6256b3c99c7f",
-    "size": 21244928,
-    "url": "https://github.com/rouges78/Rouges-Suite/releases/download/launcher-v0.1.26/RougesSetup.exe",
-    "version": "0.1.26"
+    "sha256": "3b965cc3cc445e361a79a4cfcc3408f2bf2479b2147adea37ff2de2eff6fda35",
+    "size": 21272576,
+    "url": "https://github.com/rouges78/Rouges-Suite/releases/download/launcher-v0.1.27/RougesSetup.exe",
+    "version": "0.1.27"
   },
   "launcher_releases": [
+    {
+      "sha256": "d108d896738a55b6a17dbf090e52f289f91e80c27e43a324090e6256b3c99c7f",
+      "size": 21244928,
+      "url": "https://github.com/rouges78/Rouges-Suite/releases/download/launcher-v0.1.26/RougesSetup.exe",
+      "version": "0.1.26"
+    },
     {
       "sha256": "b8a04f1d01d7e86bc195e298ae8b7d9dfc57a8b931b6e821ff67e072eb7496cf",
       "size": 21225472,
@@ -5580,5 +5586,5 @@
       "version": "0.1.20"
     }
   ],
-  "serial": 228
+  "serial": 229
 }
