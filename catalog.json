@@ -2480,9 +2480,9 @@
       "name": "Montage",
       "package": {
         "exe": "RougesMontage.exe",
-        "sha256": "b94c1654afaa31c0a85c3b02b371d17b97c1f6b1a2950f83c309ad96ff1f36d5",
-        "size": 89349756,
-        "url": "https://github.com/rouges78/Rouges-Suite/releases/download/montage-v0.5.7/montage-0.5.7.zip"
+        "sha256": "02b9343c7829610ceed1440075f2e04dc711538f8aca2d7010315a1990b2753d",
+        "size": 89413653,
+        "url": "https://github.com/rouges78/Rouges-Suite/releases/download/montage-v0.5.8/montage-0.5.8.zip"
       },
       "screenshots": [
         {
@@ -2541,7 +2541,7 @@
         "pl": "Edytor wideo z montażem przez tekst",
         "pt": "Editor de vídeo com edição baseada em texto"
       },
-      "version": "0.5.7"
+      "version": "0.5.8"
     },
     {
       "accent_dark": "#e8a87c",
@@ -5586,5 +5586,5 @@
       "version": "0.1.20"
     }
   ],
-  "serial": 231
+  "serial": 232
 }
