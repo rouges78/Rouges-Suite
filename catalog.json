@@ -2498,7 +2498,7 @@
           },
           "sha256": "06155851aea432def37510f405d73f062e7284cdd509d7eb932755497377ac40",
           "size": 1140169,
-          "url": "https://raw.githubusercontent.com/rouges78/Rouges-Suite/main/assets/screenshots/aethernle-1-06155851.png"
+          "url": "https://raw.githubusercontent.com/rouges78/Rouges-Suite/main/assets/screenshots/montage-1-06155851.png"
         },
         {
           "caption": {
@@ -2513,7 +2513,7 @@
           },
           "sha256": "b16bbeaa1ef509a16179ad102f937bf09498af521ea119919eeb453a3eb4cffa",
           "size": 339641,
-          "url": "https://raw.githubusercontent.com/rouges78/Rouges-Suite/main/assets/screenshots/aethernle-2-b16bbeaa.png"
+          "url": "https://raw.githubusercontent.com/rouges78/Rouges-Suite/main/assets/screenshots/montage-2-b16bbeaa.png"
         },
         {
           "caption": {
@@ -2528,7 +2528,7 @@
           },
           "sha256": "b2748deefb51ae1ebac9abe18d693bd9a2f324a92168254a82f7ffcc117d022b",
           "size": 292139,
-          "url": "https://raw.githubusercontent.com/rouges78/Rouges-Suite/main/assets/screenshots/aethernle-3-b2748dee.png"
+          "url": "https://raw.githubusercontent.com/rouges78/Rouges-Suite/main/assets/screenshots/montage-3-b2748dee.png"
         }
       ],
       "subtitle": {
@@ -5037,24 +5037,24 @@
         },
         {
           "text": {
-            "de": "Mit KI bearbeiten auf einem Clip in Rouges-AetherNLE öffnet ihn hier auf seinem Abschnitt; die fertige Bearbeitung geht mit einem Klick zurück ins Projekt und auf die Zeitleiste.",
-            "en": "Edit with AI on a clip in Rouges-AetherNLE opens it here on its stretch; the finished edit goes back into the project and onto the timeline with one click.",
-            "es": "Editar con IA en un clip de Rouges-AetherNLE lo abre aquí en su tramo; la edición terminada vuelve al proyecto y a la línea de tiempo con un clic.",
-            "fr": "Modifier avec l'IA sur un clip de Rouges-AetherNLE l'ouvre ici sur son passage ; la modification finie retourne dans le projet et sur la timeline en un clic.",
-            "it": "Modifica con AI su una clip di Rouges-AetherNLE la apre qui sul suo tratto; la modifica finita torna nel progetto e in timeline con un clic.",
-            "ja": "Rouges-AetherNLEのクリップで「AIで編集」を選ぶと、その区間がここで開きます。仕上がった編集はワンクリックでプロジェクトとタイムラインに戻ります。",
-            "pl": "Edytuj z AI na klipie w Rouges-AetherNLE otwiera go tutaj na jego fragmencie; gotowa edycja wraca do projektu i na oś czasu jednym kliknięciem.",
-            "pt": "Editar com IA num clipe do Rouges-AetherNLE o abre aqui no seu trecho; a edição pronta volta ao projeto e à linha do tempo com um clique."
+            "de": "Mit KI bearbeiten auf einem Clip in Rouges-Montage öffnet ihn hier auf seinem Abschnitt; die fertige Bearbeitung geht mit einem Klick zurück ins Projekt und auf die Zeitleiste.",
+            "en": "Edit with AI on a clip in Rouges-Montage opens it here on its stretch; the finished edit goes back into the project and onto the timeline with one click.",
+            "es": "Editar con IA en un clip de Rouges-Montage lo abre aquí en su tramo; la edición terminada vuelve al proyecto y a la línea de tiempo con un clic.",
+            "fr": "Modifier avec l'IA sur un clip de Rouges-Montage l'ouvre ici sur son passage ; la modification finie retourne dans le projet et sur la timeline en un clic.",
+            "it": "Modifica con AI su una clip di Rouges-Montage la apre qui sul suo tratto; la modifica finita torna nel progetto e in timeline con un clic.",
+            "ja": "Rouges-Montageのクリップで「AIで編集」を選ぶと、その区間がここで開きます。仕上がった編集はワンクリックでプロジェクトとタイムラインに戻ります。",
+            "pl": "Edytuj z AI na klipie w Rouges-Montage otwiera go tutaj na jego fragmencie; gotowa edycja wraca do projektu i na oś czasu jednym kliknięciem.",
+            "pt": "Editar com IA num clipe do Rouges-Montage o abre aqui no seu trecho; a edição pronta volta ao projeto e à linha do tempo com um clique."
           },
           "title": {
-            "de": "Mit AetherNLE",
-            "en": "With AetherNLE",
-            "es": "Con AetherNLE",
-            "fr": "Avec AetherNLE",
-            "it": "Con AetherNLE",
-            "ja": "AetherNLEと連携",
-            "pl": "Z AetherNLE",
-            "pt": "Com o AetherNLE"
+            "de": "Mit Montage",
+            "en": "With Montage",
+            "es": "Con Montage",
+            "fr": "Avec Montage",
+            "it": "Con Montage",
+            "ja": "Montageと連携",
+            "pl": "Z Montage",
+            "pt": "Com o Montage"
           }
         }
       ],
@@ -5586,5 +5586,5 @@
       "version": "0.1.20"
     }
   ],
-  "serial": 229
+  "serial": 230
 }
