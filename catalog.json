@@ -5367,9 +5367,9 @@
       "name": "MoCap",
       "package": {
         "exe": "RougesMoCap.exe",
-        "sha256": "f9e6222edf99fcc7d9973f16beb69e6b907430b5222f632aecffaff4be825f58",
-        "size": 86927673,
-        "url": "https://github.com/rouges78/Rouges-Suite/releases/download/mocap-v0.1.0/mocap-0.1.0.zip"
+        "sha256": "1f3172e46f9a2b75402a41fee88682ce0e0dd5fb282d6266f1a2bbeb76e5649d",
+        "size": 86984194,
+        "url": "https://github.com/rouges78/Rouges-Suite/releases/download/mocap-v0.1.1/mocap-0.1.1.zip"
       },
       "screenshots": [
         {
@@ -5398,7 +5398,7 @@
         "pl": "Motion capture i czyszczenie ruchu",
         "pt": "Captura de movimento e limpeza de animações"
       },
-      "version": "0.1.0"
+      "version": "0.1.1"
     },
     {
       "accent_dark": "#d4b483",
@@ -5586,5 +5586,5 @@
       "version": "0.1.20"
     }
   ],
-  "serial": 233
+  "serial": 234
 }
