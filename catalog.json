@@ -4154,9 +4154,9 @@
       "name": "Call",
       "package": {
         "exe": "RougesCall.exe",
-        "sha256": "7b2d82349076b247cf72f62ca87fd4b2b01be6d25656e02418e4373bedccbfe2",
-        "size": 13840209,
-        "url": "https://github.com/rouges78/Rouges-Suite/releases/download/call-v0.6.5/call-0.6.5.zip"
+        "sha256": "7f44dfce5a0a2249cf73f74f2b7f228a9ad766a3498bcc24147bff871b935f63",
+        "size": 13842942,
+        "url": "https://github.com/rouges78/Rouges-Suite/releases/download/call-v0.6.6/call-0.6.6.zip"
       },
       "screenshots": [
         {
@@ -4185,7 +4185,7 @@
         "pl": "Rozmowy między komputerami, do 5 osób",
         "pt": "Chamadas de PC para PC, até 5 pessoas"
       },
-      "version": "0.6.5"
+      "version": "0.6.6"
     },
     {
       "accent_dark": "#9ad0c2",
@@ -5796,5 +5796,5 @@
       "version": "0.1.23"
     }
   ],
-  "serial": 276
+  "serial": 277
 }
