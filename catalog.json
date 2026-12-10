@@ -5567,12 +5567,18 @@
     }
   ],
   "launcher": {
-    "sha256": "3b965cc3cc445e361a79a4cfcc3408f2bf2479b2147adea37ff2de2eff6fda35",
-    "size": 21272576,
-    "url": "https://github.com/rouges78/Rouges-Suite/releases/download/launcher-v0.1.27/RougesSetup.exe",
-    "version": "0.1.27"
+    "sha256": "af88894cfc065bdf11ec1ef6b793da8feb976d761ad5d8dfd0d89fdd228aa919",
+    "size": 21276672,
+    "url": "https://github.com/rouges78/Rouges-Suite/releases/download/launcher-v0.1.28/RougesSetup.exe",
+    "version": "0.1.28"
   },
   "launcher_releases": [
+    {
+      "sha256": "3b965cc3cc445e361a79a4cfcc3408f2bf2479b2147adea37ff2de2eff6fda35",
+      "size": 21272576,
+      "url": "https://github.com/rouges78/Rouges-Suite/releases/download/launcher-v0.1.27/RougesSetup.exe",
+      "version": "0.1.27"
+    },
     {
       "sha256": "d108d896738a55b6a17dbf090e52f289f91e80c27e43a324090e6256b3c99c7f",
       "size": 21244928,
@@ -5610,5 +5616,5 @@
       "version": "0.1.20"
     }
   ],
-  "serial": 239
+  "serial": 240
 }
