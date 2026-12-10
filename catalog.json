@@ -4531,18 +4531,48 @@
       "screenshots": [
         {
           "caption": {
-            "de": "Die Übersicht: Kosten pro Monat und Jahr, nächste Abbuchungen, eine Preiserhöhung und eine Abbuchung nach einer Kündigung",
-            "en": "The overview: cost per month and year, next charges, a price increase and a charge after a cancellation",
-            "es": "El resumen: coste por mes y por año, próximos cargos, una subida de precio y un cargo después de una baja",
-            "fr": "La vue d'ensemble : coût par mois et par an, prochains prélèvements, une hausse de prix et un prélèvement après une résiliation",
-            "it": "Il riepilogo: costo al mese e all'anno, prossimi addebiti, un rincaro e un addebito dopo una disdetta",
-            "ja": "概要: 月額・年額コスト、次回の請求、値上げ、解約後の請求",
-            "pl": "Przegląd: koszt miesięczny i roczny, najbliższe opłaty, podwyżka ceny i opłata po anulowaniu",
-            "pt": "A visão geral: custo por mês e ano, próximas cobranças, um aumento de preço e uma cobrança após um cancelamento"
+            "de": "Die Übersicht: was deine Abos pro Monat kosten, die nächsten Abbuchungen, eine Preiserhöhung und eine bestätigte Kündigung",
+            "en": "The overview: what your subscriptions cost per month, the next charges, a price increase and a cancellation confirmed",
+            "es": "El resumen: lo que cuestan tus suscripciones al mes, los próximos cargos, una subida de precio y una baja confirmada",
+            "fr": "La vue d'ensemble : ce que coûtent vos abonnements par mois, les prochains prélèvements, une hausse de prix et une résiliation confirmée",
+            "it": "Il riepilogo: quanto costano gli abbonamenti al mese, i prossimi addebiti, un rincaro e una disdetta confermata",
+            "ja": "概要: サブスクの月額、次回の請求、値上げ、確認済みの解約",
+            "pl": "Przegląd: ile kosztują subskrypcje miesięcznie, najbliższe opłaty, podwyżka ceny i potwierdzone anulowanie",
+            "pt": "A visão geral: quanto custam as suas assinaturas por mês, as próximas cobranças, um aumento de preço e um cancelamento confirmado"
           },
-          "sha256": "db07fe9b043d70bf29fe2b8cf8246cad6070c653f97db175bfff2377a9c70167",
-          "size": 166624,
-          "url": "https://raw.githubusercontent.com/rouges78/Rouges-Suite/main/assets/screenshots/ccard-1-db07fe9b.png"
+          "sha256": "0563d0683084f37d0cf236a7fd4fdce367713043926a49275796810926e7ddae",
+          "size": 157654,
+          "url": "https://raw.githubusercontent.com/rouges78/Rouges-Suite/main/assets/screenshots/ccard-1-0563d068.png"
+        },
+        {
+          "caption": {
+            "de": "Ein Abo: eine Apple-Abbuchung, erklärt durch die Quittung aus dem Postfach, und wie man es kündigt",
+            "en": "A subscription: an Apple charge explained by the receipt found in the mailbox, and how to cancel it",
+            "es": "Una suscripción: un cargo de Apple explicado por el recibo encontrado en el correo, y cómo darla de baja",
+            "fr": "Un abonnement : un prélèvement Apple expliqué par le reçu trouvé dans la boîte mail, et comment le résilier",
+            "it": "Un abbonamento: un addebito Apple spiegato dalla ricevuta trovata nella posta, e come disdirlo",
+            "ja": "サブスクの詳細: メールで見つけた領収書で Apple の請求内容がわかり、解約方法も表示",
+            "pl": "Subskrypcja: opłata Apple wyjaśniona paragonem znalezionym w poczcie i sposób jej anulowania",
+            "pt": "Uma assinatura: uma cobrança da Apple explicada pelo recibo encontrado no e-mail, e como cancelá-la"
+          },
+          "sha256": "4dc0e58f5781649515422bd0a97368a490203e96e5bffd67a5e442e9c4503bc4",
+          "size": 225110,
+          "url": "https://raw.githubusercontent.com/rouges78/Rouges-Suite/main/assets/screenshots/ccard-2-4dc0e58f.png"
+        },
+        {
+          "caption": {
+            "de": "Nach einem Import: neue Umsätze, bereits vorhandene, gefundene Abos und was zu prüfen ist",
+            "en": "After an import: new transactions, the ones already there, the subscriptions found and what to check",
+            "es": "Tras una importación: los movimientos nuevos, los que ya estaban, las suscripciones encontradas y qué revisar",
+            "fr": "Après un import : les nouvelles opérations, celles déjà présentes, les abonnements trouvés et ce qu'il faut vérifier",
+            "it": "Dopo un'importazione: i movimenti nuovi, quelli già presenti, gli abbonamenti trovati e cosa controllare",
+            "ja": "インポート後: 新しい取引、取り込み済みの取引、見つかったサブスク、確認すべき点",
+            "pl": "Po imporcie: nowe transakcje, te już obecne, znalezione subskrypcje i co sprawdzić",
+            "pt": "Depois de uma importação: as transações novas, as que já existiam, as assinaturas encontradas e o que verificar"
+          },
+          "sha256": "6aaf9c6c9b6967b2047f3478552cdaa227fe9c24531984d17f48ec626de88ed2",
+          "size": 138599,
+          "url": "https://raw.githubusercontent.com/rouges78/Rouges-Suite/main/assets/screenshots/ccard-3-6aaf9c6c.png"
         }
       ],
       "subtitle": {
@@ -5766,5 +5796,5 @@
       "version": "0.1.22"
     }
   ],
-  "serial": 255
+  "serial": 256
 }
