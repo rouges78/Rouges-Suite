@@ -5558,7 +5558,17 @@
         "size": 7107424,
         "url": "https://github.com/rouges78/Rouges-Suite/releases/download/calen-v0.1.1/calen-0.1.1.zip"
       },
-      "screenshots": [],
+      "screenshots": [
+        {
+          "caption": {
+            "en": "Month view with the day's agenda on the side",
+            "it": "Vista mese con l'agenda del giorno a lato"
+          },
+          "sha256": "9a2a91ffa023789f91b21ebe736bb39dfb4be10f4a11c677120e110657f995d6",
+          "size": 120050,
+          "url": "https://raw.githubusercontent.com/rouges78/Rouges-Suite/main/assets/screenshots/calen-1-9a2a91ff.png"
+        }
+      ],
       "subtitle": {
         "en": "Calendar and reminders",
         "it": "Calendario e promemoria"
@@ -5616,5 +5626,5 @@
       "version": "0.1.20"
     }
   ],
-  "serial": 240
+  "serial": 241
 }
