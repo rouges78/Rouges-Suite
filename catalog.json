@@ -572,9 +572,9 @@
       "name": "FutureNote",
       "package": {
         "exe": "FutureNote.exe",
-        "sha256": "5444fc32aebf98e844d0e6dd4a1fd515fa3d16f0d6887ac6daf694b34d9794ad",
-        "size": 8445841,
-        "url": "https://github.com/rouges78/Rouges-Suite/releases/download/futurenote-v0.3.1/futurenote-0.3.1.zip"
+        "sha256": "4443ca30945ea566801407d5025720654b276e4be3d678c9dcfc9e427ccaf6b8",
+        "size": 8484663,
+        "url": "https://github.com/rouges78/Rouges-Suite/releases/download/futurenote-v0.3.2/futurenote-0.3.2.zip"
       },
       "screenshots": [
         {
@@ -603,7 +603,7 @@
         "pl": "Edytor tekstu i notatki",
         "pt": "Editor de texto e notas"
       },
-      "version": "0.3.1"
+      "version": "0.3.2"
     },
     {
       "accent_dark": "#4dabf7",
@@ -5796,5 +5796,5 @@
       "version": "0.1.23"
     }
   ],
-  "serial": 275
+  "serial": 276
 }
