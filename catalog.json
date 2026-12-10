@@ -2110,9 +2110,9 @@
       "name": "VideoEnhancer",
       "package": {
         "exe": "RougesVideoEnhancer.exe",
-        "sha256": "f5f31b8db74acc18f32eb44b9bf0b2d6c4f4d4e50c3d8a686ca624ba577efeb6",
-        "size": 112821262,
-        "url": "https://github.com/rouges78/Rouges-Suite/releases/download/videoenhancer-v0.1.4/videoenhancer-0.1.4.zip"
+        "sha256": "eae183e73cc64d61d8347b9da866345d0e4f3951d4ddf58ca1f58a2fdfb3af7d",
+        "size": 112872469,
+        "url": "https://github.com/rouges78/Rouges-Suite/releases/download/videoenhancer-v0.1.5/videoenhancer-0.1.5.zip"
       },
       "screenshots": [
         {
@@ -2141,7 +2141,7 @@
         "pl": "Skalowanie wideo AI i interpolacja klatek",
         "pt": "Upscaling de vídeo com IA e interpolação de quadros"
       },
-      "version": "0.1.4"
+      "version": "0.1.5"
     },
     {
       "accent_dark": "#748ffc",
@@ -5796,5 +5796,5 @@
       "version": "0.1.23"
     }
   ],
-  "serial": 267
+  "serial": 268
 }
