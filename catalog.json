@@ -5554,16 +5554,16 @@
       "name": "Calen",
       "package": {
         "exe": "RougesCalen.exe",
-        "sha256": "e23a8e7cddb57b85d228668ee57e1e9d1b0202bfe816ce9df362688d1612f1a7",
-        "size": 7107118,
-        "url": "https://github.com/rouges78/Rouges-Suite/releases/download/calen-v0.1.0/calen-0.1.0.zip"
+        "sha256": "cd3d95b655aec9f10c1882d7bf9c045836081ef40933a37a5a7151e67f03421c",
+        "size": 7107424,
+        "url": "https://github.com/rouges78/Rouges-Suite/releases/download/calen-v0.1.1/calen-0.1.1.zip"
       },
       "screenshots": [],
       "subtitle": {
         "en": "Calendar and reminders",
         "it": "Calendario e promemoria"
       },
-      "version": "0.1.0"
+      "version": "0.1.1"
     }
   ],
   "launcher": {
@@ -5610,5 +5610,5 @@
       "version": "0.1.20"
     }
   ],
-  "serial": 238
+  "serial": 239
 }
