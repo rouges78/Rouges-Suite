@@ -4524,9 +4524,9 @@
       "name": "CCard",
       "package": {
         "exe": "RougesCCard.exe",
-        "sha256": "907ccd739ffd221cb9f5e4ea6f758c58153661d4074753b7f0a22619a526764d",
-        "size": 11976175,
-        "url": "https://github.com/rouges78/Rouges-Suite/releases/download/ccard-v0.2.1/ccard-0.2.1.zip"
+        "sha256": "7e21514db8dd1cb311932ba6d13dc335c4cd7349194cd88ce711afba8bfda066",
+        "size": 12180824,
+        "url": "https://github.com/rouges78/Rouges-Suite/releases/download/ccard-v0.2.2/ccard-0.2.2.zip"
       },
       "screenshots": [
         {
@@ -4555,7 +4555,7 @@
         "pl": "Subskrypcje i opłaty cykliczne",
         "pt": "Assinaturas e cobranças recorrentes"
       },
-      "version": "0.2.1"
+      "version": "0.2.2"
     },
     {
       "accent_dark": "#f783ac",
@@ -5766,5 +5766,5 @@
       "version": "0.1.22"
     }
   ],
-  "serial": 254
+  "serial": 255
 }
