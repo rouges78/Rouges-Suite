@@ -5545,8 +5545,14 @@
       "accent_dark": "#818cf8",
       "accent_light": "#4338ca",
       "description": {
+        "de": "Ein Kalender mit Terminen, Aufgaben, Notizen, Erinnerungen und Jahrestagen. Monats-, Wochen- und Agenda-Ansicht, Suche, .ics-Import und -Export sowie Windows-Benachrichtigungen auch bei geschlossenem Fenster.",
         "en": "A calendar with events, tasks, notes, reminders and anniversaries. Month, week and agenda views, search, .ics import and export, and Windows notifications even when the window is closed.",
-        "it": "Un calendario con eventi, attività, note, promemoria e ricorrenze. Viste mese, settimana e agenda, ricerca, importazione ed esportazione .ics e notifiche di Windows anche a finestra chiusa."
+        "es": "Un calendario con eventos, tareas, notas, recordatorios y aniversarios. Vistas de mes, semana y agenda, búsqueda, importación y exportación .ics, y notificaciones de Windows incluso con la ventana cerrada.",
+        "fr": "Un calendrier avec événements, tâches, notes, rappels et anniversaires. Vues mois, semaine et agenda, recherche, import et export .ics, et notifications Windows même fenêtre fermée.",
+        "it": "Un calendario con eventi, attività, note, promemoria e ricorrenze. Viste mese, settimana e agenda, ricerca, importazione ed esportazione .ics e notifiche di Windows anche a finestra chiusa.",
+        "ja": "イベント、タスク、メモ、リマインダー、記念日を管理できるカレンダー。月・週・予定の表示、検索、.ics の読み込みと書き出し、ウィンドウを閉じていても届く Windows 通知に対応。",
+        "pl": "Kalendarz z wydarzeniami, zadaniami, notatkami, przypomnieniami i rocznicami. Widoki miesiąca, tygodnia i agendy, wyszukiwanie, import i eksport .ics oraz powiadomienia Windows nawet przy zamkniętym oknie.",
+        "pt": "Um calendário com eventos, tarefas, notas, lembretes e aniversários. Visões de mês, semana e agenda, busca, importação e exportação .ics e notificações do Windows mesmo com a janela fechada."
       },
       "features": [],
       "icon": "calendar",
@@ -5554,15 +5560,21 @@
       "name": "Calen",
       "package": {
         "exe": "RougesCalen.exe",
-        "sha256": "e94f30d483726e57d02a4f6225f01814486f90566991cc52383a45f10b8d672f",
-        "size": 7135843,
-        "url": "https://github.com/rouges78/Rouges-Suite/releases/download/calen-v0.1.2/calen-0.1.2.zip"
+        "sha256": "3046484589f4592a125bb5e9946bc7d6e6d3120eed7b365849ee850f24cc1c7b",
+        "size": 7156525,
+        "url": "https://github.com/rouges78/Rouges-Suite/releases/download/calen-v0.1.3/calen-0.1.3.zip"
       },
       "screenshots": [
         {
           "caption": {
+            "de": "Monatsansicht mit der Tagesagenda an der Seite",
             "en": "Month view with the day's agenda on the side",
-            "it": "Vista mese con l'agenda del giorno a lato"
+            "es": "Vista de mes con la agenda del día al lado",
+            "fr": "Vue mois avec l'agenda du jour sur le côté",
+            "it": "Vista mese con l'agenda del giorno a lato",
+            "ja": "月表示と、横にその日の予定",
+            "pl": "Widok miesiąca z agendą dnia z boku",
+            "pt": "Visão de mês com a agenda do dia ao lado"
           },
           "sha256": "9a2a91ffa023789f91b21ebe736bb39dfb4be10f4a11c677120e110657f995d6",
           "size": 120050,
@@ -5570,8 +5582,14 @@
         },
         {
           "caption": {
+            "de": "Neuer Eintrag: Termin, Aufgabe, Notiz, Erinnerung oder Jahrestag",
             "en": "New item: event, task, note, reminder or anniversary",
-            "it": "Nuovo elemento: evento, attività, nota, promemoria o ricorrenza"
+            "es": "Nuevo elemento: evento, tarea, nota, recordatorio o aniversario",
+            "fr": "Nouvel élément : événement, tâche, note, rappel ou anniversaire",
+            "it": "Nuovo elemento: evento, attività, nota, promemoria o ricorrenza",
+            "ja": "新しい項目: イベント、タスク、メモ、リマインダー、記念日",
+            "pl": "Nowy element: wydarzenie, zadanie, notatka, przypomnienie lub rocznica",
+            "pt": "Novo item: evento, tarefa, nota, lembrete ou aniversário"
           },
           "sha256": "8c423c5cf1a28cd38cd131357beec82ed186c24b40ff55d7a42f0b3b93fab50f",
           "size": 120733,
@@ -5579,10 +5597,16 @@
         }
       ],
       "subtitle": {
+        "de": "Kalender und Erinnerungen",
         "en": "Calendar and reminders",
-        "it": "Calendario e promemoria"
+        "es": "Calendario y recordatorios",
+        "fr": "Calendrier et rappels",
+        "it": "Calendario e promemoria",
+        "ja": "カレンダーとリマインダー",
+        "pl": "Kalendarz i przypomnienia",
+        "pt": "Calendário e lembretes"
       },
-      "version": "0.1.2"
+      "version": "0.1.3"
     }
   ],
   "launcher": {
@@ -5635,5 +5659,5 @@
       "version": "0.1.20"
     }
   ],
-  "serial": 244
+  "serial": 245
 }
