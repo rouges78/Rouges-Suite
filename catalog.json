@@ -5554,7 +5554,96 @@
         "pl": "Kalendarz z wydarzeniami, zadaniami, notatkami, przypomnieniami i rocznicami. Widoki miesiąca, tygodnia i agendy, wyszukiwanie, import i eksport .ics oraz powiadomienia Windows nawet przy zamkniętym oknie.",
         "pt": "Um calendário com eventos, tarefas, notas, lembretes e aniversários. Visões de mês, semana e agenda, busca, importação e exportação .ics e notificações do Windows mesmo com a janela fechada."
       },
-      "features": [],
+      "features": [
+        {
+          "text": {
+            "de": "Alles in einem Kalender, mit täglichen, wöchentlichen, monatlichen und jährlichen Wiederholungen. Aufgaben lassen sich als erledigt abhaken.",
+            "en": "Everything goes in one calendar, with daily, weekly, monthly and yearly repeats. Tasks can be ticked off as done.",
+            "es": "Todo en un solo calendario, con repeticiones diarias, semanales, mensuales y anuales. Las tareas se marcan como hechas.",
+            "fr": "Tout dans un seul calendrier, avec des répétitions quotidiennes, hebdomadaires, mensuelles et annuelles. Les tâches se cochent une fois faites.",
+            "it": "Tutto in un solo calendario, con ripetizioni giornaliere, settimanali, mensili e annuali. Le attività si spuntano quando sono fatte.",
+            "ja": "すべてを 1 つのカレンダーにまとめ、毎日・毎週・毎月・毎年の繰り返しに対応。タスクは完了にチェックできます。",
+            "pl": "Wszystko w jednym kalendarzu, z powtarzaniem dziennym, tygodniowym, miesięcznym i rocznym. Zadania odhaczasz, gdy są zrobione.",
+            "pt": "Tudo em um só calendário, com repetições diárias, semanais, mensais e anuais. As tarefas são marcadas como feitas."
+          },
+          "title": {
+            "de": "Termine, Aufgaben, Notizen und Jahrestage",
+            "en": "Events, tasks, notes and anniversaries",
+            "es": "Eventos, tareas, notas y aniversarios",
+            "fr": "Événements, tâches, notes et anniversaires",
+            "it": "Eventi, attività, note e ricorrenze",
+            "ja": "イベント、タスク、メモ、記念日",
+            "pl": "Wydarzenia, zadania, notatki i rocznice",
+            "pt": "Eventos, tarefas, notas e aniversários"
+          }
+        },
+        {
+          "text": {
+            "de": "Drei Ansichten, mit einem Seitenbereich für den gewählten Tag und einem Suchfeld, um alles zu finden.",
+            "en": "Three views, with a side panel for the selected day and a search box to find anything.",
+            "es": "Tres vistas, con un panel para el día seleccionado y un cuadro de búsqueda para encontrar cualquier cosa.",
+            "fr": "Trois vues, avec un panneau pour le jour sélectionné et une zone de recherche pour tout retrouver.",
+            "it": "Tre viste, con un pannello per il giorno selezionato e una casella di ricerca per ritrovare tutto.",
+            "ja": "3 つの表示に加え、選択した日のサイド パネルと、何でも探せる検索ボックスを備えます。",
+            "pl": "Trzy widoki, z panelem wybranego dnia i polem wyszukiwania, by znaleźć wszystko.",
+            "pt": "Três visões, com um painel para o dia selecionado e uma caixa de busca para encontrar qualquer coisa."
+          },
+          "title": {
+            "de": "Monat, Woche und Agenda",
+            "en": "Month, week and agenda",
+            "es": "Mes, semana y agenda",
+            "fr": "Mois, semaine et agenda",
+            "it": "Mese, settimana e agenda",
+            "ja": "月、週、予定一覧",
+            "pl": "Miesiąc, tydzień i agenda",
+            "pt": "Mês, semana e agenda"
+          }
+        },
+        {
+          "text": {
+            "de": "Erinnerungen erscheinen als Windows-Benachrichtigung. Das Symbol im Infobereich hält sie aktiv, und über das Menü startet Calen mit Windows.",
+            "en": "Reminders show a Windows notification. The icon in the notification area keeps them running, and the menu can start Calen with Windows.",
+            "es": "Los recordatorios muestran una notificación de Windows. El icono del área de notificación los mantiene activos y desde el menú se puede iniciar Calen con Windows.",
+            "fr": "Les rappels affichent une notification Windows. L'icône de la zone de notification les garde actifs et le menu permet de lancer Calen avec Windows.",
+            "it": "I promemoria mostrano una notifica di Windows. L'icona nell'area di notifica li mantiene attivi e dal menu si può avviare Calen con Windows.",
+            "ja": "リマインダーは Windows の通知で表示されます。通知領域のアイコンが常駐を保ち、メニューから Windows と同時に Calen を起動できます。",
+            "pl": "Przypomnienia pokazują powiadomienie Windows. Ikona w obszarze powiadomień utrzymuje je aktywne, a z menu można uruchamiać Calen razem z Windows.",
+            "pt": "Os lembretes mostram uma notificação do Windows. O ícone na área de notificação os mantém ativos e, pelo menu, o Calen pode iniciar com o Windows."
+          },
+          "title": {
+            "de": "Erinnerungen auch bei geschlossenem Fenster",
+            "en": "Reminders even when it is closed",
+            "es": "Recordatorios incluso con la ventana cerrada",
+            "fr": "Rappels même fenêtre fermée",
+            "it": "Promemoria anche a finestra chiusa",
+            "ja": "ウィンドウを閉じていても届くリマインダー",
+            "pl": "Przypomnienia nawet przy zamkniętym oknie",
+            "pt": "Lembretes mesmo com a janela fechada"
+          }
+        },
+        {
+          "text": {
+            "de": "Importiert und exportiert .ics-Dateien, mit dunklem und hellem Design und den 8 Sprachen der Suite.",
+            "en": "Import and export .ics files, with dark and light themes and the 8 languages of the suite.",
+            "es": "Importa y exporta archivos .ics, con temas oscuro y claro y los 8 idiomas de la suite.",
+            "fr": "Importez et exportez des fichiers .ics, avec thèmes sombre et clair et les 8 langues de la suite.",
+            "it": "Importa ed esporta file .ics, con temi scuro e chiaro e le 8 lingue della suite.",
+            "ja": ".ics ファイルの読み込みと書き出しに対応。ダーク / ライトのテーマと、スイートの 8 言語を備えます。",
+            "pl": "Importuj i eksportuj pliki .ics, z ciemnym i jasnym motywem oraz 8 językami pakietu.",
+            "pt": "Importe e exporte arquivos .ics, com temas escuro e claro e os 8 idiomas da suite."
+          },
+          "title": {
+            "de": "Kompatibel mit anderen Kalendern",
+            "en": "Compatible with other calendars",
+            "es": "Compatible con otros calendarios",
+            "fr": "Compatible avec les autres calendriers",
+            "it": "Compatibile con gli altri calendari",
+            "ja": "他のカレンダーと互換",
+            "pl": "Zgodny z innymi kalendarzami",
+            "pt": "Compatível com outros calendários"
+          }
+        }
+      ],
       "icon": "calendar",
       "id": "calen",
       "name": "Calen",
@@ -5659,5 +5748,5 @@
       "version": "0.1.20"
     }
   ],
-  "serial": 247
+  "serial": 248
 }
