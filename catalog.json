@@ -1503,10 +1503,10 @@
         "kind": "installer",
         "previous_exe": "%LOCALAPPDATA%\\Rouges@Mail\\lightmail.exe",
         "previous_uninstaller": "%LOCALAPPDATA%\\Rouges@Mail\\uninstall.exe",
-        "sha256": "5a93186c7d7be6ed93d9798a3d98710341f2816bb68b55977280e6c9fe964067",
-        "size": 4667129,
+        "sha256": "4d6e9ee5bed1d084b5d5c184d7548ffc7fd5595ddd8022fd20b44dc8b6c31dc2",
+        "size": 4673268,
         "uninstaller": "%LOCALAPPDATA%\\Rouges-LightMail\\uninstall.exe",
-        "url": "https://github.com/rouges78/Rouges-Suite/releases/download/mail-v0.2.17/Rouges-LightMail_0.2.17_x64-setup.exe"
+        "url": "https://github.com/rouges78/Rouges-Suite/releases/download/mail-v0.2.18/Rouges-LightMail_0.2.18_x64-setup.exe"
       },
       "screenshots": [],
       "subtitle": {
@@ -1519,7 +1519,7 @@
         "pl": "Lekka poczta e-mail",
         "pt": "E-mail leve"
       },
-      "version": "0.2.17"
+      "version": "0.2.18"
     },
     {
       "accent_dark": "#7bd88f",
@@ -5796,5 +5796,5 @@
       "version": "0.1.23"
     }
   ],
-  "serial": 270
+  "serial": 271
 }
