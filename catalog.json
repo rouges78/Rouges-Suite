@@ -5540,6 +5540,30 @@
         "pt": "Livros-jogo e visual novels"
       },
       "version": "2.0.0"
+    },
+    {
+      "accent_dark": "#818cf8",
+      "accent_light": "#4338ca",
+      "description": {
+        "en": "A calendar with events, tasks, notes, reminders and anniversaries. Month, week and agenda views, search, .ics import and export, and Windows notifications even when the window is closed.",
+        "it": "Un calendario con eventi, attività, note, promemoria e ricorrenze. Viste mese, settimana e agenda, ricerca, importazione ed esportazione .ics e notifiche di Windows anche a finestra chiusa."
+      },
+      "features": [],
+      "icon": "calendar",
+      "id": "calen",
+      "name": "Calen",
+      "package": {
+        "exe": "RougesCalen.exe",
+        "sha256": "e23a8e7cddb57b85d228668ee57e1e9d1b0202bfe816ce9df362688d1612f1a7",
+        "size": 7107118,
+        "url": "https://github.com/rouges78/Rouges-Suite/releases/download/calen-v0.1.0/calen-0.1.0.zip"
+      },
+      "screenshots": [],
+      "subtitle": {
+        "en": "Calendar and reminders",
+        "it": "Calendario e promemoria"
+      },
+      "version": "0.1.0"
     }
   ],
   "launcher": {
@@ -5586,5 +5610,5 @@
       "version": "0.1.20"
     }
   ],
-  "serial": 237
+  "serial": 238
 }
