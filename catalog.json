@@ -618,6 +618,7 @@
         "pl": "Błyskawiczne otwieranie, renderowanie kafelkowe, podgląd do zmiany kolejności stron i polecenia Ctrl+K: rotate even, extract 5-12, split every 2.",
         "pt": "Abertura instantânea, renderização em blocos, uma mesa de luz para reordenar páginas e comandos Ctrl+K: rotate even, extract 5-12, split every 2."
       },
+      "featured": true,
       "features": [
         {
           "text": {
@@ -753,13 +754,18 @@
         }
       ],
       "icon": "pdf",
+      "icon_svg": {
+        "sha256": "e9abf0dae6cfca2f6fb4625a714d0908e15f26db2fa6f8c35777f6588cae131c",
+        "size": 738,
+        "url": "https://raw.githubusercontent.com/rouges78/Rouges-Suite/main/assets/app-icons/pdf-e9abf0da.svg"
+      },
       "id": "pdfking",
       "name": "PDFKing",
       "package": {
         "exe": "PDFKing.exe",
-        "sha256": "7ad32fbe56679be22faa0c674ab2faab3c35a767423810166fa73776560bd601",
-        "size": 27975585,
-        "url": "https://github.com/rouges78/Rouges-Suite/releases/download/pdfking-v0.1.13/pdfking-0.1.13.zip"
+        "sha256": "d8ee9bfec346f87d5bf9d8c7fff3f3bb1a511e2d74e63468cc1edde65164680d",
+        "size": 27975478,
+        "url": "https://github.com/rouges78/Rouges-Suite/releases/download/pdfking-v0.1.14/pdfking-0.1.14.zip"
       },
       "screenshots": [
         {
@@ -788,7 +794,7 @@
         "pl": "Czytnik i edytor PDF",
         "pt": "Leitor e editor de PDF"
       },
-      "version": "0.1.13"
+      "version": "0.1.14"
     },
     {
       "accent_dark": "#38d9a9",
@@ -5806,5 +5812,5 @@
       "version": "0.1.24"
     }
   ],
-  "serial": 290
+  "serial": 291
 }
