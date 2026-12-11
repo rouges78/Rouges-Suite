@@ -1127,9 +1127,9 @@
       "name": "Kalc+",
       "package": {
         "exe": "RougesKalc.exe",
-        "sha256": "d05326e4b17c235eb53801bddf66b3eae4a00a0bc08576e982c3c7ff73ada66d",
-        "size": 7139849,
-        "url": "https://github.com/rouges78/Rouges-Suite/releases/download/kalc-v0.1.7/kalc-0.1.7.zip"
+        "sha256": "af052258139e5dea3c50a8561faa45f5d61eebd1025e3fcedd6f66008c0f8fd1",
+        "size": 7140556,
+        "url": "https://github.com/rouges78/Rouges-Suite/releases/download/kalc-v0.1.8/kalc-0.1.8.zip"
       },
       "screenshots": [
         {
@@ -1158,7 +1158,7 @@
         "pl": "Kalkulator z taśmą",
         "pt": "Calculadora com fita"
       },
-      "version": "0.1.7"
+      "version": "0.1.8"
     },
     {
       "accent_dark": "#ff8787",
@@ -5796,5 +5796,5 @@
       "version": "0.1.24"
     }
   ],
-  "serial": 285
+  "serial": 286
 }
