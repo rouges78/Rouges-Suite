@@ -1493,6 +1493,11 @@
         }
       ],
       "icon": "mail",
+      "icon_svg": {
+        "sha256": "2247718c711e2a6247cfcc728c408de4c632d7508141a0d6738c4ced3c5be828",
+        "size": 667,
+        "url": "https://raw.githubusercontent.com/rouges78/Rouges-Suite/main/assets/app-icons/mail-2247718c.svg"
+      },
       "id": "mail",
       "name": "LightMail",
       "package": {
@@ -1503,10 +1508,10 @@
         "kind": "installer",
         "previous_exe": "%LOCALAPPDATA%\\Rouges@Mail\\lightmail.exe",
         "previous_uninstaller": "%LOCALAPPDATA%\\Rouges@Mail\\uninstall.exe",
-        "sha256": "9caea67d3edf37e3da8c0a43b5667c2b264bf8eeb508a8eef060e8f14a7100f3",
-        "size": 4674595,
+        "sha256": "e9161495ef0cb29b4a3224929f5a663bbd228b06674a3d0bf65ad9aa693db3af",
+        "size": 4674884,
         "uninstaller": "%LOCALAPPDATA%\\Rouges-LightMail\\uninstall.exe",
-        "url": "https://github.com/rouges78/Rouges-Suite/releases/download/mail-v0.2.19/Rouges-LightMail_0.2.19_x64-setup.exe"
+        "url": "https://github.com/rouges78/Rouges-Suite/releases/download/mail-v0.2.20/Rouges-LightMail_0.2.20_x64-setup.exe"
       },
       "screenshots": [],
       "subtitle": {
@@ -1519,7 +1524,7 @@
         "pl": "Lekka poczta e-mail",
         "pt": "E-mail leve"
       },
-      "version": "0.2.19"
+      "version": "0.2.20"
     },
     {
       "accent_dark": "#7bd88f",
@@ -5796,5 +5801,5 @@
       "version": "0.1.24"
     }
   ],
-  "serial": 288
+  "serial": 289
 }
