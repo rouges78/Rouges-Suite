@@ -4155,13 +4155,18 @@
         }
       ],
       "icon": "call",
+      "icon_svg": {
+        "sha256": "12358ef509eead7e4a64e3e5f99450ea5c34b5c4e339da958eb6176686d5a7d5",
+        "size": 824,
+        "url": "https://raw.githubusercontent.com/rouges78/Rouges-Suite/main/assets/app-icons/call-12358ef5.svg"
+      },
       "id": "call",
       "name": "Call",
       "package": {
         "exe": "RougesCall.exe",
-        "sha256": "ac60b586cc932fbbf18ecf6a741ffadff4f2547d744f80992decf30ac2fd9fe4",
-        "size": 13854002,
-        "url": "https://github.com/rouges78/Rouges-Suite/releases/download/call-v0.6.7/call-0.6.7.zip"
+        "sha256": "4f78d0abd6cf257fa0816f0c254ce6d25d619cd441bc56dc534ace100d629781",
+        "size": 13874921,
+        "url": "https://github.com/rouges78/Rouges-Suite/releases/download/call-v0.6.8/call-0.6.8.zip"
       },
       "screenshots": [
         {
@@ -4190,7 +4195,7 @@
         "pl": "Rozmowy między komputerami, do 5 osób",
         "pt": "Chamadas de PC para PC, até 5 pessoas"
       },
-      "version": "0.6.7"
+      "version": "0.6.8"
     },
     {
       "accent_dark": "#9ad0c2",
@@ -5801,5 +5806,5 @@
       "version": "0.1.24"
     }
   ],
-  "serial": 289
+  "serial": 290
 }
