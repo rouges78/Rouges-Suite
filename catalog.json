@@ -5843,9 +5843,9 @@
       "name": "Calen",
       "package": {
         "exe": "RougesCalen.exe",
-        "sha256": "0ec582e4d7fd1c888c1aa0d8eb8d6dc6e49fb6a22921251aae5f0cb312974224",
-        "size": 9575585,
-        "url": "https://github.com/rouges78/Rouges-Suite/releases/download/calen-v0.1.14/calen-0.1.14.zip"
+        "sha256": "3921be8a6b968e6c277602294cfab0972b6a3727d779765bc6223ad2368a38a8",
+        "size": 9890604,
+        "url": "https://github.com/rouges78/Rouges-Suite/releases/download/calen-v0.2.0/calen-0.2.0.zip"
       },
       "screenshots": [
         {
@@ -5889,7 +5889,7 @@
         "pl": "Kalendarz i przypomnienia",
         "pt": "Calendário e lembretes"
       },
-      "version": "0.1.14"
+      "version": "0.2.0"
     }
   ],
   "launcher": {
@@ -5960,5 +5960,5 @@
       "version": "0.1.25"
     }
   ],
-  "serial": 303
+  "serial": 304
 }
