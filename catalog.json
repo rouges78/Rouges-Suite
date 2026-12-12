@@ -3861,9 +3861,9 @@
       "name": "Optimizer",
       "package": {
         "exe": "RougesOptimizer.exe",
-        "sha256": "3d49efda12a2d642bb13c9dd32c87d1294fb22b7c7860842886ca081b32a079b",
-        "size": 9255001,
-        "url": "https://github.com/rouges78/Rouges-Suite/releases/download/optimizer-v0.1.4/optimizer-0.1.4.zip"
+        "sha256": "7a4c77f0318071d501da88bffaed9e253009abec0ecab93c947bee57a4d50165",
+        "size": 11178292,
+        "url": "https://github.com/rouges78/Rouges-Suite/releases/download/optimizer-v0.1.5/optimizer-0.1.5.zip"
       },
       "screenshots": [
         {
@@ -3908,7 +3908,7 @@
         "pl": "Wsadowy optymalizator obrazów i tekstur",
         "pt": "Otimizador de imagens e texturas em lote"
       },
-      "version": "0.1.4"
+      "version": "0.1.5"
     },
     {
       "accent_dark": "#a5d8ff",
@@ -5960,5 +5960,5 @@
       "version": "0.1.25"
     }
   ],
-  "serial": 301
+  "serial": 302
 }
