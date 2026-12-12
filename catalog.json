@@ -5697,13 +5697,18 @@
         }
       ],
       "icon": "calendar",
+      "icon_svg": {
+        "sha256": "00e02ea6dc55409607f2dabbeb8d6f0e78b7eabf7d6ecf89ccf0f16588f6177a",
+        "size": 1143,
+        "url": "https://raw.githubusercontent.com/rouges78/Rouges-Suite/main/assets/app-icons/calendar-00e02ea6.svg"
+      },
       "id": "calen",
       "name": "Calen",
       "package": {
         "exe": "RougesCalen.exe",
-        "sha256": "c9f5675bb5eea35c41ca97e0ccc8444daa5e7a7919dabe0f7463ce4cb81c7d7d",
-        "size": 7479811,
-        "url": "https://github.com/rouges78/Rouges-Suite/releases/download/calen-v0.1.8/calen-0.1.8.zip"
+        "sha256": "8d78161e055e87e6a58a163f69aecc9a3bbd8f4bae783e44aa72eb7a24d68956",
+        "size": 7985478,
+        "url": "https://github.com/rouges78/Rouges-Suite/releases/download/calen-v0.1.9/calen-0.1.9.zip"
       },
       "screenshots": [
         {
@@ -5747,7 +5752,7 @@
         "pl": "Kalendarz i przypomnienia",
         "pt": "Calendário e lembretes"
       },
-      "version": "0.1.8"
+      "version": "0.1.9"
     }
   ],
   "launcher": {
@@ -5818,5 +5823,5 @@
       "version": "0.1.24"
     }
   ],
-  "serial": 292
+  "serial": 293
 }
