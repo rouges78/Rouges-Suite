@@ -13,6 +13,7 @@
         "pl": "Dwa panele, równoległa kolejka ze wznawianiem i zapisane witryny.",
         "pt": "Painel duplo, fila paralela com retomada e sites salvos."
       },
+      "featured": true,
       "features": [
         {
           "text": {
@@ -170,6 +171,11 @@
         }
       ],
       "icon": "ftp",
+      "icon_svg": {
+        "sha256": "f1824beaef4396147d1f713f524679ca40b960447fa2c525c3ae34e10e2ac497",
+        "size": 722,
+        "url": "https://raw.githubusercontent.com/rouges78/Rouges-Suite/main/assets/app-icons/ftp-f1824bea.svg"
+      },
       "id": "ftp",
       "name": "FTP",
       "package": {
@@ -399,6 +405,11 @@
         }
       ],
       "icon": "browser",
+      "icon_svg": {
+        "sha256": "5413a11d2d3ad1d0ad4b535d18a64439ae0ed27cf8103643e1a3f1f2bd6e3ba2",
+        "size": 703,
+        "url": "https://raw.githubusercontent.com/rouges78/Rouges-Suite/main/assets/app-icons/browser-5413a11d.svg"
+      },
       "id": "browser",
       "name": "Browser",
       "package": {
@@ -568,6 +579,11 @@
         }
       ],
       "icon": "note",
+      "icon_svg": {
+        "sha256": "08888902991f32ca5a0bcb6543f9896ba0936ad507c0fe901cc94db5f8ae480c",
+        "size": 814,
+        "url": "https://raw.githubusercontent.com/rouges78/Rouges-Suite/main/assets/app-icons/note-08888902.svg"
+      },
       "id": "futurenote",
       "name": "FutureNote",
       "package": {
@@ -809,6 +825,7 @@
         "pl": "ID i hasło, i już jesteś połączony: bez konta, sprzętowe kodowanie w 60 FPS (NVENC, AMF, QuickSync), ruch bezpośrednio między dwoma komputerami.",
         "pt": "ID e senha e você está conectado: sem conta, codificação por hardware a 60 FPS (NVENC, AMF, QuickSync), tráfego direto entre os dois PCs."
       },
+      "featured": true,
       "features": [
         {
           "text": {
@@ -944,6 +961,11 @@
         }
       ],
       "icon": "remote",
+      "icon_svg": {
+        "sha256": "68cd11774bf64fd535a7beb4d41e4af9190f5d534abf7d304a8c755c9af450d1",
+        "size": 821,
+        "url": "https://raw.githubusercontent.com/rouges78/Rouges-Suite/main/assets/app-icons/remote-68cd1177.svg"
+      },
       "id": "pc2pc",
       "name": "Pc2Pc",
       "package": {
@@ -1129,6 +1151,11 @@
         }
       ],
       "icon": "calc",
+      "icon_svg": {
+        "sha256": "317d1d412880afc6e2dc178e0547f584a32b4c3ae901fea5bf6f22f8a1d66b57",
+        "size": 858,
+        "url": "https://raw.githubusercontent.com/rouges78/Rouges-Suite/main/assets/app-icons/calc-317d1d41.svg"
+      },
       "id": "kalc",
       "name": "Kalc+",
       "package": {
@@ -1179,6 +1206,7 @@
         "pl": "PostgreSQL i SQLite, szybka siatka, bezpieczne zmiany z podglądem SQL, Ctrl+K i wyłącznik awaryjny.",
         "pt": "PostgreSQL e SQLite, uma grade rápida, edições seguras com revisão do SQL, Ctrl+K e um botão de emergência."
       },
+      "featured": true,
       "features": [
         {
           "text": {
@@ -1314,6 +1342,11 @@
         }
       ],
       "icon": "db",
+      "icon_svg": {
+        "sha256": "1e25c8836efa52e57f4ce898512e17f783301cf511b09fe87e2335edc9fe306a",
+        "size": 722,
+        "url": "https://raw.githubusercontent.com/rouges78/Rouges-Suite/main/assets/app-icons/db-1e25c883.svg"
+      },
       "id": "db",
       "name": "DB",
       "package": {
@@ -1680,6 +1713,11 @@
         }
       ],
       "icon": "ledger",
+      "icon_svg": {
+        "sha256": "8deda1c3708c1001e12882195735cc1e62e8f199925c748b73ece84a1dd0755c",
+        "size": 878,
+        "url": "https://raw.githubusercontent.com/rouges78/Rouges-Suite/main/assets/app-icons/ledger-8deda1c3.svg"
+      },
       "id": "gameledger",
       "name": "GameLedger",
       "screenshots": [],
@@ -1888,6 +1926,11 @@
         }
       ],
       "icon": "video",
+      "icon_svg": {
+        "sha256": "1cfe479f082aef8e94c8abe0e982c3cb28aa208c25a00ccd6714c2d9220949e6",
+        "size": 764,
+        "url": "https://raw.githubusercontent.com/rouges78/Rouges-Suite/main/assets/app-icons/video-1cfe479f.svg"
+      },
       "id": "playvideo",
       "name": "PlayVideo",
       "package": {
@@ -2117,6 +2160,11 @@
         }
       ],
       "icon": "enhance",
+      "icon_svg": {
+        "sha256": "95c56a8fb328806cdbba6e7914d7919b93e88ed190da1787898d30168949e9ee",
+        "size": 683,
+        "url": "https://raw.githubusercontent.com/rouges78/Rouges-Suite/main/assets/app-icons/enhance-95c56a8f.svg"
+      },
       "id": "videoenhancer",
       "name": "VideoEnhancer",
       "package": {
@@ -2302,6 +2350,11 @@
         }
       ],
       "icon": "network",
+      "icon_svg": {
+        "sha256": "0c8d421537475bb66a7019d4098e19eaff72ecf0cd37e3e27e1a44c2a5d37e85",
+        "size": 1022,
+        "url": "https://raw.githubusercontent.com/rouges78/Rouges-Suite/main/assets/app-icons/network-0c8d4215.svg"
+      },
       "id": "scanlan",
       "name": "ScanLanPc",
       "package": {
@@ -2487,6 +2540,11 @@
         }
       ],
       "icon": "editor",
+      "icon_svg": {
+        "sha256": "c85f9048bc25bcef9651cfd79b15633631314387395585281a93d51c8e48f97e",
+        "size": 1125,
+        "url": "https://raw.githubusercontent.com/rouges78/Rouges-Suite/main/assets/app-icons/editor-c85f9048.svg"
+      },
       "id": "montage",
       "name": "Montage",
       "package": {
@@ -2495,6 +2553,9 @@
         "size": 89456305,
         "url": "https://github.com/rouges78/Rouges-Suite/releases/download/montage-v0.5.9/montage-0.5.9.zip"
       },
+      "previous_ids": [
+        "aethernle"
+      ],
       "screenshots": [
         {
           "caption": {
@@ -2680,6 +2741,11 @@
         }
       ],
       "icon": "mixer",
+      "icon_svg": {
+        "sha256": "12017fe3e748ac821e052153531c0e2ad632a87d2311e69b2112a6cd74ba83bc",
+        "size": 762,
+        "url": "https://raw.githubusercontent.com/rouges78/Rouges-Suite/main/assets/app-icons/mixer-12017fe3.svg"
+      },
       "id": "mixer",
       "name": "Mixer",
       "package": {
@@ -2843,6 +2909,11 @@
         }
       ],
       "icon": "twins",
+      "icon_svg": {
+        "sha256": "98fcdb67567baa1f289f7758c0916655dddbf80f25f440d06268bb827e19162e",
+        "size": 909,
+        "url": "https://raw.githubusercontent.com/rouges78/Rouges-Suite/main/assets/app-icons/twins-98fcdb67.svg"
+      },
       "id": "twinfinder",
       "name": "TwinFinder",
       "package": {
@@ -3043,6 +3114,11 @@
         }
       ],
       "icon": "unpack",
+      "icon_svg": {
+        "sha256": "0fb78b52dc3e281259a432c7578e7c4a9a8af5d5ea346dd7df989837eec48350",
+        "size": 754,
+        "url": "https://raw.githubusercontent.com/rouges78/Rouges-Suite/main/assets/app-icons/unpack-0fb78b52.svg"
+      },
       "id": "unpack",
       "name": "Unpack",
       "package": {
@@ -3228,6 +3304,11 @@
         }
       ],
       "icon": "snap",
+      "icon_svg": {
+        "sha256": "fd4eebf90d0acc023930b6e6ec7dfc0ce207ddfe4b9163864527d0b9a7113700",
+        "size": 652,
+        "url": "https://raw.githubusercontent.com/rouges78/Rouges-Suite/main/assets/app-icons/snap-fd4eebf9.svg"
+      },
       "id": "snap",
       "name": "Snap",
       "package": {
@@ -3413,6 +3494,11 @@
         }
       ],
       "icon": "clipvault",
+      "icon_svg": {
+        "sha256": "04f535c48d91ffb32ffa37488488023b1b6eeb6109a58132368e462da970fe7a",
+        "size": 1096,
+        "url": "https://raw.githubusercontent.com/rouges78/Rouges-Suite/main/assets/app-icons/clipvault-04f535c4.svg"
+      },
       "id": "clipvault",
       "name": "ClipVault",
       "package": {
@@ -3598,6 +3684,11 @@
         }
       ],
       "icon": "env",
+      "icon_svg": {
+        "sha256": "4e7d6716fb0f16b7abc1ec69c8074a6cda2a202cfe32c9a7137762c796cc7e9f",
+        "size": 737,
+        "url": "https://raw.githubusercontent.com/rouges78/Rouges-Suite/main/assets/app-icons/env-4e7d6716.svg"
+      },
       "id": "env",
       "name": "Env",
       "package": {
@@ -3967,6 +4058,11 @@
         }
       ],
       "icon": "grid",
+      "icon_svg": {
+        "sha256": "92bcb28b47c5c8ffbbc07fbfcc25d773213682b3e6432b553c0ec3139f5a04bc",
+        "size": 599,
+        "url": "https://raw.githubusercontent.com/rouges78/Rouges-Suite/main/assets/app-icons/grid-92bcb28b.svg"
+      },
       "id": "grid",
       "name": "Grid",
       "package": {
@@ -4357,6 +4453,11 @@
         }
       ],
       "icon": "idcard",
+      "icon_svg": {
+        "sha256": "4900f9a0e1ba0bd3ae68f33b85b38e66cb6fc2968edac69e9228de9479efd369",
+        "size": 930,
+        "url": "https://raw.githubusercontent.com/rouges78/Rouges-Suite/main/assets/app-icons/idcard-4900f9a0.svg"
+      },
       "id": "docuextract",
       "name": "DocuExtract",
       "package": {
@@ -4542,6 +4643,11 @@
         }
       ],
       "icon": "card",
+      "icon_svg": {
+        "sha256": "1b3c6f0852a2d216a3ba5098c1a7f8708be556d6103c47036b91981b377d06fc",
+        "size": 791,
+        "url": "https://raw.githubusercontent.com/rouges78/Rouges-Suite/main/assets/app-icons/card-1b3c6f08.svg"
+      },
       "id": "ccard",
       "name": "CCard",
       "package": {
@@ -4757,6 +4863,11 @@
         }
       ],
       "icon": "nodes",
+      "icon_svg": {
+        "sha256": "7128d78905cfe18daaa0230d40b13581e61d208a0e728892aede5aabe04355eb",
+        "size": 1095,
+        "url": "https://raw.githubusercontent.com/rouges78/Rouges-Suite/main/assets/app-icons/nodes-7128d789.svg"
+      },
       "id": "studiomok",
       "name": "StudioMok",
       "package": {
@@ -4942,6 +5053,11 @@
         }
       ],
       "icon": "radar",
+      "icon_svg": {
+        "sha256": "e959c9b1ee1153d93e29dba54046aaff23cc9c44337065211c7c75ac5dbdc80e",
+        "size": 857,
+        "url": "https://raw.githubusercontent.com/rouges78/Rouges-Suite/main/assets/app-icons/radar-e959c9b1.svg"
+      },
       "id": "market",
       "name": "Market",
       "package": {
@@ -5111,6 +5227,11 @@
         }
       ],
       "icon": "aiedit",
+      "icon_svg": {
+        "sha256": "4a0cbf7e92331e5f37bbad6314af4565c1ecf316294c8e6a23d8c1eb8985e08a",
+        "size": 810,
+        "url": "https://raw.githubusercontent.com/rouges78/Rouges-Suite/main/assets/app-icons/aiedit-4a0cbf7e.svg"
+      },
       "id": "aveditor",
       "name": "AVEditor",
       "package": {
@@ -5274,6 +5395,11 @@
         }
       ],
       "icon": "lifebuoy",
+      "icon_svg": {
+        "sha256": "98534505c092d413a6f8ca66a29a48ec0d67bb0ac4d9d2f7495626130aed5780",
+        "size": 699,
+        "url": "https://raw.githubusercontent.com/rouges78/Rouges-Suite/main/assets/app-icons/lifebuoy-98534505.svg"
+      },
       "id": "recoveryall",
       "name": "RecoVeryAll",
       "package": {
@@ -5299,6 +5425,7 @@
           "url": "https://raw.githubusercontent.com/rouges78/Rouges-Suite/main/assets/screenshots/recoveryall-1-54955f4f.png"
         }
       ],
+      "stage": "preview",
       "subtitle": {
         "de": "Wiederherstellung gelöschter Dateien",
         "en": "Deleted file recovery",
@@ -5415,6 +5542,11 @@
         }
       ],
       "icon": "mocap",
+      "icon_svg": {
+        "sha256": "4c74b3e763741c382d0158b05a2c156727dd93e269aead0be39dcd67a78ce075",
+        "size": 1079,
+        "url": "https://raw.githubusercontent.com/rouges78/Rouges-Suite/main/assets/app-icons/mocap-4c74b3e7.svg"
+      },
       "id": "mocap",
       "name": "MoCap",
       "package": {
@@ -5556,6 +5688,11 @@
         }
       ],
       "icon": "gamebook",
+      "icon_svg": {
+        "sha256": "e87f7338078a959fb999f633336c2c3b27c42ede997606913b83500ec58ba1d5",
+        "size": 827,
+        "url": "https://raw.githubusercontent.com/rouges78/Rouges-Suite/main/assets/app-icons/gamebook-e87f7338.svg"
+      },
       "id": "gamebook",
       "name": "GamebookStudio",
       "package": {
@@ -5823,5 +5960,5 @@
       "version": "0.1.25"
     }
   ],
-  "serial": 298
+  "serial": 299
 }

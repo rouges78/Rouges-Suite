@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+  <!-- Rouges-RecoVeryAll: a lifebuoy, white with the suite's red bands, on a Rouge Noir background. -->
+  <rect x="8" y="8" width="240" height="240" rx="44" fill="#0f0f10"/>
+  <rect x="8.5" y="8.5" width="239" height="239" rx="43.5" fill="none" stroke="#3a3a40" stroke-width="3"/>
+  <circle cx="128" cy="128" r="66" fill="none" stroke="#f2f2f2" stroke-width="40"/>
+  <!-- Four red bands centred on the diagonals: dash 40, period = circumference / 4. -->
+  <circle cx="128" cy="128" r="66" fill="none" stroke="#ff3b4a" stroke-width="40"
+          stroke-dasharray="40 63.67" stroke-dashoffset="-31.84"/>
+</svg>

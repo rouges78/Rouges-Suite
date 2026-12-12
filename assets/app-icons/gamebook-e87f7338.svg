@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+  <!-- Rouges-GamebookStudio: an open book in white, a fork of the path (the reader's choice) in the suite's red, on a Rouge Noir background. -->
+  <rect x="8" y="8" width="240" height="240" rx="44" fill="#0f0f10"/>
+  <rect x="8.5" y="8.5" width="239" height="239" rx="43.5" fill="none" stroke="#3a3a40" stroke-width="3"/>
+  <g transform="translate(24 24) scale(6.5)"><path d="M16 9.5C13.5 7.7 10 7 5.5 7v16.5c4.5 0 8 .7 10.5 2.5c2.5-1.8 6-2.5 10.5-2.5V7C22 7 18.5 7.7 16 9.5zM16 9.5V26" fill="none" stroke="#f2f2f2" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M21 21.5v-4.5l-2.4-3.2M21 17l2.4-3.2" fill="none" stroke="#ff3b4a" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></g>
+</svg>
