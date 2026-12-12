@@ -30,10 +30,10 @@
 2. **Open it.** The launcher installs itself and opens. No wizard, no admin rights.
 3. **Pick your apps** and click **INSTALL**. That's it.
 
-> [!NOTE]
-> **"Windows protected your PC"?** The setup is not code-signed yet, so the first time Windows SmartScreen may show
-> this. Click **More info → Run anyway**. It happens only once: the apps and every update are downloaded by the
-> launcher, without the warning.
+> [!TIP]
+> **"Windows protected your PC"?** Windows shows this for programs from small independent developers it has not seen
+> often. Click **More info → Run anyway**, once: the apps and every update then come through the launcher, which
+> checks each file against the signed catalog. Or use the PowerShell command below, which shows no warning.
 
 <details>
 <summary><b>Prefer no warning at all?</b> Install from PowerShell</summary>
@@ -95,6 +95,14 @@ It downloads the same `RougesSetup.exe`, checks its SHA-256 and runs it.
 The app catalog (`catalog.json`) is signed: the launcher accepts it only with a valid signature
 (`catalog.json.sig`) and only if it is not older than the one it already has. Each package is installed only if its
 SHA-256 matches the catalog, and only from `https://` addresses.
+
+## Privacy
+
+The launcher has no account, no telemetry, no ads and no analytics. It connects only to GitHub
+(`raw.githubusercontent.com` and `github.com` releases) to read the catalog, download the apps and their pictures, and
+check for updates; you can turn the automatic check off in Settings. Nothing about you or your PC is sent. Settings,
+logs and downloaded pictures stay in `%APPDATA%\RougesLauncher\config`. **Report a problem** in Settings opens a GitHub
+issue with only the launcher and Windows versions filled in; you choose what to add.
 
 ## Support the suite
 
