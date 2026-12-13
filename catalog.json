@@ -5697,10 +5697,11 @@
       "name": "GamebookStudio",
       "package": {
         "exe": "RougesGamebookStudio.exe",
-        "sha256": "19fbef28909cb314487253dc86ab2f54c702b2b1f093f2b89c0f07f6b9a75c7a",
-        "size": 3459759,
-        "url": "https://github.com/rouges78/Rouges-Suite/releases/download/gamebook-v2.0.0/gamebook-2.0.0.zip"
+        "sha256": "78e91d1d66fce5cf9467110181668b4cf4aa39119728c394da4011801743f80b",
+        "size": 3480754,
+        "url": "https://github.com/rouges78/Rouges-Suite/releases/download/gamebook-v2.0.1/gamebook-2.0.1.zip"
       },
+      "released": "2026-12-13",
       "screenshots": [
         {
           "caption": {
@@ -5728,7 +5729,7 @@
         "pl": "Paragrafówki i visual novele",
         "pt": "Livros-jogo e visual novels"
       },
-      "version": "2.0.0"
+      "version": "2.0.1"
     },
     {
       "accent_dark": "#818cf8",
@@ -5960,5 +5961,5 @@
       "version": "0.1.26"
     }
   ],
-  "serial": 309
+  "serial": 310
 }
