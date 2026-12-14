@@ -121,7 +121,7 @@ desktop app in Rust? Get in touch through [GitHub](https://github.com/rouges78).
 ## Made with Slint
 
 Rouges-Launcher, Rouges-FTP, Rouges-FutureNote, Rouges-PDFKing, Rouges-Pc2Pc, Rouges-Kalc+, Rouges-Snap, Rouges-Mixer,
-Rouges-Unpack, Rouges-ClipVault, Rouges-Env, Rouges-Grid, Rouges-Call, Rouges-DocuExtract and Rouges-CCard are built with
+Rouges-Unpack, Rouges-ClipVault, Rouges-Env, Rouges-Grid, Rouges-Call, Rouges-DocuExtract, Rouges-CCard and Rouges-Calen are built with
 [Slint](https://slint.dev), used under the Slint Royalty-free License.
 
 <a href="https://slint.dev"><img src="https://github.com/slint-ui/slint/raw/master/logo/MadeWithSlint-logo-whitebg.png" height="60" alt="Made with Slint"></a>
