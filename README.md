@@ -81,6 +81,183 @@ It downloads the same `RougesSetup.exe`, checks its SHA-256 and runs it.
 | <img src="assets/icons/gamebook.svg" width="40" alt=""> | **Rouges-GamebookStudio** | Gamebooks and visual novels: write gamebooks with numbered paragraphs linked by choices, see the story as a map, give the reader a character sheet, play the book inside the app and export it to PDF, EPUB or playable HTML. |
 | <img src="assets/icons/calen.svg" width="40" alt=""> | **Rouges-Calen** | Calendar with events, tasks, notes, reminders and anniversaries: month, week and agenda views, search, .ics import and export, and Windows notifications even when the window is closed. |
 
+## Screenshots
+
+<details>
+<summary><b>See the apps in action</b></summary>
+
+### Rouges-FTP
+
+<p>
+  <img src="assets/screenshots/ftp-1-d5802608.png" width="440" alt="Local and remote panes, with the transfer queue" title="Local and remote panes, with the transfer queue">
+</p>
+
+### Rouges-FutureNote
+
+<p>
+  <img src="assets/screenshots/futurenote-1-286da627.png" width="440" alt="A Markdown file open, with the drawer" title="A Markdown file open, with the drawer">
+</p>
+
+### Rouges-PDFKing
+
+<p>
+  <img src="assets/screenshots/pdfking-1-90ae1797.png" width="440" alt="A PDF in reading mode, with the page thumbnails" title="A PDF in reading mode, with the page thumbnails">
+</p>
+
+### Rouges-Pc2Pc
+
+<p>
+  <img src="assets/screenshots/pc2pc-1-05c3bb26.png" width="440" alt="ID and password of this PC, and the connection to another one" title="ID and password of this PC, and the connection to another one">
+</p>
+
+### Rouges-Kalc+
+
+<p>
+  <img src="assets/screenshots/kalc-1-ee737fbf.png" width="440" alt="Tape, Quick-Bar and keypad" title="Tape, Quick-Bar and keypad">
+</p>
+
+### Rouges-DB
+
+<p>
+  <img src="assets/screenshots/db-1-1f33e992.png" width="440" alt="The demo SQLite database and the query editor" title="The demo SQLite database and the query editor">
+</p>
+
+### Rouges-PlayVideo
+
+<p>
+  <img src="assets/screenshots/playvideo-1-ddf9a42b.png" width="440" alt="Start screen: drop a video or open a file" title="Start screen: drop a video or open a file">
+</p>
+
+### Rouges-VideoEnhancer
+
+<p>
+  <img src="assets/screenshots/videoenhancer-1-eee9e914.png" width="440" alt="AI model, scale and frame interpolation" title="AI model, scale and frame interpolation">
+</p>
+
+### Rouges-ScanLanPc
+
+<p>
+  <img src="assets/screenshots/scanlan-1-26360bbe.png" width="440" alt="The device list, before the first scan" title="The device list, before the first scan">
+</p>
+
+### Rouges-Montage
+
+<p>
+  <img src="assets/screenshots/montage-1-06155851.png" width="440" alt="The magnetic timeline" title="The magnetic timeline">
+  <img src="assets/screenshots/montage-2-b16bbeaa.png" width="440" alt="Script with pauses and fillers to clean up" title="Script with pauses and fillers to clean up">
+  <img src="assets/screenshots/montage-3-b2748dee.png" width="440" alt="Colour nodes on a clip" title="Colour nodes on a clip">
+</p>
+
+### Rouges-Mixer
+
+<p>
+  <img src="assets/screenshots/mixer-1-7c1090c9.png" width="440" alt="Output and input devices, and the volume of each app" title="Output and input devices, and the volume of each app">
+</p>
+
+### Rouges-TwinFinder
+
+<p>
+  <img src="assets/screenshots/twinfinder-1-fff83212.png" width="440" alt="Groups of identical files: keep one copy, the others to the Recycle Bin or as hardlinks" title="Groups of identical files: keep one copy, the others to the Recycle Bin or as hardlinks">
+  <img src="assets/screenshots/twinfinder-2-cfbc0b73.png" width="440" alt="Assets no project mentions, ready for the quarantine" title="Assets no project mentions, ready for the quarantine">
+</p>
+
+### Rouges-Unpack
+
+<p>
+  <img src="assets/screenshots/unpack-1-289618af.png" width="440" alt="An archive opened as a tree: tick what to extract and see what will be created" title="An archive opened as a tree: tick what to extract and see what will be created">
+</p>
+
+### Rouges-Snap
+
+<p>
+  <img src="assets/screenshots/snap-1-8dc60a52.png" width="440" alt="Capture, record and what happens after" title="Capture, record and what happens after">
+</p>
+
+### Rouges-ClipVault
+
+<p>
+  <img src="assets/screenshots/clipvault-1-40e60c5f.png" width="440" alt="History with text, a color, a screenshot read by OCR and code" title="History with text, a color, a screenshot read by OCR and code">
+</p>
+
+### Rouges-Env
+
+<p>
+  <img src="assets/screenshots/env-1-b0bd6a2b.png" width="440" alt="The user PATH with missing folders, a duplicate and an empty entry, before APPLY" title="The user PATH with missing folders, a duplicate and an empty entry, before APPLY">
+</p>
+
+### Rouges-Optimizer
+
+<p>
+  <img src="assets/screenshots/optimizer-1-2ff6384e.png" width="440" alt="A batch of photos and textures converted to WebP at power-of-two sizes, with the before/after crop" title="A batch of photos and textures converted to WebP at power-of-two sizes, with the before/after crop">
+  <img src="assets/screenshots/optimizer-2-484c6ea5.png" width="440" alt="ABOUT: installed version and what&#x27;s new" title="ABOUT: installed version and what&#x27;s new">
+</p>
+
+### Rouges-Grid
+
+<p>
+  <img src="assets/screenshots/grid-1-219e631f.png" width="440" alt="An ultrawide with 1 2 1 and a second monitor with main + stack" title="An ultrawide with 1 2 1 and a second monitor with main + stack">
+  <img src="assets/screenshots/grid-2-0a5fbc39.png" width="440" alt="Workspaces with their hotkeys" title="Workspaces with their hotkeys">
+</p>
+
+### Rouges-Call
+
+<p>
+  <img src="assets/screenshots/call-1-c0b1083c.png" width="440" alt="A call of five, with a file offered to the call" title="A call of five, with a file offered to the call">
+</p>
+
+### Rouges-DocuExtract
+
+<p>
+  <img src="assets/screenshots/docuextract-1-a0de5052.png" width="440" alt="A page read: document type, fields with their confidence, picture and raw text" title="A page read: document type, fields with their confidence, picture and raw text">
+</p>
+
+### Rouges-CCard
+
+<p>
+  <img src="assets/screenshots/ccard-1-0563d068.png" width="440" alt="The overview: what your subscriptions cost per month, the next charges, a price increase and a cancellation confirmed" title="The overview: what your subscriptions cost per month, the next charges, a price increase and a cancellation confirmed">
+  <img src="assets/screenshots/ccard-2-4dc0e58f.png" width="440" alt="A subscription: an Apple charge explained by the receipt found in the mailbox, and how to cancel it" title="A subscription: an Apple charge explained by the receipt found in the mailbox, and how to cancel it">
+  <img src="assets/screenshots/ccard-3-6aaf9c6c.png" width="440" alt="After an import: new transactions, the ones already there, the subscriptions found and what to check" title="After an import: new transactions, the ones already there, the subscriptions found and what to check">
+</p>
+
+### Rouges-StudioMok
+
+<p>
+  <img src="assets/screenshots/studiomok-1-276da405.png" width="440" alt="The animated game character workflow in demo mode: background removed, low-poly 3D model, then skeleton and animations" title="The animated game character workflow in demo mode: background removed, low-poly 3D model, then skeleton and animations">
+</p>
+
+### Rouges-AVEditor
+
+<p>
+  <img src="assets/screenshots/aveditor-1-86e56838.png" width="440" alt="Repaint on a sci-fi corridor: the mask over the lamp and the prompt that changes it" title="Repaint on a sci-fi corridor: the mask over the lamp and the prompt that changes it">
+</p>
+
+### Rouges-RecoVeryAll
+
+<p>
+  <img src="assets/screenshots/recoveryall-1-54955f4f.png" width="440" alt="Deleted files with their original folder and condition, and the preview of a photo before recovering it" title="Deleted files with their original folder and condition, and the preview of a photo before recovering it">
+</p>
+
+### Rouges-MoCap
+
+<p>
+  <img src="assets/screenshots/mocap-1-3738af8c.png" width="440" alt="A walk in the 3D viewport, with the left foot held still by the contact lock and the foot contacts on the timeline" title="A walk in the 3D viewport, with the left foot held still by the contact lock and the foot contacts on the timeline">
+</p>
+
+### Rouges-GamebookStudio
+
+<p>
+  <img src="assets/screenshots/gamebook-1-bca5952b.png" width="440" alt="The editor: the paragraphs of the example book, the text, and the Choices panel with where each choice leads" title="The editor: the paragraphs of the example book, the text, and the Choices panel with where each choice leads">
+</p>
+
+### Rouges-Calen
+
+<p>
+  <img src="assets/screenshots/calen-1-9a2a91ff.png" width="440" alt="Month view with the day&#x27;s agenda on the side" title="Month view with the day&#x27;s agenda on the side">
+  <img src="assets/screenshots/calen-2-8c423c5c.png" width="440" alt="New item: event, task, note, reminder or anniversary" title="New item: event, task, note, reminder or anniversary">
+</p>
+
+</details>
+
 ## Why a launcher
 
 - **One click per app.** Install, open, update and uninstall each app from its card. Web apps, like
