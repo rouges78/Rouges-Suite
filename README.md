@@ -79,6 +79,7 @@ It downloads the same `RougesSetup.exe`, checks its SHA-256 and runs it.
 | <img src="assets/icons/recoveryall.svg" width="40" alt=""> | **Rouges-RecoVeryAll** | Deleted file recovery: finds the deleted files still described in the $MFT of NTFS disks, with their original folder, tells how much of each is still intact (TRIM on SSDs included), previews them and recovers them to another disk, never writing to the one it scans. |
 | <img src="assets/icons/mocap.svg" width="40" alt=""> | **Rouges-MoCap** | Motion capture and motion cleanup: opens BVH and SMPL-X / SMPL-H motions, shows them in 3D next to the video, stops feet and hands from sliding, and exports to BVH or GLB for Blender and Unreal Engine, also retargeted onto your own rig. Motion capture from a single video is on its way. |
 | <img src="assets/icons/gamebook.svg" width="40" alt=""> | **Rouges-GamebookStudio** | Gamebooks and visual novels: write gamebooks with numbered paragraphs linked by choices, see the story as a map, give the reader a character sheet, play the book inside the app and export it to PDF, EPUB or playable HTML. |
+| <img src="assets/icons/calen.svg" width="40" alt=""> | **Rouges-Calen** | Calendar with events, tasks, notes, reminders and anniversaries: month, week and agenda views, search, .ics import and export, and Windows notifications even when the window is closed. |
 
 ## Why a launcher
 
