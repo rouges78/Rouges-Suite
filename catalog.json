@@ -779,10 +779,11 @@
       "name": "PDFKing",
       "package": {
         "exe": "PDFKing.exe",
-        "sha256": "d8ee9bfec346f87d5bf9d8c7fff3f3bb1a511e2d74e63468cc1edde65164680d",
-        "size": 27975478,
-        "url": "https://github.com/rouges78/Rouges-Suite/releases/download/pdfking-v0.1.14/pdfking-0.1.14.zip"
+        "sha256": "5532f64cc38076b7612f38b4c44c6bffc893bb006381b6ed9d17e6393f6441c7",
+        "size": 28075281,
+        "url": "https://github.com/rouges78/Rouges-Suite/releases/download/pdfking-v0.1.15/pdfking-0.1.15.zip"
       },
+      "released": "2026-12-14",
       "screenshots": [
         {
           "caption": {
@@ -810,7 +811,7 @@
         "pl": "Czytnik i edytor PDF",
         "pt": "Leitor e editor de PDF"
       },
-      "version": "0.1.14"
+      "version": "0.1.15"
     },
     {
       "accent_dark": "#38d9a9",
@@ -5961,5 +5962,5 @@
       "version": "0.1.26"
     }
   ],
-  "serial": 310
+  "serial": 311
 }
