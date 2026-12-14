@@ -3504,10 +3504,11 @@
       "name": "ClipVault",
       "package": {
         "exe": "RougesClipVault.exe",
-        "sha256": "c36b50ae4b2d934d215cfda5fbfe535923f6e86b62a5b220682ea8d238a3bcae",
-        "size": 10165786,
-        "url": "https://github.com/rouges78/Rouges-Suite/releases/download/clipvault-v0.1.5/clipvault-0.1.5.zip"
+        "sha256": "2f4aecd6aa1c365954abed58c915b092cff304411a92291be4e0af742c7cabdd",
+        "size": 10190058,
+        "url": "https://github.com/rouges78/Rouges-Suite/releases/download/clipvault-v0.1.6/clipvault-0.1.6.zip"
       },
+      "released": "2026-12-14",
       "screenshots": [
         {
           "caption": {
@@ -3535,7 +3536,7 @@
         "pl": "Historia schowka i skarbiec fragmentów",
         "pt": "Histórico da área de transferência e cofre de trechos"
       },
-      "version": "0.1.5"
+      "version": "0.1.6"
     },
     {
       "accent_dark": "#e6d5b8",
@@ -5962,5 +5963,5 @@
       "version": "0.1.28"
     }
   ],
-  "serial": 316
+  "serial": 317
 }
