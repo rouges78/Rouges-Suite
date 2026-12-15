@@ -1,0 +1,6 @@
+# Chiavi pubbliche che firmano il catalogo (vedi src/bin/rouges-release.rs, comando keygen).
+# Il launcher accetta un catalogo solo se è firmato con una di queste.
+# Principale: %USERPROFILE%\.rouges\catalog-signing.key
+740c43d323da67d01f80980dca3082ceda0cff67eb041a8578b2ebd85e0bbabf
+# Di riserva: catalog-signing-backup.key (da tenere fuori da questo PC, per quando la principale si perde)
+62d5162df14a52515d0f7f459ded289944f458a08ad7d679a06b7bc5149ac370

@@ -1,0 +1,31 @@
+# Checks that the published catalog works: signature, serial, every package, icon and screenshot it
+# names (see .github/scripts/catalog_check.py). Daily too, since a release asset can be deleted
+# without a push. The problems are in the run's summary: Actions > Catalog check.
+name: Catalog check
+
+on:
+  push:
+    branches: [main]
+  schedule:
+    - cron: "41 5 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 2
+
+      - name: Check
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          pip install --quiet pynacl
+          git show HEAD~1:catalog.json > /tmp/previous.json 2>/dev/null || rm -f /tmp/previous.json
+          python3 .github/scripts/catalog_check.py /tmp/previous.json | tee -a "$GITHUB_STEP_SUMMARY"
+          exit "${PIPESTATUS[0]}"
