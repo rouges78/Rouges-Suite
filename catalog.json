@@ -180,10 +180,11 @@
       "name": "FTP",
       "package": {
         "exe": "RougesFTP.exe",
-        "sha256": "4f9d363bd55e796c6e28fd3c49314b6e4ecb036b2b30dcca151f5e13b55b42e0",
-        "size": 9288270,
-        "url": "https://github.com/rouges78/Rouges-Suite/releases/download/ftp-v0.3.2/ftp-0.3.2.zip"
+        "sha256": "47e86df0f6905313461fb3d6953185b7ed88a1af434c3861878bbf5b155e2a7a",
+        "size": 9319464,
+        "url": "https://github.com/rouges78/Rouges-Suite/releases/download/ftp-v0.3.3/ftp-0.3.3.zip"
       },
+      "released": "2026-12-15",
       "screenshots": [
         {
           "caption": {
@@ -211,7 +212,7 @@
         "pl": "Przesyłanie plików przez FTP, FTPS i SFTP",
         "pt": "Transferência de arquivos por FTP, FTPS e SFTP"
       },
-      "version": "0.3.2"
+      "version": "0.3.3"
     },
     {
       "accent_dark": "#b197fc",
@@ -5963,5 +5964,5 @@
       "version": "0.1.30"
     }
   ],
-  "serial": 322
+  "serial": 323
 }
