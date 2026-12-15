@@ -1,3 +1,5 @@
 # catalog.json is signed byte for byte: git must never change its line endings.
 catalog.json -text
 catalog.json.sig -text
+# Icons are hashed in the catalog byte for byte, as they are on disk.
+*.svg -text
