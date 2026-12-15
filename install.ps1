@@ -2,13 +2,22 @@
 #
 #   irm https://raw.githubusercontent.com/rouges78/Rouges-Suite/main/install.ps1 | iex
 #
+# With apps too (ids from the catalog), either form:
+#
+#   & ([scriptblock]::Create((irm https://raw.githubusercontent.com/rouges78/Rouges-Suite/main/install.ps1))) -Apps pdfking,ftp
+#   $env:ROUGES_APPS = 'pdfking,ftp'; irm https://raw.githubusercontent.com/rouges78/Rouges-Suite/main/install.ps1 | iex
+#
 # Reads the latest launcher from the catalog, downloads RougesSetup.exe, checks its size and SHA-256 and runs it:
 # the launcher installs itself in %LOCALAPPDATA%\Rouges\Launcher and opens.
 # The catalog comes from the same repository as this script, so it is trusted as much as the script itself;
 # its signature is checked by the launcher, which refuses a catalog that is not signed.
 # (ASCII only: "irm | iex" does not always keep the encoding.)
 
+param([string[]]$Apps = @())
+
 $ErrorActionPreference = 'Stop'
+if (-not $Apps -and $env:ROUGES_APPS) { $Apps = $env:ROUGES_APPS -split ',' }
+$Apps = @($Apps | ForEach-Object { $_ -split ',' } | ForEach-Object { $_.Trim() } | Where-Object { $_ })
 $ProgressPreference = 'SilentlyContinue'   # PowerShell 5's progress bar slows downloads down a lot
 
 $catalogUrl = 'https://raw.githubusercontent.com/rouges78/Rouges-Suite/main/catalog.json'
@@ -61,3 +70,11 @@ try {
     Remove-Item $setup -Force -ErrorAction SilentlyContinue
 }
 Write-Host 'Done: Rouges-Launcher is in the Start menu and on the desktop.'
+
+# The setup has opened the launcher: each app is handed to it (it installs them, with their progress).
+foreach ($id in $Apps) {
+    if ($id -notmatch '^[a-z0-9-]+$') { Write-Host "Skipped, not an app id: $id"; continue }
+    if (-not ($catalog.apps | Where-Object { $_.id -eq $id })) { Write-Host "Skipped, not in the catalog: $id"; continue }
+    Write-Host "Asking the launcher to install $id..."
+    Start-Process -FilePath $installed -ArgumentList '--install-app', $id -Wait
+}
