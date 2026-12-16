@@ -5922,13 +5922,78 @@
       "version": "0.2.4"
     }
   ],
+  "bundles": [
+    {
+      "apps": [
+        "montage",
+        "playvideo",
+        "videoenhancer",
+        "aveditor"
+      ],
+      "id": "video",
+      "name": {
+        "de": "Video",
+        "en": "Video",
+        "es": "Vídeo",
+        "fr": "Vidéo",
+        "it": "Video",
+        "ja": "動画",
+        "pl": "Wideo",
+        "pt": "Vídeo"
+      }
+    },
+    {
+      "apps": [
+        "scanlan",
+        "pc2pc",
+        "optimizer",
+        "recoveryall"
+      ],
+      "id": "network",
+      "name": {
+        "de": "Netzwerk und PC",
+        "en": "Network and PC",
+        "es": "Red y PC",
+        "fr": "Réseau et PC",
+        "it": "Rete e PC",
+        "ja": "ネットワークとPC",
+        "pl": "Sieć i PC",
+        "pt": "Rede e PC"
+      }
+    },
+    {
+      "apps": [
+        "pdfking",
+        "docuextract",
+        "futurenote",
+        "calen"
+      ],
+      "id": "documents",
+      "name": {
+        "de": "Dokumente",
+        "en": "Documents",
+        "es": "Documentos",
+        "fr": "Documents",
+        "it": "Documenti",
+        "ja": "ドキュメント",
+        "pl": "Dokumenty",
+        "pt": "Documentos"
+      }
+    }
+  ],
   "launcher": {
-    "sha256": "5d46b49117e4d54c9fa4f2c7456355cb8a9db3fb4bfa2f1627a4dcdd0fab6dc6",
-    "size": 21332992,
-    "url": "https://github.com/rouges78/Rouges-Suite/releases/download/launcher-v0.1.40/RougesSetup.exe",
-    "version": "0.1.40"
+    "sha256": "450aae4ec699a1bb2581a492862d37d38af29da51805d81886c8f7716c087da6",
+    "size": 21564416,
+    "url": "https://github.com/rouges78/Rouges-Suite/releases/download/launcher-v0.1.41/RougesSetup.exe",
+    "version": "0.1.41"
   },
   "launcher_releases": [
+    {
+      "sha256": "5d46b49117e4d54c9fa4f2c7456355cb8a9db3fb4bfa2f1627a4dcdd0fab6dc6",
+      "size": 21332992,
+      "url": "https://github.com/rouges78/Rouges-Suite/releases/download/launcher-v0.1.40/RougesSetup.exe",
+      "version": "0.1.40"
+    },
     {
       "sha256": "67420ddffcff70d4d722e8ef72481477369ef5a42c77de04ed5ec67cf1d9812d",
       "size": 21261824,
@@ -5982,13 +6047,7 @@
       "size": 21319680,
       "url": "https://github.com/rouges78/Rouges-Suite/releases/download/launcher-v0.1.31/RougesSetup.exe",
       "version": "0.1.31"
-    },
-    {
-      "sha256": "0f59b8841753fc1bf53ab09a3229c2223a46dd7579e046f7beffb939c3cdeeeb",
-      "size": 21288448,
-      "url": "https://github.com/rouges78/Rouges-Suite/releases/download/launcher-v0.1.30/RougesSetup.exe",
-      "version": "0.1.30"
     }
   ],
-  "serial": 324
+  "serial": 325
 }
