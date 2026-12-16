@@ -1357,11 +1357,11 @@
       "name": "DB",
       "package": {
         "exe": "RougesDB.exe",
-        "sha256": "53e6a5df8b5bf43eb335da47c84fccd140efd5343e334c245f99c72e78836f65",
-        "size": 2935526,
-        "url": "https://github.com/rouges78/Rouges-Suite/releases/download/db-v0.2.4/db-0.2.4.zip"
+        "sha256": "829bcd43413bc68784705dd369933b61f408385b6a138f5d44009b0a04e77b58",
+        "size": 3108350,
+        "url": "https://github.com/rouges78/Rouges-Suite/releases/download/db-v0.2.5/db-0.2.5.zip"
       },
-      "released": "2026-11-28",
+      "released": "2026-12-16",
       "screenshots": [
         {
           "caption": {
@@ -1389,7 +1389,7 @@
         "pl": "Lekki klient baz danych",
         "pt": "Cliente de banco de dados leve"
       },
-      "version": "0.2.4"
+      "version": "0.2.5"
     },
     {
       "accent_dark": "#ffa94d",
@@ -6049,5 +6049,5 @@
       "version": "0.1.31"
     }
   ],
-  "serial": 325
+  "serial": 326
 }
