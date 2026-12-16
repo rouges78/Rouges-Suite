@@ -2762,11 +2762,11 @@
       "name": "Mixer",
       "package": {
         "exe": "RougesMixer.exe",
-        "sha256": "2c5e5e628b67d932698f03fdb9ae326c2fe023f8e5545a59a2d1c0deecba1d05",
-        "size": 7573271,
-        "url": "https://github.com/rouges78/Rouges-Suite/releases/download/mixer-v0.1.6/mixer-0.1.6.zip"
+        "sha256": "4f86387fbc1418c6ff09a951b9650f8a14ff6cc1e0899c5af99ca95b337ceeb4",
+        "size": 5432889,
+        "url": "https://github.com/rouges78/Rouges-Suite/releases/download/mixer-v0.1.7/mixer-0.1.7.zip"
       },
-      "released": "2026-11-27",
+      "released": "2026-12-17",
       "screenshots": [
         {
           "caption": {
@@ -2794,7 +2794,7 @@
         "pl": "Głośność dla każdej aplikacji i szybka zmiana urządzenia",
         "pt": "Volume por app e troca rápida de dispositivo"
       },
-      "version": "0.1.6"
+      "version": "0.1.7"
     },
     {
       "accent_dark": "#63e6be",
@@ -6049,5 +6049,5 @@
       "version": "0.1.31"
     }
   ],
-  "serial": 329
+  "serial": 330
 }
