@@ -6064,13 +6064,123 @@
       },
       "id": "calen",
       "name": "Calen",
+      "notes": [
+        {
+          "en": [
+            "Repeating items can now fall on several weekdays or on the n-th weekday of the month (for example the second Tuesday), and an item can remind you more than once.",
+            "Items that last several days are drawn as one continuous bar across the month, and the week view opens at the current hour.",
+            "Reminders show a banner with Done and Snooze, reminders missed while the PC was off or asleep are shown when it wakes up, and snoozes survive a restart.",
+            "Ctrl+Z takes back your last changes, and Ctrl+V on a day pastes an appointment: an invitation is imported, plain text opens a new item already filled in.",
+            "Calen can open .ics files and webcal links from Windows (turn it on from the tray icon), and can keep an always up to date Calen.ics in a folder you choose.",
+            "New shift mode for shift workers: shift types, painting days and rotation cycles.",
+            "Repeating tasks show a habit grid, online meetings have a Join button, and anniversaries show how many years.",
+            "The week view can copy your free times to paste in a message, the agenda shows what comes after its days, and the edit window previews the next occurrences.",
+            "The tray icon tells you what comes next, and a light in the header shows how the sync is going.",
+            "Syncing with a calendar server and refreshing subscribed calendars now download only what changed, and saving no longer slows down the window."
+          ],
+          "it": [
+            "Gli elementi che si ripetono ora possono cadere in più giorni della settimana o nell'n-esimo giorno del mese (per esempio il secondo martedì), e un elemento può avvisarti più di una volta.",
+            "Gli elementi di più giorni sono disegnati come una barra continua nel mese, e la vista Settimana si apre all'ora attuale.",
+            "Gli avvisi mostrano una barra con Fatto e Posticipa, gli avvisi persi mentre il PC era spento o in sospensione compaiono al risveglio, e i posticipi restano anche dopo un riavvio.",
+            "Ctrl+Z annulla le ultime modifiche, e Ctrl+V su un giorno incolla un appuntamento: un invito viene importato, un testo normale apre un nuovo elemento già compilato.",
+            "Calen può aprire i file .ics e i link webcal da Windows (si attiva dall'icona nell'area di notifica) e può tenere un Calen.ics sempre aggiornato in una cartella a tua scelta.",
+            "Nuova modalità turni per chi lavora a turni: tipi di turno, giorni da dipingere e cicli di rotazione.",
+            "Le attività che si ripetono mostrano una griglia delle abitudini, le riunioni online hanno il pulsante Partecipa, e gli anniversari mostrano quanti anni.",
+            "La vista Settimana copia i tuoi orari liberi da incollare in un messaggio, l'agenda mostra cosa viene dopo i suoi giorni, e la finestra di modifica mostra le prossime ripetizioni.",
+            "L'icona nell'area di notifica dice cosa c'è dopo, e una spia nell'intestazione mostra come va la sincronizzazione.",
+            "La sincronizzazione con un server di calendario e l'aggiornamento dei calendari in abbonamento scaricano solo quello che è cambiato, e i salvataggi non rallentano più la finestra."
+          ],
+          "version": "0.3.0"
+        },
+        {
+          "en": [
+            "Items that last several days with a start time but no end time no longer lose their last day when exported or synced.",
+            "Imported .ics files that give an event's length as a duration now show it with the right end.",
+            "Older .ics files that are not in UTF-8 can now be imported, and series with extra dates are flagged for checking."
+          ],
+          "it": [
+            "Gli elementi che durano più giorni con orario di inizio ma senza orario di fine non perdono più l'ultimo giorno quando li esporti o sincronizzi.",
+            "I file .ics che indicano la lunghezza di un evento come durata ora lo mostrano con la fine giusta.",
+            "Ora si possono importare anche i file .ics più vecchi non in UTF-8, e le serie con date aggiuntive sono segnalate da controllare."
+          ],
+          "version": "0.2.4"
+        },
+        {
+          "en": [
+            "If the calendar server refuses your password, Calen stops trying by itself, so your account is not locked out; press Sync now after fixing it.",
+            "When the server suddenly lists far fewer events, pressing Sync now again goes ahead, without bringing back the events you deleted.",
+            "Sync errors are now shown in your language, and other calendar apps see the events you edit in Calen as updated."
+          ],
+          "it": [
+            "Se il server di calendario rifiuta la password, Calen smette di riprovare da solo, così l'account non viene bloccato; dopo averla sistemata premi Sincronizza ora.",
+            "Quando il server elenca di colpo molti meno eventi, premere di nuovo Sincronizza ora fa procedere, senza far tornare gli eventi che hai cancellato.",
+            "Gli errori di sincronizzazione ora sono nella tua lingua, e le altre app di calendario vedono come aggiornati gli eventi che modifichi in Calen."
+          ],
+          "version": "0.2.3"
+        },
+        {
+          "en": [
+            "Calendar server sync no longer strips what Calen does not know (place, attendees, time zones, complex rules) from events you edit here.",
+            "If the server suddenly lists far fewer events than before, Calen stops and deletes nothing here.",
+            "Settings are now saved safely, so a crash cannot damage them."
+          ],
+          "it": [
+            "La sincronizzazione col server di calendario non toglie più agli eventi che modifichi qui ciò che Calen non conosce (luogo, partecipanti, fusi orari, regole complesse).",
+            "Se il server elenca di colpo molti meno eventi di prima, Calen si ferma e non cancella nulla qui.",
+            "Le impostazioni ora si salvano in modo sicuro: un arresto improvviso non può danneggiarle."
+          ],
+          "version": "0.2.2"
+        },
+        {
+          "en": [
+            "Safer calendar server sync: your password is only sent to the server you typed, it is never saved unencrypted, and addresses with a user name inside are refused."
+          ],
+          "it": [
+            "Sincronizzazione col server di calendario più sicura: la password va solo al server che hai scritto, non viene mai salvata in chiaro e gli indirizzi con un nome utente dentro sono rifiutati."
+          ],
+          "version": "0.2.1"
+        },
+        {
+          "en": [
+            "New: sync with a calendar server (CalDAV: Nextcloud, Fastmail, Radicale...). Your items and that calendar are kept equal, both ways. If both change, nothing is lost: your version stays as a copy.",
+            "Exported .ics files now include reminders."
+          ],
+          "it": [
+            "Novità: sincronizzazione con un server di calendario (CalDAV: Nextcloud, Fastmail, Radicale...). I tuoi elementi e quel calendario restano uguali, in entrambe le direzioni. Se cambiano entrambi non si perde nulla: la tua versione resta come copia.",
+            "I file .ics esportati ora contengono anche i promemoria."
+          ],
+          "version": "0.2.0"
+        },
+        {
+          "en": [
+            "The color of each item now goes into exported .ics files and is read back when you import them.",
+            "Settings now say that your items stay on your PC."
+          ],
+          "it": [
+            "Il colore di ogni elemento ora finisce nei file .ics esportati e viene riletto quando li importi.",
+            "Le Impostazioni ora dicono che i tuoi elementi restano sul tuo PC."
+          ],
+          "version": "0.1.14"
+        },
+        {
+          "en": [
+            "The Week view is now a grid of hours: timed items are blocks as long as they last, side by side when they overlap, with a line at the current time. Double-click an empty hour to add an item there.",
+            "Calen now wears the Rouges Suite themes: it follows the one chosen in Rouges@Launcher, or pick another in Settings."
+          ],
+          "it": [
+            "La vista Settimana ora è una griglia di ore: gli elementi con orario sono blocchi lunghi quanto durano, affiancati se si sovrappongono, con una linea sull'ora attuale. Doppio clic su un'ora libera per aggiungere un elemento lì.",
+            "Calen ora usa i temi della Rouges Suite: segue quello scelto in Rouges@Launcher, oppure ne scegli un altro nelle Impostazioni."
+          ],
+          "version": "0.1.13"
+        }
+      ],
       "package": {
         "exe": "RougesCalen.exe",
-        "sha256": "38ef1f5190a0085a2d1404805dd62afc8c2504c5999c3ada002dd4c27055f051",
-        "size": 9907302,
-        "url": "https://github.com/rouges78/Rouges-Suite/releases/download/calen-v0.2.4/calen-0.2.4.zip"
+        "sha256": "9d2f061c65d9f0b1e897542a43f65a93e7cc4acb6594057cd49e043bc3260328",
+        "size": 10539467,
+        "url": "https://github.com/rouges78/Rouges-Suite/releases/download/calen-v0.3.0/calen-0.3.0.zip"
       },
-      "released": "2026-12-12",
+      "released": "2026-12-17",
       "screenshots": [
         {
           "caption": {
@@ -6113,7 +6223,7 @@
         "pl": "Kalendarz i przypomnienia",
         "pt": "Calendário e lembretes"
       },
-      "version": "0.2.4"
+      "version": "0.3.0"
     }
   ],
   "bundles": [
@@ -6243,5 +6353,5 @@
       "version": "0.1.31"
     }
   ],
-  "serial": 334
+  "serial": 335
 }
