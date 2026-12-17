@@ -413,13 +413,133 @@
       },
       "id": "browser",
       "name": "Browser",
+      "notes": [
+        {
+          "en": [
+            "Pages in another language: a button in the toolbar (or @translate) translates the page in place with Google, which finds the page's language by itself; the page's text goes to Google only when you click. Click again for the original.",
+            "The bookmark LED tells what changed: the new lines of a page show in its tooltip, and a click on a green LED unfolds them under the bookmark, with Mark as read.",
+            "The shield menu lists what it blocked on the page (host, type, how many) and lets one host through on that site only.",
+            "@kill closes the other tabs at once; Undo in the notice brings them all back.",
+            "The split view divider can be dragged (double-click for half and half); each space keeps its own split.",
+            "Previous sessions: a copy of the session is kept every hour (the last 24 hours and one a day for a week). In History, any of their spaces can be reopened as a new space. Clear history removes them too.",
+            "Tabs say why they stay awake (pinned, playing, typed text) or in how many minutes they will hibernate; a ring marks the protected ones.",
+            "The space pills show a dot when another space has news, sound or a page loading.",
+            "When the PC runs short of memory, the background tabs used longest ago are hibernated, and hibernated or restored tabs reopen where you were reading.",
+            "The palette and the address bar learn which page you choose for what you type, and put it first."
+          ],
+          "it": [
+            "Pagine in un'altra lingua: un pulsante nella barra (o @translate) traduce la pagina sul posto con Google, che riconosce da solo la lingua; il testo della pagina va a Google solo quando clicchi. Un altro clic torna all'originale.",
+            "Il LED dei segnalibri dice cosa è cambiato: le righe nuove di una pagina compaiono nel suo tooltip, e un clic sul LED verde le apre sotto il segnalibro, con Segna come letto.",
+            "Il menu dello scudo elenca cosa ha bloccato nella pagina (host, tipo, quante volte) e lascia passare un host solo su quel sito.",
+            "@kill chiude subito le altre schede; Annulla nell'avviso le riapre tutte.",
+            "Il divisore della vista divisa si trascina (doppio clic per metà e metà); ogni spazio tiene la sua divisione.",
+            "Sessioni precedenti: ogni ora si tiene una copia della sessione (le ultime 24 ore e una al giorno per una settimana). Nella Cronologia, ogni loro spazio si riapre come spazio nuovo. Cancella cronologia le elimina anche.",
+            "Le schede dicono perché restano sveglie (fissata, audio, testo digitato) o tra quanti minuti si ibernano; un anello segna quelle protette.",
+            "Le pillole degli spazi mostrano un punto quando un altro spazio ha novità, audio o una pagina che carica.",
+            "Quando il PC ha poca memoria si ibernano le schede in background usate meno di recente, e le schede ibernate o ripristinate si riaprono dove stavi leggendo.",
+            "La palette e la barra degli indirizzi imparano quale pagina scegli per ciò che scrivi e la mettono per prima."
+          ],
+          "version": "0.7.0"
+        },
+        {
+          "en": [
+            "The Rouges Suite links now include Snap too, when it is installed."
+          ],
+          "it": [
+            "I link alla Rouges Suite ora comprendono anche Snap, se è installato."
+          ],
+          "version": "0.6.3"
+        },
+        {
+          "en": [
+            "Options → About has a Rouges Suite section that opens your other Rouges apps (Mail, Calen, FutureNote, Kalc+, PDFKing). Only the ones installed on your PC are shown."
+          ],
+          "it": [
+            "Opzioni → Informazioni ha una sezione Rouges Suite che apre le tue altre app Rouges (Mail, Calen, FutureNote, Kalc+, PDFKing). Compaiono solo quelle installate sul tuo PC."
+          ],
+          "version": "0.6.2"
+        },
+        {
+          "en": [
+            "Force dark pages: in Options → General or with @dark, light pages are redrawn in dark colors (images included) at once; the moon in the toolbar gives a site its own colors back."
+          ],
+          "it": [
+            "Forza pagine scure: in Opzioni → Generale o con @dark, le pagine chiare vengono ridisegnate in colori scuri (immagini comprese) all'istante; la luna nella barra in alto ridà a un sito i suoi colori."
+          ],
+          "version": "0.6.1"
+        },
+        {
+          "en": [
+            "Panic button: F1 (or @panic) silences and pauses every page, hides the interface and the other windows and shows a harmless page; F1 again brings everything back. The page is chosen in Options → General.",
+            "Snapshot: the camera in the toolbar, Ctrl+Shift+S or @snap copies the visible page and saves it in Pictures\\Rouges-Browser.",
+            "Video in its own window: while a page plays sound, a button in the toolbar (or @pip) takes its video out into a small window over every other.",
+            "Emoji on tabs: right-click a tab → Emoji… puts one in place of its icon.",
+            "A color of your choice for the interface's highlights, and short interface sounds (off unless you turn them on), in Options → General.",
+            "YouTube Music, SoundCloud and Twitch among the side panels."
+          ],
+          "it": [
+            "Panic button: F1 (o @panic) zittisce e mette in pausa ogni pagina, nasconde l'interfaccia e le altre finestre e mostra una pagina innocua; di nuovo F1 e tutto torna com'era. La pagina si sceglie in Opzioni → Generale.",
+            "Cattura: la fotocamera nella barra in alto, Ctrl+Shift+S o @snap copia la pagina visibile e la salva in Immagini\\Rouges-Browser.",
+            "Video in una finestra a parte: mentre una pagina suona, un pulsante nella barra in alto (o @pip) porta il suo video in una finestrella sopra tutte le altre.",
+            "Emoji sulle schede: tasto destro su una scheda → Emoji… ne mette una al posto della sua icona.",
+            "Un colore a scelta per i dettagli dell'interfaccia e brevi suoni dell'interfaccia (spenti finché non li accendi), in Opzioni → Generale.",
+            "YouTube Music, SoundCloud e Twitch tra i pannelli laterali."
+          ],
+          "version": "0.6.0"
+        },
+        {
+          "en": [
+            "Tabs keep what you type: a page with something written in it is never closed in the background, and idle tabs now close after an hour instead of 5 minutes (Options → General).",
+            "Pinned tabs keep running in the background, so mail and chats go on notifying.",
+            "A welcome on the first start helps bring your bookmarks and make Rouges-Browser the default.",
+            "Search suggestions under the address bar, off unless you turn them on in Options → General.",
+            "Options say what the shield can't block and what happens to saved passwords; About has Report a problem….",
+            "Reader, split view and focus mode left the toolbar: they are in Ctrl+K, their shortcuts and the @ commands, which now have their English names only.",
+            "Spanish, French, German, Portuguese, Polish and Japanese are marked beta until a native speaker checks them.",
+            "A clearer start page, @kill no longer empties the cache, and a lighter sidebar with many bookmarks."
+          ],
+          "it": [
+            "Le schede tengono quello che scrivi: una pagina in cui hai scritto qualcosa non viene mai chiusa in background, e le schede inattive ora si chiudono dopo un'ora invece che dopo 5 minuti (Opzioni → Generale).",
+            "Le schede fissate restano attive in background, così posta e chat continuano a notificare.",
+            "Un benvenuto al primo avvio aiuta a portare i preferiti e a rendere Rouges-Browser il predefinito.",
+            "Suggerimenti di ricerca sotto la barra degli indirizzi, spenti finché non li accendi in Opzioni → Generale.",
+            "Le Opzioni dicono cosa lo scudo non può bloccare e cosa succede alle password salvate; in Informazioni c'è Segnala un problema….",
+            "Lettura, schermo diviso e modalità focus hanno lasciato la barra in alto: sono in Ctrl+K, nelle loro scorciatoie e nei comandi @, che ora hanno solo il nome inglese.",
+            "Spagnolo, francese, tedesco, portoghese, polacco e giapponese sono segnati beta finché un madrelingua non li rivede.",
+            "Una pagina iniziale più chiara, @kill non svuota più la cache, e una barra laterale più leggera con tanti preferiti."
+          ],
+          "version": "0.5.9"
+        },
+        {
+          "en": [
+            "With Rouges-PDFKing installed, a PDF you open in the browser opens in PDFKing: it is saved in Downloads and the tab goes back to the page you were on.",
+            "A PDF in the downloads list opens in PDFKing too; Options → General can keep PDFs in the browser instead."
+          ],
+          "it": [
+            "Con Rouges-PDFKing installato, un PDF aperto nel browser si apre in PDFKing: viene salvato in Download e la scheda torna alla pagina di prima.",
+            "Anche un PDF nella lista dei download si apre in PDFKing; da Opzioni → Generale si possono tenere i PDF nel browser."
+          ],
+          "version": "0.5.8"
+        },
+        {
+          "en": [
+            "Side panels (WhatsApp, Telegram, Instagram…) no longer stay empty after using more windows: opened in another window, the panel is made again there.",
+            "A tab moved to another window, or left by a window you close, no longer shows an empty page: it reloads in the window that shows it."
+          ],
+          "it": [
+            "I pannelli laterali (WhatsApp, Telegram, Instagram…) non restano più vuoti dopo aver usato più finestre: aperto in un'altra finestra, il pannello viene ricreato lì.",
+            "Una scheda spostata in un'altra finestra, o rimasta da una finestra chiusa, non mostra più una pagina vuota: si ricarica nella finestra che la mostra."
+          ],
+          "version": "0.5.7"
+        }
+      ],
       "package": {
         "exe": "RougesBrowser.exe",
-        "sha256": "6bdd33712efd395664ab5b46281037af3c07c73d96af82880ee638f4aa3b09a4",
-        "size": 4291345,
-        "url": "https://github.com/rouges78/Rouges-Suite/releases/download/browser-v0.6.3/browser-0.6.3.zip"
+        "sha256": "97c4a9d6f38253660a84f3572646d1d90f30492abbdfc6131ca0eff0e734358b",
+        "size": 4378937,
+        "url": "https://github.com/rouges78/Rouges-Suite/releases/download/browser-v0.7.0/browser-0.7.0.zip"
       },
-      "released": "2026-12-11",
+      "released": "2026-12-17",
       "screenshots": [],
       "subtitle": {
         "de": "Leichtes Surfen ohne Tracker",
@@ -431,7 +551,7 @@
         "pl": "Lekkie przeglądanie bez trackerów",
         "pt": "Navegação leve e sem rastreadores"
       },
-      "version": "0.6.3"
+      "version": "0.7.0"
     },
     {
       "accent_dark": "#ffd43b",
@@ -6123,5 +6243,5 @@
       "version": "0.1.31"
     }
   ],
-  "serial": 333
+  "serial": 334
 }
