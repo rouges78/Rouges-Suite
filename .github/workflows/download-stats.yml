@@ -1,11 +1,11 @@
-# Weekly snapshot of the release download counts, kept in downloads.csv on the "stats" branch
-# (GitHub only keeps running totals, lost with a deleted release). The table of the week is in the
-# run's summary: Actions > Download stats.
+# Snapshots of the release download counts on the "stats" branch (GitHub only keeps running totals,
+# lost with a deleted release): downloads.csv per app once a week, versions.csv per version every day,
+# to see how fast a new version is picked up. The tables are in the run's summary: Actions > Download stats.
 name: Download stats
 
 on:
   schedule:
-    - cron: "17 6 * * 1" # Mondays
+    - cron: "17 6 * * *" # daily
   workflow_dispatch:
 
 permissions:
@@ -22,7 +22,8 @@ jobs:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
           git fetch origin stats && git show origin/stats:downloads.csv > /tmp/downloads.csv || true
-          python3 .github/scripts/download_stats.py /tmp/downloads.csv >> "$GITHUB_STEP_SUMMARY"
+          git show origin/stats:versions.csv > /tmp/versions.csv 2>/dev/null || true
+          python3 .github/scripts/download_stats.py /tmp/downloads.csv /tmp/versions.csv >> "$GITHUB_STEP_SUMMARY"
 
       - name: Save
         run: |
@@ -33,7 +34,7 @@ jobs:
           else
             git checkout --orphan stats && git rm -rq --cached . && git clean -fdq
           fi
-          cp /tmp/downloads.csv downloads.csv
-          git add downloads.csv
+          cp /tmp/downloads.csv /tmp/versions.csv .
+          git add downloads.csv versions.csv
           git diff --cached --quiet || git commit -qm "Download stats $(date -u +%F)"
           git push origin stats
