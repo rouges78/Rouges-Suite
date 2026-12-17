@@ -47,6 +47,8 @@ It downloads the same `RougesSetup.exe`, checks its SHA-256 and runs it.
 
 ## The apps
 
+<!-- apps -->
+
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | App | |
 |:-:|---|---|
 | <img src="assets/icons/ftp.svg" width="48" alt=""> | **Rouges-FTP** | FTP, FTPS and SFTP file transfer: dual pane, parallel queue with resume, saved sites with passwords in the Windows Credential Manager, and sites imported from or exported to FileZilla. |
@@ -58,9 +60,9 @@ It downloads the same `RougesSetup.exe`, checks its SHA-256 and runs it.
 | <img src="assets/icons/pc2pc.svg" width="48" alt=""> | **Rouges-Pc2Pc** | Lightweight remote desktop: ID and password, no account, hardware encoding at 60 FPS. |
 | <img src="assets/icons/kalc.svg" width="48" alt=""> | **Rouges-Kalc+** | Tape calculator: an editable tape that recalculates as you type, exact calculations. |
 | <img src="assets/icons/playvideo.svg" width="48" alt=""> | **Rouges-PlayVideo** | Video player: any format up to 4K HDR with hardware decoding, seek-bar previews, subtitles and A-B loop. |
+| <img src="assets/icons/scanlan.svg" width="48" alt=""> | **Rouges-ScanLanPc** | LAN scanner and PC diagnostics: finds the devices on the network in seconds, recognises their role and audits Windows PCs: hardware, software to update and health. |
 | <img src="assets/icons/videoenhancer.svg" width="48" alt=""> | **Rouges-VideoEnhancer** | AI video upscaling and frame interpolation: Real-ESRGAN and RIFE on the GPU, a live before/after preview. |
 | <img src="assets/icons/montage.svg" width="48" alt=""> | **Rouges-Montage** | Video editor: a magnetic timeline that turns into tracks with one key, editing from a script transcribed on your PC, node-based colour and export to several formats at once. |
-| <img src="assets/icons/scanlan.svg" width="48" alt=""> | **Rouges-ScanLanPc** | LAN scanner and PC diagnostics: finds the devices on the network in seconds, recognises their role and audits Windows PCs: hardware, software to update and health. |
 | <img src="assets/icons/snap.svg" width="48" alt=""> | **Rouges-Snap** | Screenshots, annotations and recording: capture a region, a window or the full screen with PrtSc and mark it up with arrows, text, numbered steps and pixelation; record the screen as MP4 or GIF. |
 | <img src="assets/icons/optimizer.svg" width="48" alt=""> | **Rouges-Optimizer** | Batch image and texture optimizer: drop hundreds of images or whole folders and convert them in parallel on every CPU core to WebP, AVIF, JPEG or PNG, with power-of-two resizing and a before/after view. |
 | <img src="assets/icons/mixer.svg" width="48" alt=""> | **Rouges-Mixer** | Per-app volume and quick device switch: volume and mute for every app, the default speakers, headphones or microphone in one click, audio profiles and global hotkeys, from the notification area. |
@@ -81,10 +83,14 @@ It downloads the same `RougesSetup.exe`, checks its SHA-256 and runs it.
 | <img src="assets/icons/gamebook.svg" width="48" alt=""> | **Rouges-GamebookStudio** | Gamebooks and visual novels: write gamebooks with numbered paragraphs linked by choices, see the story as a map, give the reader a character sheet, play the book inside the app and export it to PDF, EPUB or playable HTML. |
 | <img src="assets/icons/calen.svg" width="48" alt=""> | **Rouges-Calen** | Calendar with events, tasks, notes, reminders and anniversaries: month, week and agenda views, search, .ics import and export, and Windows notifications even when the window is closed. |
 
+<!-- /apps -->
+
 ## Screenshots
 
 <details>
 <summary><b>See the apps in action</b></summary>
+
+<!-- gallery -->
 
 ### Rouges-FTP
 
@@ -104,6 +110,12 @@ It downloads the same `RougesSetup.exe`, checks its SHA-256 and runs it.
   <img src="assets/screenshots/pdfking-1-90ae1797.png" width="440" alt="A PDF in reading mode, with the page thumbnails" title="A PDF in reading mode, with the page thumbnails">
 </p>
 
+### Rouges-DB
+
+<p>
+  <img src="assets/screenshots/db-1-1f33e992.png" width="440" alt="The demo SQLite database and the query editor" title="The demo SQLite database and the query editor">
+</p>
+
 ### Rouges-Pc2Pc
 
 <p>
@@ -116,22 +128,10 @@ It downloads the same `RougesSetup.exe`, checks its SHA-256 and runs it.
   <img src="assets/screenshots/kalc-1-ee737fbf.png" width="440" alt="Tape, Quick-Bar and keypad" title="Tape, Quick-Bar and keypad">
 </p>
 
-### Rouges-DB
-
-<p>
-  <img src="assets/screenshots/db-1-1f33e992.png" width="440" alt="The demo SQLite database and the query editor" title="The demo SQLite database and the query editor">
-</p>
-
 ### Rouges-PlayVideo
 
 <p>
   <img src="assets/screenshots/playvideo-1-ddf9a42b.png" width="440" alt="Start screen: drop a video or open a file" title="Start screen: drop a video or open a file">
-</p>
-
-### Rouges-VideoEnhancer
-
-<p>
-  <img src="assets/screenshots/videoenhancer-1-eee9e914.png" width="440" alt="AI model, scale and frame interpolation" title="AI model, scale and frame interpolation">
 </p>
 
 ### Rouges-ScanLanPc
@@ -140,12 +140,31 @@ It downloads the same `RougesSetup.exe`, checks its SHA-256 and runs it.
   <img src="assets/screenshots/scanlan-1-26360bbe.png" width="440" alt="The device list, before the first scan" title="The device list, before the first scan">
 </p>
 
+### Rouges-VideoEnhancer
+
+<p>
+  <img src="assets/screenshots/videoenhancer-1-eee9e914.png" width="440" alt="AI model, scale and frame interpolation" title="AI model, scale and frame interpolation">
+</p>
+
 ### Rouges-Montage
 
 <p>
   <img src="assets/screenshots/montage-1-06155851.png" width="440" alt="The magnetic timeline" title="The magnetic timeline">
   <img src="assets/screenshots/montage-2-b16bbeaa.png" width="440" alt="Script with pauses and fillers to clean up" title="Script with pauses and fillers to clean up">
   <img src="assets/screenshots/montage-3-b2748dee.png" width="440" alt="Colour nodes on a clip" title="Colour nodes on a clip">
+</p>
+
+### Rouges-Snap
+
+<p>
+  <img src="assets/screenshots/snap-1-8dc60a52.png" width="440" alt="Capture, record and what happens after" title="Capture, record and what happens after">
+</p>
+
+### Rouges-Optimizer
+
+<p>
+  <img src="assets/screenshots/optimizer-1-2ff6384e.png" width="440" alt="A batch of photos and textures converted to WebP at power-of-two sizes, with the before/after crop" title="A batch of photos and textures converted to WebP at power-of-two sizes, with the before/after crop">
+  <img src="assets/screenshots/optimizer-2-484c6ea5.png" width="440" alt="ABOUT: installed version and what&#x27;s new" title="ABOUT: installed version and what&#x27;s new">
 </p>
 
 ### Rouges-Mixer
@@ -167,12 +186,6 @@ It downloads the same `RougesSetup.exe`, checks its SHA-256 and runs it.
   <img src="assets/screenshots/unpack-1-289618af.png" width="440" alt="An archive opened as a tree: tick what to extract and see what will be created" title="An archive opened as a tree: tick what to extract and see what will be created">
 </p>
 
-### Rouges-Snap
-
-<p>
-  <img src="assets/screenshots/snap-1-8dc60a52.png" width="440" alt="Capture, record and what happens after" title="Capture, record and what happens after">
-</p>
-
 ### Rouges-ClipVault
 
 <p>
@@ -183,13 +196,6 @@ It downloads the same `RougesSetup.exe`, checks its SHA-256 and runs it.
 
 <p>
   <img src="assets/screenshots/env-1-b0bd6a2b.png" width="440" alt="The user PATH with missing folders, a duplicate and an empty entry, before APPLY" title="The user PATH with missing folders, a duplicate and an empty entry, before APPLY">
-</p>
-
-### Rouges-Optimizer
-
-<p>
-  <img src="assets/screenshots/optimizer-1-2ff6384e.png" width="440" alt="A batch of photos and textures converted to WebP at power-of-two sizes, with the before/after crop" title="A batch of photos and textures converted to WebP at power-of-two sizes, with the before/after crop">
-  <img src="assets/screenshots/optimizer-2-484c6ea5.png" width="440" alt="ABOUT: installed version and what&#x27;s new" title="ABOUT: installed version and what&#x27;s new">
 </p>
 
 ### Rouges-Grid
@@ -256,6 +262,8 @@ It downloads the same `RougesSetup.exe`, checks its SHA-256 and runs it.
   <img src="assets/screenshots/calen-2-8c423c5c.png" width="440" alt="New item: event, task, note, reminder or anniversary" title="New item: event, task, note, reminder or anniversary">
 </p>
 
+<!-- /gallery -->
+
 </details>
 
 ## Why a launcher
@@ -297,8 +305,7 @@ desktop app in Rust? Get in touch through [GitHub](https://github.com/rouges78).
 
 ## Made with Slint
 
-Rouges-Launcher, Rouges-FTP, Rouges-FutureNote, Rouges-PDFKing, Rouges-Pc2Pc, Rouges-Kalc+, Rouges-Snap, Rouges-Mixer,
-Rouges-Unpack, Rouges-ClipVault, Rouges-Env, Rouges-Grid, Rouges-Call, Rouges-DocuExtract, Rouges-CCard and Rouges-Calen are built with
+<!-- slint -->Rouges-Launcher, Rouges-FTP, Rouges-FutureNote, Rouges-PDFKing, Rouges-Pc2Pc, Rouges-Kalc+, Rouges-Snap, Rouges-Mixer, Rouges-Unpack, Rouges-ClipVault, Rouges-Env, Rouges-Grid, Rouges-Call, Rouges-DocuExtract, Rouges-CCard and Rouges-Calen<!-- /slint --> are built with
 [Slint](https://slint.dev), used under the Slint Royalty-free License.
 
 <a href="https://slint.dev"><img src="https://github.com/slint-ui/slint/raw/master/logo/MadeWithSlint-logo-whitebg.png" height="60" alt="Made with Slint"></a>
