@@ -1,0 +1,48 @@
+# Report a problem with an app or the launcher. The launcher's REPORT A PROBLEM opens this form with
+# the app, its version, the launcher's version and Windows filled in (fields "app", "version",
+# "launcher", "windows"); .github/workflows/issue-labels.yml then labels the issue "app:<id>".
+name: Report a problem
+description: Something does not work in a Rouges app or in Rouges-Launcher.
+labels: ["bug"]
+body:
+  - type: input
+    id: app
+    attributes:
+      label: App
+      description: Its name as the launcher shows it.
+      placeholder: Rouges-FTP
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: App version
+      placeholder: "0.3.4"
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to make it happen
+      placeholder: |
+        1. Open ...
+        2. Click ...
+  - type: textarea
+    id: expected
+    attributes:
+      label: What I expected
+  - type: input
+    id: launcher
+    attributes:
+      label: Launcher version
+  - type: input
+    id: windows
+    attributes:
+      label: Windows
+  - type: markdown
+    attributes:
+      value: "The launcher opened the folder of the logs next to this page: drag the app's log (`logs\\<app>.log`) into What happened."

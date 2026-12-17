@@ -1,0 +1,27 @@
+# Labels every new problem report "app:<id>" from its App field, matched against the catalog
+# (names as the launcher shows them, "Rouges-FTP", or ids), so the reports can be filtered by app.
+name: Issue labels
+
+on:
+  issues:
+    types: [opened, edited]
+
+permissions:
+  issues: write
+
+jobs:
+  label:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Label
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          NUMBER: ${{ github.event.issue.number }}
+          BODY: ${{ github.event.issue.body }}
+        run: |
+          id=$(python3 .github/scripts/issue_app.py)
+          if [ -n "$id" ]; then
+            gh label create "app:$id" --color ededed --repo "$GITHUB_REPOSITORY" 2>/dev/null || true
+            gh issue edit "$NUMBER" --add-label "app:$id" --repo "$GITHUB_REPOSITORY"
+          fi
