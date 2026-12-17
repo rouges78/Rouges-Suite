@@ -5360,13 +5360,126 @@
       },
       "id": "ccard",
       "name": "CCard",
+      "notes": [
+        {
+          "en": [
+            "The Overview shows the next 12 months of charges, and which months each account has statements for, so a missing statement is easy to spot.",
+            "Each subscription explains why it was recognised, draws its price over time, and shows the last day to cancel a contract with notice.",
+            "Sort the subscriptions by price, next charge, name or last charge; every transaction shows which subscription it belongs to.",
+            "Export the renewals to your calendar (.ics), with a reminder before each charge.",
+            "Cancelled a direct debit? CCard tells you until when the bank must refund the charges taken after it, and writes the refund request. It also reads the SEPA mandate and warns about a new creditor.",
+            "Two services of the same kind (two video or music services, for example) are flagged, and a charge with no email receipt from merchants that always send one is marked.",
+            "Split a subscription with other people: CCard shows your share.",
+            "With Rouges-LightMail, the cancellation email is sent from it and the day it left becomes the proof.",
+            "A statement saved into Downloads while CCard is open is offered with one click; nothing is imported until you confirm.",
+            "UNDO in the status bar after moving a subscription, and the whole app can be driven from the keyboard (Ctrl+1…4, Ctrl+O, Ctrl+F, arrows, Enter, Esc).",
+            "A subscription that moved to a new card can be merged with the old one, and your decisions stay on it when its price or cadence changes.",
+            "The data file is saved so that a power cut leaves either the old file or the new one, never a broken one."
+          ],
+          "it": [
+            "La Panoramica mostra gli addebiti dei prossimi 12 mesi e i mesi coperti dagli estratti di ogni conto, così un estratto mancante salta all'occhio.",
+            "Ogni abbonamento spiega perché è stato riconosciuto, disegna il suo prezzo nel tempo e mostra l'ultimo giorno per disdire un contratto con preavviso.",
+            "Ordina gli abbonamenti per prezzo, prossimo addebito, nome o ultimo addebito; ogni movimento mostra a quale abbonamento appartiene.",
+            "Esporta i rinnovi nel calendario (.ics), con un promemoria prima di ogni addebito.",
+            "Hai revocato un addebito diretto? CCard ti dice fino a quando la banca deve rimborsare gli addebiti arrivati dopo, e scrive la richiesta di rimborso. Legge anche il mandato SEPA e avvisa di un nuovo creditore.",
+            "Due servizi dello stesso tipo (per esempio due servizi video o musicali) vengono segnalati, e un addebito senza ricevuta via email da esercenti che la mandano sempre viene evidenziato.",
+            "Dividi un abbonamento con altre persone: CCard mostra la tua quota.",
+            "Con Rouges-LightMail la disdetta parte da lì e il giorno di invio diventa la prova.",
+            "Un estratto salvato in Download mentre CCard è aperto viene proposto con un clic; niente viene importato finché non confermi.",
+            "ANNULLA nella barra di stato dopo aver spostato un abbonamento, e tutta l'app si usa da tastiera (Ctrl+1…4, Ctrl+O, Ctrl+F, frecce, Invio, Esc).",
+            "Un abbonamento passato a una carta nuova si può unire a quello vecchio, e le tue decisioni restano anche quando cambiano prezzo o cadenza.",
+            "Il file dei dati viene salvato in modo che un'interruzione di corrente lasci il file vecchio o quello nuovo, mai uno rovinato."
+          ],
+          "version": "0.2.3"
+        },
+        {
+          "en": [
+            "EXPORT BACKUP (Settings → Data) saves all your data in one file protected by a password you choose, to move it to another PC or keep it after reinstalling Windows. RESTORE BACKUP brings it back; the data you had is kept next to it.",
+            "No statement yet? TRY WITH SAMPLE DATA shows a made-up year, to see what the app finds. Nothing is saved, and LEAVE SAMPLE DATA brings back your own.",
+            "Statements are read without freezing the window, and a summary says how many transactions are new, how many were already there and what to check.",
+            "Dates that could be day/month or month/day are read the same way for the whole file, with a warning when the file does not make it certain.",
+            "The Overview puts one number first, what your subscriptions cost per month. Charges in other currencies are counted apart, never added to euros.",
+            "A receipt from email now explains only the subscription it belongs to.",
+            "If the app stops on an error, it says so and writes the details to a log for the report.",
+            "New icon."
+          ],
+          "it": [
+            "ESPORTA BACKUP (Impostazioni → Dati) salva tutti i tuoi dati in un file protetto da una password che scegli tu, per spostarli su un altro PC o tenerli dopo aver reinstallato Windows. RIPRISTINA BACKUP li riporta; i dati che avevi restano accanto.",
+            "Nessun estratto ancora? PROVA CON DATI DI ESEMPIO mostra un anno inventato, per vedere cosa trova l'app. Non viene salvato nulla, ed ESCI DAI DATI DI ESEMPIO riporta i tuoi.",
+            "Gli estratti si leggono senza bloccare la finestra, e un riepilogo dice quanti movimenti sono nuovi, quanti c'erano già e cosa controllare.",
+            "Le date che possono essere giorno/mese o mese/giorno si leggono allo stesso modo per tutto il file, con un avviso quando il file non lo rende certo.",
+            "Il Riepilogo mette in evidenza un solo numero, quanto costano i tuoi abbonamenti al mese. Gli addebiti in altre valute sono contati a parte, mai sommati agli euro.",
+            "Una ricevuta dalla posta ora spiega solo l'abbonamento a cui appartiene.",
+            "Se l'app si ferma per un errore lo dice, e scrive i dettagli in un log per la segnalazione.",
+            "Nuova icona."
+          ],
+          "version": "0.2.2"
+        },
+        {
+          "en": [
+            "Rouges-CCard now speaks eight languages: English, Italian, Spanish, French, German, Portuguese, Polish and Japanese. It follows the language chosen in Rouges-Launcher (otherwise the Windows one), the menu at the bottom changes it, and dates and amounts are written the way each language writes them.",
+            "Receipts from email work with Rouges-LightMail: choose one of its accounts and the scan uses the password it already saved, or press READ LIGHTMAIL ARCHIVE to find the receipts in the mail it already downloaded, without connecting, Google and Microsoft accounts included.",
+            "OPEN EMAIL next to a receipt shows that email in Rouges-LightMail (version 0.2.12 or later)."
+          ],
+          "it": [
+            "Rouges-CCard ora parla otto lingue: inglese, italiano, spagnolo, francese, tedesco, portoghese, polacco e giapponese. Segue la lingua scelta in Rouges-Launcher (altrimenti quella di Windows), il menu in basso la cambia, e date e importi sono scritti come si usa in ogni lingua.",
+            "Le ricevute dalla posta funzionano con Rouges-LightMail: scegli uno dei suoi account e la scansione usa la password che ha già salvato, oppure premi LEGGI ARCHIVIO LIGHTMAIL per trovare le ricevute nella posta che ha già scaricato, senza connettersi, account Google e Microsoft compresi.",
+            "APRI EMAIL accanto a una ricevuta mostra quell'email in Rouges-LightMail (dalla versione 0.2.12)."
+          ],
+          "version": "0.2.1"
+        },
+        {
+          "en": [
+            "Excel statements are read as they come from the bank (.xlsx, .xls, .ods), including the .xls files that are really web pages or CSV: no more saving them as CSV first.",
+            "HOW TO GET THE FILE: step-by-step instructions to download the statement from the main Italian banks, PayPal, Revolut, N26, Nexi and American Express.",
+            "If a file shows purchases as positive amounts, as some credit cards do, the app asks and turns the signs around for that account, rows already imported included.",
+            "A PayPal payment that repeats a card charge is no longer counted twice.",
+            "A single yearly charge from a known service (Amazon Prime, for example) shows up at once as a subscription to confirm, instead of after a second year.",
+            "You can rename, merge and separate subscriptions, and turn any transaction into a subscription with the cadence you choose.",
+            "The cancellation date can be changed, the written letter is offered only when the cancellation needs one, and your changes to the letter are kept.",
+            "Optional renewal reminders: when you sign in to Windows, a notification lists the quarterly and yearly renewals of the next 7 days and any charge after a cancellation, even with the app closed.",
+            "The email scan can be cancelled, stops by itself if the server does not answer, and reads only the messages it has not seen yet.",
+            "If the data file cannot be read, the app offers to restore the backup and keeps the damaged file aside instead of stopping."
+          ],
+          "it": [
+            "Gli estratti in Excel si leggono così come escono dalla banca (.xlsx, .xls, .ods), compresi i .xls che in realtà sono pagine web o CSV: non serve più salvarli come CSV.",
+            "COME OTTENERE IL FILE: i passi per scaricare l'estratto dalle principali banche italiane, PayPal, Revolut, N26, Nexi e American Express.",
+            "Se un file mostra gli acquisti come importi positivi, come fanno alcune carte di credito, l'app lo chiede e inverte i segni di quel conto, anche dei movimenti già importati.",
+            "Un pagamento PayPal che ripete un addebito della carta non viene più contato due volte.",
+            "Un solo addebito annuale di un servizio noto (per esempio Amazon Prime) compare subito come abbonamento da confermare, invece che dopo il secondo anno.",
+            "Puoi rinominare, unire e separare gli abbonamenti, e trasformare qualsiasi movimento in un abbonamento con la cadenza che scegli.",
+            "La data della disdetta si può cambiare, la lettera viene proposta solo quando la disdetta la richiede e le tue modifiche alla lettera restano.",
+            "Promemoria di rinnovo facoltativi: all'accesso a Windows una notifica elenca i rinnovi trimestrali e annuali dei prossimi 7 giorni e gli addebiti arrivati dopo una disdetta, anche con l'app chiusa.",
+            "La scansione della posta si può annullare, si ferma da sola se il server non risponde e legge solo i messaggi che non ha ancora visto.",
+            "Se il file dei dati non si legge, l'app propone di ripristinare il backup e mette da parte il file danneggiato invece di bloccarsi."
+          ],
+          "version": "0.2.0"
+        },
+        {
+          "en": [
+            "First version: import CSV statements (banks, PayPal, Revolut) and PDF statements with text, by button or by dropping them on the window; re-importing the same or overlapping statements never duplicates a transaction.",
+            "Recurring charges found by themselves (weekly to yearly), even several subscriptions billed by the same merchant; per month spread, this month's real total, per year, by account or card, next 30 days, silent price increases.",
+            "Cancellation dashboard: link to the provider's manage page, letters for cancellation, telco/TV withdrawal (Law 40/2007) and direct-debit revocation, ready to copy or open in your email; after MARK AS CANCELLED the next statements verify it and raise an alarm if it is charged again.",
+            "Receipts from email: a read-only IMAP scan finds receipts and invoices and matches them to the charges, so a generic APPLE.COM/BILL or PAYPAL charge shows what you actually paid for (for example iCloud+ 200 GB); the password stays in Windows Credential Manager.",
+            "100% local: no bank login, no server; the data is one file encrypted with your Windows account (DPAPI)."
+          ],
+          "it": [
+            "Prima versione: importa gli estratti conto CSV (banche, PayPal, Revolut) e i PDF con testo, con il pulsante o trascinandoli nella finestra; reimportare lo stesso estratto o estratti sovrapposti non duplica mai un movimento.",
+            "Addebiti ricorrenti trovati da soli (da settimanali ad annuali), anche più abbonamenti con lo stesso esercente; totale al mese spalmato, reale del mese, all'anno, per conto o carta, prossimi 30 giorni, rincari silenziosi.",
+            "Cruscotto disdette: link alla pagina di gestione del fornitore, lettere di disdetta, recesso da telefonia/TV (Legge 40/2007) e revoca dell'addebito diretto, da copiare o aprire nella posta; dopo SEGNA COME DISDETTO i prossimi estratti la verificano e scatta l'allarme se l'addebito ripassa.",
+            "Ricevute dalla posta: una scansione IMAP in sola lettura trova ricevute e fatture e le abbina agli addebiti, così un addebito generico APPLE.COM/BILL o PAYPAL mostra cosa hai pagato davvero (per esempio iCloud+ 200 GB); la password resta nel Gestore credenziali di Windows.",
+            "100% locale: nessun accesso alla banca, nessun server; i dati sono un file cifrato con il tuo account Windows (DPAPI)."
+          ],
+          "version": "0.1.0"
+        }
+      ],
       "package": {
         "exe": "RougesCCard.exe",
-        "sha256": "7e21514db8dd1cb311932ba6d13dc335c4cd7349194cd88ce711afba8bfda066",
-        "size": 12180824,
-        "url": "https://github.com/rouges78/Rouges-Suite/releases/download/ccard-v0.2.2/ccard-0.2.2.zip"
+        "sha256": "a7b5d62334b7fcc4a3087be1748445e1a7a2aaf96e38cd0e3923dd9e3f9eb68f",
+        "size": 12597173,
+        "url": "https://github.com/rouges78/Rouges-Suite/releases/download/ccard-v0.2.3/ccard-0.2.3.zip"
       },
-      "released": "2026-12-10",
+      "released": "2026-12-17",
       "screenshots": [
         {
           "caption": {
@@ -5424,7 +5537,7 @@
         "pl": "Subskrypcje i opłaty cykliczne",
         "pt": "Assinaturas e cobranças recorrentes"
       },
-      "version": "0.2.2"
+      "version": "0.2.3"
     },
     {
       "accent_dark": "#f783ac",
@@ -6847,5 +6960,5 @@
       "version": "0.1.32"
     }
   ],
-  "serial": 344
+  "serial": 345
 }
