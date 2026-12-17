@@ -1,0 +1,367 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rouges Suite · Small, fast apps for Windows</title>
+<meta name="description" content="Install one launcher, pick your apps, and they stay up to date by themselves.">
+<link rel="icon" href="https://raw.githubusercontent.com/rouges78/Rouges-Suite/main/assets/launcher-icon.png">
+<!--
+  Download page of the Rouges suite, served by GitHub Pages from docs/. Self-contained: it reads the signed catalog
+  (catalog.json, the same file the launcher reads) from raw.githubusercontent.com and draws it in the language of the
+  visitor. The catalog already carries every text in the 8 languages of the launcher; only the page's own words are here.
+-->
+<style>
+/* Same tokens as Rouges-Launcher src/themes.rs: Rouge Noir, and Carta for light mode. */
+:root {
+  --bg:#0f0f10; --surface:#161618; --surface-alt:#1d1d20; --hover:#232327;
+  --border:#2a2a2e; --border-strong:#3a3a40; --text:#f2f2f2; --text-dim:#9b9ba3;
+  --brand:#ff3b4a; --brand-text:#14060a;
+  --mono: Consolas, "Cascadia Mono", "Courier New", monospace;
+  --sans: "Segoe UI", "Segoe UI Variable", system-ui, -apple-system, Roboto, "Noto Sans JP", sans-serif;
+  color-scheme: dark;
+}
+@media (prefers-color-scheme: light) {
+  :root { --bg:#f4f4f2; --surface:#ffffff; --surface-alt:#f7f7f5; --hover:#efefec; --border:#dcdcd8; --border-strong:#b5b5b0;
+    --text:#111111; --text-dim:#5a5a5a; --brand:#d0182c; --brand-text:#ffffff; color-scheme: light; }
+}
+* { box-sizing:border-box; }
+html { scroll-behavior:smooth; }
+body { margin:0; background:var(--bg); color:var(--text); font:15px/1.55 var(--sans); }
+a { color:inherit; }
+button, input, select { font:inherit; color:inherit; }
+::selection { background:var(--brand); color:var(--brand-text); }
+:focus-visible { outline:2px solid var(--brand); outline-offset:2px; }
+.wrap { max-width:1120px; margin:0 auto; padding:0 20px; }
+.mono { font-family:var(--mono); font-size:11px; letter-spacing:1.2px; text-transform:uppercase; color:var(--text-dim); }
+
+header.top { position:sticky; top:0; z-index:5; background:color-mix(in srgb, var(--bg) 88%, transparent); backdrop-filter:blur(8px); border-bottom:1px solid var(--border); }
+header.top .wrap { display:flex; align-items:center; gap:14px; height:56px; }
+.mark { display:flex; align-items:center; gap:10px; text-decoration:none; font-weight:800; letter-spacing:.5px; }
+.mark img { width:28px; height:28px; }
+.mark b { color:var(--brand); }
+header.top nav { margin-left:auto; display:flex; gap:18px; align-items:center; }
+header.top nav a { text-decoration:none; color:var(--text-dim); font-size:13px; }
+header.top nav a:hover { color:var(--text); }
+select.lang { background:var(--surface); border:1px solid var(--border-strong); height:32px; padding:0 8px; cursor:pointer; }
+
+.hero { text-align:center; padding:56px 0 28px; }
+.hero img.logo { width:96px; height:96px; }
+.hero h1 { font-size:clamp(32px, 6vw, 52px); line-height:1.05; margin:14px 0 10px; letter-spacing:-.5px; }
+.hero p.lead { font-size:18px; color:var(--text-dim); margin:0 auto; max-width:620px; }
+.cta { display:inline-flex; flex-direction:column; align-items:center; gap:2px; margin-top:26px; padding:14px 34px; background:var(--brand); color:var(--brand-text);
+  text-decoration:none; font-weight:800; letter-spacing:1.5px; text-transform:uppercase; font-size:15px; }
+.cta:hover { filter:brightness(1.08); }
+.cta small { font-family:var(--mono); font-weight:400; letter-spacing:1px; font-size:11px; opacity:.85; text-transform:none; }
+.hero .sub { margin-top:12px; font-size:12.5px; color:var(--text-dim); }
+.shot { margin:34px auto 0; max-width:960px; border:1px solid var(--border); background:var(--surface); }
+.shot img { display:block; width:100%; height:auto; }
+
+section { padding:44px 0 8px; }
+h2 { font-size:24px; margin:0 0 18px; display:flex; align-items:baseline; gap:12px; }
+h2 .mono { font-size:11px; }
+.steps { display:grid; grid-template-columns:repeat(auto-fit, minmax(min(100%, 240px), 1fr)); gap:12px; }
+.step { background:var(--surface); border:1px solid var(--border); padding:18px; }
+.step .n { font-family:var(--mono); color:var(--brand); font-size:22px; font-weight:700; }
+.step b { display:block; margin:6px 0 4px; }
+.step p { margin:0; color:var(--text-dim); font-size:14px; }
+.tip { margin-top:12px; border-left:3px solid var(--brand); background:var(--surface); padding:14px 16px; font-size:14px; color:var(--text-dim); }
+.tip b { color:var(--text); }
+details.ps { margin-top:12px; background:var(--surface); border:1px solid var(--border); }
+details.ps summary { cursor:pointer; padding:12px 16px; font-weight:600; }
+details.ps div { padding:0 16px 14px; color:var(--text-dim); font-size:14px; }
+.code { display:flex; gap:8px; align-items:stretch; margin:6px 0 8px; }
+.code code { flex:1; font-family:var(--mono); font-size:13px; background:var(--bg); border:1px solid var(--border); padding:10px 12px; overflow-x:auto; white-space:nowrap; color:var(--text); }
+.btn { border:1px solid var(--border-strong); background:transparent; padding:0 14px; cursor:pointer; font-family:var(--mono); font-size:11px; letter-spacing:1.2px; text-transform:uppercase; }
+.btn:hover { background:var(--hover); }
+
+.tools { display:flex; flex-wrap:wrap; gap:8px; align-items:center; margin-bottom:14px; }
+.tools input { flex:1 1 220px; height:36px; background:var(--surface); border:1px solid var(--border-strong); padding:0 12px; }
+.chip { height:30px; padding:0 12px; border:1px solid var(--border-strong); background:transparent; cursor:pointer; font-family:var(--mono); font-size:11px; letter-spacing:1.2px; text-transform:uppercase; color:var(--text-dim); }
+.chip[aria-pressed="true"] { background:var(--text); color:var(--bg); border-color:var(--text); }
+.grid { display:grid; grid-template-columns:repeat(auto-fill, minmax(min(100%, 300px), 1fr)); gap:12px; }
+.app { position:relative; text-align:left; background:var(--surface); border:1px solid var(--border); padding:16px 16px 16px 19px; cursor:pointer; display:flex; gap:14px; align-items:flex-start; }
+.app::before { content:""; position:absolute; left:0; top:0; bottom:0; width:3px; background:var(--ac); }
+.app:hover { background:var(--hover); border-color:var(--border-strong); }
+.app img { width:44px; height:44px; flex:none; }
+.app .nm { font-weight:700; }
+.app .st { color:var(--ac); font-size:13px; font-weight:600; }
+.app p { margin:4px 0 0; color:var(--text-dim); font-size:13.5px; }
+.tag { display:inline-block; margin-left:6px; padding:1px 6px; border:1px solid var(--border-strong); font-family:var(--mono); font-size:10px; letter-spacing:1px; text-transform:uppercase; color:var(--text-dim); vertical-align:2px; }
+.empty, .err { padding:28px; text-align:center; color:var(--text-dim); background:var(--surface); border:1px solid var(--border); }
+
+.cols { display:grid; grid-template-columns:repeat(auto-fit, minmax(min(100%, 320px), 1fr)); gap:12px; }
+.card { background:var(--surface); border:1px solid var(--border); padding:18px; }
+.card h3 { margin:0 0 6px; font-size:16px; }
+.card p { margin:0; color:var(--text-dim); font-size:14px; }
+footer { margin-top:48px; border-top:1px solid var(--border); padding:24px 0 40px; color:var(--text-dim); font-size:13px; }
+footer .wrap { display:flex; flex-wrap:wrap; gap:16px 28px; align-items:center; }
+footer a { color:var(--text); }
+
+dialog { width:min(880px, 94vw); max-height:90vh; padding:0; border:1px solid var(--border-strong); background:var(--surface); color:var(--text); }
+dialog::backdrop { background:rgba(0,0,0,.6); }
+.dh { display:flex; gap:14px; align-items:center; padding:18px 20px; border-bottom:1px solid var(--border); position:sticky; top:0; background:var(--surface); border-top:3px solid var(--ac); }
+.dh img { width:52px; height:52px; }
+.dh h3 { margin:0; font-size:20px; }
+.dh .x { margin-left:auto; width:36px; height:36px; border:1px solid var(--border-strong); background:transparent; cursor:pointer; font-size:16px; }
+.db { padding:18px 20px 22px; }
+.db > p { margin:0 0 16px; color:var(--text-dim); }
+.feats { list-style:none; margin:0; padding:0; display:grid; gap:10px; }
+.feats li { padding-left:14px; border-left:2px solid var(--ac); }
+.feats b { display:block; }
+.feats span { color:var(--text-dim); font-size:14px; }
+.shots { display:grid; gap:14px; margin-top:20px; }
+.shots figure { margin:0; }
+.shots img { width:100%; height:auto; display:block; border:1px solid var(--border); background:var(--bg); }
+.shots figcaption { margin-top:6px; font-size:13px; color:var(--text-dim); }
+.dfoot { display:flex; gap:10px; flex-wrap:wrap; align-items:center; margin-top:20px; padding-top:16px; border-top:1px solid var(--border); color:var(--text-dim); font-size:13px; }
+.dfoot a.go { background:var(--ac); color:#000; text-decoration:none; padding:8px 16px; font-weight:700; }
+@media (max-width:640px) { header.top nav a { display:none; } .hero { padding-top:36px; } }
+</style>
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a class="mark" href="#"><img src="https://raw.githubusercontent.com/rouges78/Rouges-Suite/main/assets/launcher-icon.png" alt=""><span>ROUGES <b>SUITE</b></span></a>
+  <nav>
+    <a href="#apps" data-t="navApps"></a><a href="#start" data-t="navStart"></a><a href="#trust" data-t="navTrust"></a>
+    <a href="https://github.com/rouges78/Rouges-Suite">GitHub</a>
+    <label><span class="mono" style="position:absolute;left:-9999px" data-t="language"></span><select class="lang" id="lang"></select></label>
+  </nav>
+</div></header>
+
+<main>
+  <div class="wrap hero">
+    <img class="logo" src="https://raw.githubusercontent.com/rouges78/Rouges-Suite/main/assets/launcher-icon.png" alt="Rouges-Launcher">
+    <h1>Rouges Suite</h1>
+    <p class="lead"><b data-t="tagline"></b> <span data-t="lead"></span></p>
+    <a class="cta" id="dl" href="https://github.com/rouges78/Rouges-Suite/releases/latest/download/RougesSetup.exe"><span data-t="download"></span><small id="dlInfo"></small></a>
+    <div class="sub" data-t="platforms"></div>
+    <div class="shot"><picture>
+      <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/rouges78/Rouges-Suite/main/assets/screenshot-light.png">
+      <img src="https://raw.githubusercontent.com/rouges78/Rouges-Suite/main/assets/screenshot-dark.png" width="1600" height="1000" alt="" id="heroShot">
+    </picture></div>
+  </div>
+
+  <section id="start"><div class="wrap">
+    <h2 data-t="startTitle"></h2>
+    <div class="steps">
+      <div class="step"><div class="n">01</div><b data-t="s1"></b><p data-t="s1t"></p></div>
+      <div class="step"><div class="n">02</div><b data-t="s2"></b><p data-t="s2t"></p></div>
+      <div class="step"><div class="n">03</div><b data-t="s3"></b><p data-t="s3t"></p></div>
+    </div>
+    <div class="tip"><b data-t="tipTitle"></b> <span data-t="tip"></span></div>
+    <details class="ps"><summary data-t="psTitle"></summary><div>
+      <div class="code"><code id="psCmd">irm https://raw.githubusercontent.com/rouges78/Rouges-Suite/main/install.ps1 | iex</code><button class="btn" id="copyPs" data-t="copy"></button></div>
+      <span data-t="psText"></span>
+    </div></details>
+  </div></section>
+
+  <section id="apps"><div class="wrap">
+    <h2><span data-t="appsTitle"></span><span class="mono" id="count"></span></h2>
+    <div class="tools"><input type="search" id="q" autocomplete="off"><span id="bundles" style="display:contents"></span></div>
+    <div class="grid" id="grid"><div class="empty" data-t="loading"></div></div>
+  </div></section>
+
+  <section id="trust"><div class="wrap">
+    <h2 data-t="whyTitle"></h2>
+    <div class="cols">
+      <div class="card"><h3 data-t="w1"></h3><p data-t="w1t"></p></div>
+      <div class="card"><h3 data-t="w2"></h3><p data-t="w2t"></p></div>
+      <div class="card"><h3 data-t="w3"></h3><p data-t="w3t"></p></div>
+      <div class="card"><h3 data-t="w4"></h3><p data-t="w4t"></p></div>
+    </div>
+  </div></section>
+</main>
+
+<footer><div class="wrap">
+  <span>Rouges Suite</span>
+  <a href="https://github.com/rouges78/Rouges-Suite">GitHub</a>
+  <a href="https://ko-fi.com/rouges78" data-t="support"></a>
+  <span><span data-t="slint"></span> <a href="https://slint.dev">Slint</a></span>
+</div></footer>
+
+<dialog id="dlg" aria-labelledby="dlgTitle"></dialog>
+
+<script>
+(() => {
+'use strict';
+const REPO = 'https://raw.githubusercontent.com/rouges78/Rouges-Suite/main/';
+const LANGS = { en: 'English', it: 'Italiano', es: 'Español', fr: 'Français', de: 'Deutsch', pt: 'Português', pl: 'Polski', ja: '日本語' };
+// The page's own words. Everything about the apps comes from the catalog, already in these 8 languages.
+const T = {
+  en: { navApps:'Apps', navStart:'Get started', navTrust:'Why', language:'Language', tagline:'Small, fast apps for Windows.', lead:'Install one launcher, pick your apps, and they stay up to date by themselves.',
+    download:'Download Rouges-Launcher', platforms:'Windows 10 and 11 · free · no account', startTitle:'Get started',
+    s1:'Download', s1t:'RougesSetup.exe, with the button above.', s2:'Open it', s2t:'The launcher installs itself and opens. No wizard, no admin rights.', s3:'Pick your apps', s3t:'Click INSTALL on the ones you want. Updates come by themselves.',
+    tipTitle:'"Windows protected your PC"?', tip:'Windows shows this for programs from small developers it has not seen often. Click More info → Run anyway, once: the apps and every update then come through the launcher, which checks each file against the signed catalog.',
+    psTitle:'Prefer no warning at all? Install from PowerShell', psText:'It downloads the same RougesSetup.exe, checks its SHA-256 and runs it.', copy:'Copy', copied:'Copied',
+    appsTitle:'The apps', search:'Search the apps', all:'All', loading:'Loading the catalog…', none:'No app matches.', failed:'The catalog could not be read. The list of apps is also on GitHub:',
+    preview:'preview', web:'web app', features:'What it does', openWeb:'Open in the browser', install:'Install it from Rouges-Launcher', version:'Version', released:'released', close:'Close',
+    whyTitle:'Why a launcher', w1:'One click per app', w1t:'Install, open, update and uninstall each app from its card. Web apps simply open in your browser.', w2:'Always up to date', w2t:'A new version shows up as UPDATE; the launcher updates itself too.',
+    w3:'Clean', w3t:'Apps live in %LOCALAPPDATA%\\Rouges, with a Start menu shortcut and a normal entry in Installed apps. No admin rights, no services.', w4:'Safe and private', w4t:'The catalog is signed and every package is checked against its SHA-256. No account, no telemetry, no ads.',
+    support:'Support on Ko-fi', slint:'Most apps are built with', apps:n => `${n} apps` },
+  it: { navApps:'App', navStart:'Come iniziare', navTrust:'Perché', language:'Lingua', tagline:'App piccole e veloci per Windows.', lead:'Installi un solo launcher, scegli le app, e restano aggiornate da sole.',
+    download:'Scarica Rouges-Launcher', platforms:'Windows 10 e 11 · gratis · nessun account', startTitle:'Come iniziare',
+    s1:'Scarica', s1t:'RougesSetup.exe, con il pulsante qui sopra.', s2:'Aprilo', s2t:'Il launcher si installa da solo e si apre. Nessuna procedura guidata, nessun permesso da amministratore.', s3:'Scegli le app', s3t:'Premi INSTALLA su quelle che vuoi. Gli aggiornamenti arrivano da soli.',
+    tipTitle:'«Windows ha protetto il PC»?', tip:'Windows lo mostra per i programmi di piccoli sviluppatori che vede di rado. Premi Ulteriori informazioni → Esegui comunque, una volta sola: le app e ogni aggiornamento passano poi dal launcher, che controlla ogni file con il catalogo firmato.',
+    psTitle:'Non vuoi nessun avviso? Installa da PowerShell', psText:'Scarica lo stesso RougesSetup.exe, ne controlla lo SHA-256 e lo avvia.', copy:'Copia', copied:'Copiato',
+    appsTitle:'Le app', search:'Cerca tra le app', all:'Tutte', loading:'Lettura del catalogo…', none:'Nessuna app corrisponde.', failed:'Non è stato possibile leggere il catalogo. L\'elenco delle app è anche su GitHub:',
+    preview:'anteprima', web:'app web', features:'Cosa fa', openWeb:'Apri nel browser', install:'Si installa da Rouges-Launcher', version:'Versione', released:'uscita il', close:'Chiudi',
+    whyTitle:'Perché un launcher', w1:'Un clic per app', w1t:'Installa, apri, aggiorna e disinstalla ogni app dalla sua scheda. Le app web si aprono nel browser.', w2:'Sempre aggiornate', w2t:'Una nuova versione compare come AGGIORNA; anche il launcher si aggiorna da solo.',
+    w3:'Pulito', w3t:'Le app stanno in %LOCALAPPDATA%\\Rouges, con il collegamento nel menu Start e una voce normale tra le app installate. Niente permessi da amministratore, niente servizi.', w4:'Sicuro e riservato', w4t:'Il catalogo è firmato e ogni pacchetto è controllato con il suo SHA-256. Nessun account, nessuna telemetria, nessuna pubblicità.',
+    support:'Sostieni su Ko-fi', slint:'Quasi tutte le app sono fatte con', apps:n => `${n} app` },
+  es: { navApps:'Apps', navStart:'Primeros pasos', navTrust:'Por qué', language:'Idioma', tagline:'Apps pequeñas y rápidas para Windows.', lead:'Instala un solo lanzador, elige tus apps y se mantienen al día solas.',
+    download:'Descargar Rouges-Launcher', platforms:'Windows 10 y 11 · gratis · sin cuenta', startTitle:'Primeros pasos',
+    s1:'Descarga', s1t:'RougesSetup.exe, con el botón de arriba.', s2:'Ábrelo', s2t:'El lanzador se instala solo y se abre. Sin asistente ni permisos de administrador.', s3:'Elige tus apps', s3t:'Pulsa INSTALAR en las que quieras. Las actualizaciones llegan solas.',
+    tipTitle:'¿«Windows protegió su PC»?', tip:'Windows lo muestra con programas de desarrolladores pequeños que ve poco. Pulsa Más información → Ejecutar de todas formas, una sola vez: las apps y cada actualización llegan luego por el lanzador, que comprueba cada archivo con el catálogo firmado.',
+    psTitle:'¿Prefieres ningún aviso? Instala desde PowerShell', psText:'Descarga el mismo RougesSetup.exe, comprueba su SHA-256 y lo ejecuta.', copy:'Copiar', copied:'Copiado',
+    appsTitle:'Las apps', search:'Buscar apps', all:'Todas', loading:'Leyendo el catálogo…', none:'Ninguna app coincide.', failed:'No se pudo leer el catálogo. La lista de apps también está en GitHub:',
+    preview:'vista previa', web:'app web', features:'Qué hace', openWeb:'Abrir en el navegador', install:'Se instala desde Rouges-Launcher', version:'Versión', released:'publicada el', close:'Cerrar',
+    whyTitle:'Por qué un lanzador', w1:'Un clic por app', w1t:'Instala, abre, actualiza y desinstala cada app desde su ficha. Las apps web se abren en el navegador.', w2:'Siempre al día', w2t:'Una versión nueva aparece como ACTUALIZAR; el lanzador también se actualiza solo.',
+    w3:'Limpio', w3t:'Las apps viven en %LOCALAPPDATA%\\Rouges, con acceso en el menú Inicio y una entrada normal en Aplicaciones instaladas. Sin permisos de administrador ni servicios.', w4:'Seguro y privado', w4t:'El catálogo está firmado y cada paquete se comprueba con su SHA-256. Sin cuenta, sin telemetría, sin anuncios.',
+    support:'Apoyar en Ko-fi', slint:'Casi todas las apps están hechas con', apps:n => `${n} apps` },
+  fr: { navApps:'Apps', navStart:'Démarrer', navTrust:'Pourquoi', language:'Langue', tagline:'Des apps légères et rapides pour Windows.', lead:'Installez un seul lanceur, choisissez vos apps, et elles restent à jour toutes seules.',
+    download:'Télécharger Rouges-Launcher', platforms:'Windows 10 et 11 · gratuit · sans compte', startTitle:'Démarrer',
+    s1:'Téléchargez', s1t:'RougesSetup.exe, avec le bouton ci-dessus.', s2:'Ouvrez-le', s2t:'Le lanceur s\'installe tout seul et s\'ouvre. Pas d\'assistant, pas de droits administrateur.', s3:'Choisissez vos apps', s3t:'Cliquez sur INSTALLER pour celles que vous voulez. Les mises à jour arrivent toutes seules.',
+    tipTitle:'« Windows a protégé votre ordinateur » ?', tip:'Windows l\'affiche pour les programmes de petits développeurs qu\'il voit rarement. Cliquez sur Informations complémentaires → Exécuter quand même, une seule fois : les apps et chaque mise à jour passent ensuite par le lanceur, qui vérifie chaque fichier avec le catalogue signé.',
+    psTitle:'Aucun avertissement ? Installez depuis PowerShell', psText:'Il télécharge le même RougesSetup.exe, vérifie son SHA-256 et le lance.', copy:'Copier', copied:'Copié',
+    appsTitle:'Les apps', search:'Rechercher une app', all:'Toutes', loading:'Lecture du catalogue…', none:'Aucune app ne correspond.', failed:'Le catalogue n\'a pas pu être lu. La liste des apps est aussi sur GitHub :',
+    preview:'aperçu', web:'app web', features:'Ce qu\'elle fait', openWeb:'Ouvrir dans le navigateur', install:'S\'installe depuis Rouges-Launcher', version:'Version', released:'publiée le', close:'Fermer',
+    whyTitle:'Pourquoi un lanceur', w1:'Un clic par app', w1t:'Installez, ouvrez, mettez à jour et désinstallez chaque app depuis sa fiche. Les apps web s\'ouvrent dans le navigateur.', w2:'Toujours à jour', w2t:'Une nouvelle version apparaît comme METTRE À JOUR ; le lanceur se met aussi à jour.',
+    w3:'Propre', w3t:'Les apps vivent dans %LOCALAPPDATA%\\Rouges, avec un raccourci dans le menu Démarrer et une entrée normale dans Applications installées. Pas de droits administrateur, pas de services.', w4:'Sûr et privé', w4t:'Le catalogue est signé et chaque paquet est vérifié avec son SHA-256. Pas de compte, pas de télémétrie, pas de publicité.',
+    support:'Soutenir sur Ko-fi', slint:'La plupart des apps sont faites avec', apps:n => `${n} apps` },
+  de: { navApps:'Apps', navStart:'Loslegen', navTrust:'Warum', language:'Sprache', tagline:'Kleine, schnelle Apps für Windows.', lead:'Einen Launcher installieren, Apps auswählen – und sie halten sich selbst aktuell.',
+    download:'Rouges-Launcher herunterladen', platforms:'Windows 10 und 11 · kostenlos · ohne Konto', startTitle:'Loslegen',
+    s1:'Herunterladen', s1t:'RougesSetup.exe, mit der Schaltfläche oben.', s2:'Öffnen', s2t:'Der Launcher installiert sich selbst und öffnet sich. Kein Assistent, keine Administratorrechte.', s3:'Apps auswählen', s3t:'Bei den gewünschten Apps auf INSTALLIEREN klicken. Updates kommen von selbst.',
+    tipTitle:'„Der Computer wurde durch Windows geschützt“?', tip:'Windows zeigt das bei Programmen kleiner Entwickler, die es selten sieht. Einmal auf Weitere Informationen → Trotzdem ausführen klicken: Die Apps und jedes Update kommen danach über den Launcher, der jede Datei mit dem signierten Katalog prüft.',
+    psTitle:'Ganz ohne Warnung? Über PowerShell installieren', psText:'Es lädt dieselbe RougesSetup.exe herunter, prüft ihre SHA-256 und startet sie.', copy:'Kopieren', copied:'Kopiert',
+    appsTitle:'Die Apps', search:'Apps durchsuchen', all:'Alle', loading:'Katalog wird gelesen…', none:'Keine App passt.', failed:'Der Katalog konnte nicht gelesen werden. Die Liste der Apps steht auch auf GitHub:',
+    preview:'Vorschau', web:'Web-App', features:'Was sie kann', openWeb:'Im Browser öffnen', install:'Wird über Rouges-Launcher installiert', version:'Version', released:'veröffentlicht am', close:'Schließen',
+    whyTitle:'Warum ein Launcher', w1:'Ein Klick pro App', w1t:'Jede App über ihre Karte installieren, öffnen, aktualisieren und deinstallieren. Web-Apps öffnen sich im Browser.', w2:'Immer aktuell', w2t:'Eine neue Version erscheint als AKTUALISIEREN; auch der Launcher aktualisiert sich selbst.',
+    w3:'Sauber', w3t:'Die Apps liegen in %LOCALAPPDATA%\\Rouges, mit Startmenü-Verknüpfung und einem normalen Eintrag unter Installierte Apps. Keine Administratorrechte, keine Dienste.', w4:'Sicher und privat', w4t:'Der Katalog ist signiert und jedes Paket wird mit seiner SHA-256 geprüft. Kein Konto, keine Telemetrie, keine Werbung.',
+    support:'Auf Ko-fi unterstützen', slint:'Die meisten Apps sind gebaut mit', apps:n => `${n} Apps` },
+  pt: { navApps:'Apps', navStart:'Começar', navTrust:'Porquê', language:'Idioma', tagline:'Apps pequenas e rápidas para Windows.', lead:'Instale um só launcher, escolha as suas apps e elas mantêm-se atualizadas sozinhas.',
+    download:'Transferir Rouges-Launcher', platforms:'Windows 10 e 11 · grátis · sem conta', startTitle:'Começar',
+    s1:'Transfira', s1t:'RougesSetup.exe, com o botão acima.', s2:'Abra-o', s2t:'O launcher instala-se sozinho e abre. Sem assistente, sem direitos de administrador.', s3:'Escolha as apps', s3t:'Clique em INSTALAR nas que quiser. As atualizações chegam sozinhas.',
+    tipTitle:'«O Windows protegeu o PC»?', tip:'O Windows mostra isto para programas de pequenos programadores que vê pouco. Clique em Mais informações → Executar mesmo assim, uma vez: as apps e cada atualização passam depois pelo launcher, que verifica cada ficheiro com o catálogo assinado.',
+    psTitle:'Prefere nenhum aviso? Instale pelo PowerShell', psText:'Transfere o mesmo RougesSetup.exe, verifica o SHA-256 e executa-o.', copy:'Copiar', copied:'Copiado',
+    appsTitle:'As apps', search:'Procurar apps', all:'Todas', loading:'A ler o catálogo…', none:'Nenhuma app corresponde.', failed:'Não foi possível ler o catálogo. A lista das apps também está no GitHub:',
+    preview:'pré-visualização', web:'app web', features:'O que faz', openWeb:'Abrir no navegador', install:'Instala-se pelo Rouges-Launcher', version:'Versão', released:'publicada a', close:'Fechar',
+    whyTitle:'Porquê um launcher', w1:'Um clique por app', w1t:'Instale, abra, atualize e desinstale cada app a partir do seu cartão. As apps web abrem no navegador.', w2:'Sempre atualizadas', w2t:'Uma nova versão aparece como ATUALIZAR; o launcher também se atualiza sozinho.',
+    w3:'Limpo', w3t:'As apps ficam em %LOCALAPPDATA%\\Rouges, com atalho no menu Iniciar e uma entrada normal nas Aplicações instaladas. Sem direitos de administrador, sem serviços.', w4:'Seguro e privado', w4t:'O catálogo é assinado e cada pacote é verificado com o seu SHA-256. Sem conta, sem telemetria, sem anúncios.',
+    support:'Apoiar no Ko-fi', slint:'Quase todas as apps são feitas com', apps:n => `${n} apps` },
+  pl: { navApps:'Aplikacje', navStart:'Jak zacząć', navTrust:'Dlaczego', language:'Język', tagline:'Małe, szybkie aplikacje dla Windows.', lead:'Zainstaluj jeden launcher, wybierz aplikacje, a one same będą aktualne.',
+    download:'Pobierz Rouges-Launcher', platforms:'Windows 10 i 11 · za darmo · bez konta', startTitle:'Jak zacząć',
+    s1:'Pobierz', s1t:'RougesSetup.exe, przyciskiem powyżej.', s2:'Otwórz', s2t:'Launcher sam się instaluje i otwiera. Bez kreatora, bez uprawnień administratora.', s3:'Wybierz aplikacje', s3t:'Kliknij ZAINSTALUJ przy tych, które chcesz. Aktualizacje przychodzą same.',
+    tipTitle:'„System Windows ochronił ten komputer”?', tip:'Windows pokazuje to przy programach małych twórców, których rzadko widzi. Kliknij Więcej informacji → Uruchom mimo to, tylko raz: aplikacje i każda aktualizacja przychodzą potem przez launcher, który sprawdza każdy plik z podpisanym katalogiem.',
+    psTitle:'Bez żadnego ostrzeżenia? Zainstaluj z PowerShell', psText:'Pobiera ten sam RougesSetup.exe, sprawdza jego SHA-256 i go uruchamia.', copy:'Kopiuj', copied:'Skopiowano',
+    appsTitle:'Aplikacje', search:'Szukaj aplikacji', all:'Wszystkie', loading:'Wczytywanie katalogu…', none:'Żadna aplikacja nie pasuje.', failed:'Nie udało się odczytać katalogu. Lista aplikacji jest też na GitHubie:',
+    preview:'podgląd', web:'aplikacja webowa', features:'Co robi', openWeb:'Otwórz w przeglądarce', install:'Instalowana przez Rouges-Launcher', version:'Wersja', released:'wydana', close:'Zamknij',
+    whyTitle:'Dlaczego launcher', w1:'Jedno kliknięcie na aplikację', w1t:'Instaluj, otwieraj, aktualizuj i odinstalowuj każdą aplikację z jej karty. Aplikacje webowe otwierają się w przeglądarce.', w2:'Zawsze aktualne', w2t:'Nowa wersja pojawia się jako AKTUALIZUJ; launcher też aktualizuje się sam.',
+    w3:'Czysto', w3t:'Aplikacje są w %LOCALAPPDATA%\\Rouges, ze skrótem w menu Start i zwykłym wpisem w Zainstalowanych aplikacjach. Bez uprawnień administratora, bez usług.', w4:'Bezpiecznie i prywatnie', w4t:'Katalog jest podpisany, a każdy pakiet sprawdzany jest jego SHA-256. Bez konta, bez telemetrii, bez reklam.',
+    support:'Wesprzyj na Ko-fi', slint:'Większość aplikacji zbudowano w', apps:n => `Aplikacje: ${n}` },
+  ja: { navApps:'アプリ', navStart:'はじめに', navTrust:'特長', language:'言語', tagline:'Windows 向けの小さく速いアプリ。', lead:'ランチャーを 1 つ入れてアプリを選ぶだけ。あとは自動で最新に保たれます。',
+    download:'Rouges-Launcher をダウンロード', platforms:'Windows 10 / 11 · 無料 · アカウント不要', startTitle:'はじめに',
+    s1:'ダウンロード', s1t:'上のボタンから RougesSetup.exe を入手します。', s2:'開く', s2t:'ランチャーが自動でインストールされて開きます。ウィザードも管理者権限も不要です。', s3:'アプリを選ぶ', s3t:'欲しいアプリの「インストール」を押すだけ。更新は自動で届きます。',
+    tipTitle:'「Windows によって PC が保護されました」と出たら', tip:'あまり見かけない小規模開発者のプログラムに Windows が表示するものです。「詳細情報」→「実行」を一度だけ押してください。以降のアプリと更新はすべてランチャー経由で届き、署名付きカタログで各ファイルを確認します。',
+    psTitle:'警告なしで入れたい場合は PowerShell から', psText:'同じ RougesSetup.exe をダウンロードし、SHA-256 を確認して実行します。', copy:'コピー', copied:'コピーしました',
+    appsTitle:'アプリ', search:'アプリを検索', all:'すべて', loading:'カタログを読み込み中…', none:'該当するアプリはありません。', failed:'カタログを読み込めませんでした。アプリ一覧は GitHub にもあります:',
+    preview:'プレビュー', web:'Web アプリ', features:'できること', openWeb:'ブラウザーで開く', install:'Rouges-Launcher からインストール', version:'バージョン', released:'公開日', close:'閉じる',
+    whyTitle:'ランチャーを使う理由', w1:'アプリごとにワンクリック', w1t:'各アプリのカードからインストール、起動、更新、アンインストール。Web アプリはブラウザーで開きます。', w2:'いつも最新', w2t:'新しいバージョンは「更新」として表示され、ランチャー自身も自動更新されます。',
+    w3:'クリーン', w3t:'アプリは %LOCALAPPDATA%\\Rouges に入り、スタートメニューのショートカットとインストール済みアプリへの通常の登録だけ。管理者権限もサービスも不要です。', w4:'安全でプライベート', w4t:'カタログは署名され、各パッケージは SHA-256 で確認されます。アカウント、テレメトリ、広告はありません。',
+    support:'Ko-fi で応援する', slint:'ほとんどのアプリは次で作られています:', apps:n => `${n} 個のアプリ` }
+};
+
+const $ = s => document.querySelector(s);
+const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+const fold = s => String(s ?? '').toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '');
+const safeUrl = u => /^https:\/\//.test(u || '') ? u : '';
+const color = c => /^#[0-9a-f]{3,8}$/i.test(c || '') ? c : 'var(--text-dim)';
+const light = matchMedia('(prefers-color-scheme: light)');
+
+function pickLang() {
+  const asked = new URLSearchParams(location.search).get('lang');
+  if (asked && T[asked]) return asked;
+  try { const saved = localStorage.getItem('rouges-suite:lang'); if (T[saved]) return saved; } catch {}
+  for (const l of navigator.languages || [navigator.language]) { const k = String(l).slice(0, 2).toLowerCase(); if (T[k]) return k; }
+  return 'en';
+}
+let lang = pickLang(), catalog = null, bundle = '', query = '';
+const t = k => T[lang][k] ?? T.en[k];
+const tr = v => (v && (v[lang] || v.en)) || '';
+
+function applyLang() {
+  document.documentElement.lang = lang;
+  document.querySelectorAll('[data-t]').forEach(el => { el.textContent = t(el.dataset.t); });
+  $('#q').placeholder = t('search'); $('#q').setAttribute('aria-label', t('search'));
+  document.title = `Rouges Suite · ${t('tagline')}`;
+  $('#lang').value = lang;
+  render();
+}
+
+function size(n) { return n >= 1e6 ? `${(n / 1e6).toFixed(0)} MB` : `${Math.round(n / 1e3)} KB`; }
+
+function render() {
+  if (!catalog) return;
+  const l = catalog.launcher;
+  if (l) $('#dlInfo').textContent = `v${l.version} · ${size(l.size)}`;
+  const bundles = catalog.bundles || [];
+  $('#bundles').innerHTML = [['', t('all')], ...bundles.map(b => [b.id, tr(b.name)])]
+    .map(([id, name]) => `<button class="chip" data-b="${esc(id)}" aria-pressed="${bundle === id}">${esc(name)}</button>`).join('');
+  $('#bundles').querySelectorAll('[data-b]').forEach(b => b.onclick = () => { bundle = b.dataset.b; render(); });
+  const inBundle = bundle ? new Set((bundles.find(b => b.id === bundle) || {}).apps || []) : null;
+  const list = catalog.apps.filter(a => (!inBundle || inBundle.has(a.id)) &&
+    (!query || fold([a.name, tr(a.subtitle), tr(a.description), ...(a.features || []).map(f => tr(f.title))].join(' ')).includes(fold(query))));
+  $('#count').textContent = t('apps')(catalog.apps.length);
+  $('#grid').innerHTML = list.map(a => `
+    <button class="app" data-id="${esc(a.id)}" style="--ac:${color(light.matches ? a.accent_light : a.accent_dark)}">
+      ${a.icon_svg ? `<img src="${esc(safeUrl(a.icon_svg.url))}" alt="" loading="lazy" width="44" height="44">` : ''}
+      <span><span class="nm">Rouges-${esc(a.name)}</span>${a.stage === 'preview' ? `<span class="tag">${esc(t('preview'))}</span>` : ''}${a.url ? `<span class="tag">${esc(t('web'))}</span>` : ''}
+        <div class="st">${esc(tr(a.subtitle))}</div><p>${esc(tr(a.description))}</p></span>
+    </button>`).join('') || `<div class="empty">${esc(t('none'))}</div>`;
+  $('#grid').querySelectorAll('.app').forEach(b => b.onclick = () => openApp(b.dataset.id));
+}
+
+function openApp(id) {
+  const a = catalog.apps.find(x => x.id === id); if (!a) return;
+  const d = $('#dlg');
+  d.style.setProperty('--ac', color(light.matches ? a.accent_light : a.accent_dark));
+  const shots = (a.screenshots || []).map(s => `<figure><img src="${esc(safeUrl(s.url))}" alt="${esc(tr(s.caption))}" loading="lazy"><figcaption>${esc(tr(s.caption))}</figcaption></figure>`).join('');
+  d.innerHTML = `
+    <div class="dh">${a.icon_svg ? `<img src="${esc(safeUrl(a.icon_svg.url))}" alt="">` : ''}
+      <div><h3 id="dlgTitle">Rouges-${esc(a.name)}</h3><div class="mono">${esc(tr(a.subtitle))}</div></div>
+      <button class="x" aria-label="${esc(t('close'))}">✕</button></div>
+    <div class="db">
+      <p>${esc(tr(a.description))}</p>
+      ${(a.features || []).length ? `<div class="mono" style="margin-bottom:10px">${esc(t('features'))}</div><ul class="feats">${a.features.map(f => `<li>${f.title ? `<b>${esc(tr(f.title))}</b>` : ''}<span>${esc(tr(f.text))}</span></li>`).join('')}</ul>` : ''}
+      ${shots ? `<div class="shots">${shots}</div>` : ''}
+      <div class="dfoot">
+        ${a.url ? `<a class="go" href="${esc(safeUrl(a.url))}" target="_blank" rel="noopener">${esc(t('openWeb'))}</a>` : `<a class="go" href="#start">${esc(t('install'))}</a>`}
+        <span>${esc(t('version'))} ${esc(a.version)}${a.released ? ` · ${esc(t('released'))} ${esc(new Date(a.released + 'T12:00:00').toLocaleDateString(lang))}` : ''}</span>
+      </div>
+    </div>`;
+  d.querySelector('.x').onclick = () => d.close();
+  d.querySelector('.go[href="#start"]')?.addEventListener('click', () => d.close());
+  d.showModal();
+  d.scrollTop = 0;
+}
+$('#dlg').addEventListener('click', e => { if (e.target === e.currentTarget) e.currentTarget.close(); });
+
+$('#lang').innerHTML = Object.entries(LANGS).map(([k, v]) => `<option value="${k}">${v}</option>`).join('');
+$('#lang').onchange = e => { lang = e.target.value; try { localStorage.setItem('rouges-suite:lang', lang); } catch {} applyLang(); };
+$('#q').oninput = e => { query = e.target.value.trim(); render(); };
+$('#copyPs').onclick = async e => {
+  try { await navigator.clipboard.writeText($('#psCmd').textContent); e.target.textContent = t('copied'); setTimeout(() => e.target.textContent = t('copy'), 1500); } catch {}
+};
+light.addEventListener('change', render);
+applyLang();
+
+fetch(REPO + 'catalog.json', { cache: 'no-cache' })
+  .then(r => { if (!r.ok) throw new Error(r.status); return r.json(); })
+  .then(c => { catalog = c; render(); })
+  .catch(() => {
+    $('#grid').innerHTML = `<div class="err">${esc(t('failed'))} <a href="https://github.com/rouges78/Rouges-Suite#the-apps">github.com/rouges78/Rouges-Suite</a></div>`;
+  });
+})();
+</script>
+</body>
+</html>
