@@ -2880,11 +2880,115 @@
       },
       "id": "mixer",
       "name": "Mixer",
+      "notes": [
+        {
+          "en": [
+            "The icon in the notification area now shows the output level with three small bars, crossed out when the sound is muted.",
+            "Push-to-talk and push-to-mute now put the microphone back the way it was before you pressed the keys.",
+            "The profile tab now says right away when the active profile no longer matches, as soon as you move a volume."
+          ],
+          "it": [
+            "L'icona nell'area di notifica ora mostra il livello dell'uscita con tre piccole barre, barrate quando l'audio è muto.",
+            "Parla tenendo premuto e muto tenendo premuto ora rimettono il microfono com'era prima di premere i tasti.",
+            "La scheda dei profili ora dice subito quando il profilo attivo non corrisponde più, appena sposti un volume."
+          ],
+          "version": "0.1.8"
+        },
+        {
+          "en": [
+            "Each app in the mixer now shows its icon next to its name.",
+            "Double-click an app's name to bring its window to the front: handy to find the tab or program that is making noise.",
+            "Ctrl+click (or right-click) an app's mute button to hear only that app; do it again to give the others their sound back.",
+            "Lock a level: other programs can no longer change the volume of an app or device you have locked.",
+            "Set a volume cap for each output, so headphones never go above a safe level.",
+            "New UNDO button and hotkey: takes back the last change of output, input or profile.",
+            "New push-to-talk and push-to-mute hotkeys for the microphone.",
+            "The active profile now says when things are no longer as it set them, with a button to update it; the APPLY button lists what a profile would change.",
+            "Holding a volume hotkey down speeds up after a few steps.",
+            "New COPY DIAGNOSTICS button in the options, to report a problem with all the useful details."
+          ],
+          "it": [
+            "Ogni app nel mixer ora mostra la sua icona accanto al nome.",
+            "Doppio clic sul nome di un'app per portare in primo piano la sua finestra: utile per trovare la scheda o il programma che fa rumore.",
+            "Ctrl+clic (o clic destro) sul muto di un'app per sentire solo quella; di nuovo per ridare l'audio alle altre.",
+            "Blocca un livello: gli altri programmi non possono più cambiare il volume di un'app o di un dispositivo bloccato.",
+            "Imposta un tetto di volume per ogni uscita, così le cuffie non superano mai un livello sicuro.",
+            "Nuovo pulsante e scorciatoia ANNULLA: riporta indietro l'ultimo cambio di uscita, ingresso o profilo.",
+            "Nuove scorciatoie per il microfono: parla tenendo premuto e muto tenendo premuto.",
+            "Il profilo attivo ora dice quando le cose non sono più come le aveva impostate, con un pulsante per aggiornarlo; il pulsante APPLICA elenca cosa cambierebbe un profilo.",
+            "Tenendo premuta una scorciatoia di volume, dopo qualche passo il volume va più veloce.",
+            "Nuovo pulsante COPIA DIAGNOSTICA nelle opzioni, per segnalare un problema con tutti i dettagli utili."
+          ],
+          "version": "0.1.7"
+        },
+        {
+          "en": [
+            "Works with Rouges-Call: the profile chosen in Rouges-Call is applied while a call lasts, and when you hang up the devices and the volume of every app go back as they were."
+          ],
+          "it": [
+            "Funziona con Rouges-Call: il profilo scelto in Rouges-Call viene applicato per tutta la chiamata e, quando riattacchi, i dispositivi e il volume di ogni app tornano come prima."
+          ],
+          "version": "0.1.6"
+        },
+        {
+          "en": [
+            "Opening Rouges-Mixer again while it is already in the notification area now shows its window properly, instead of an empty, see-through one."
+          ],
+          "it": [
+            "Riaprire Rouges-Mixer mentre è già nell'area di notifica ora mostra la finestra come si deve, invece che vuota e trasparente."
+          ],
+          "version": "0.1.5"
+        },
+        {
+          "en": [
+            "Rouges-Mixer now speaks eight languages: English, Italian, Spanish, French, German, Portuguese, Polish and Japanese. It follows the language of Rouges-Launcher or of Windows, and the menu at the bottom of the window changes it.",
+            "New button below the microphone to hear it in the headphones (Windows' \"Listen to this device\").",
+            "The button that deletes a profile shows its ✕ again.",
+            "If the window stops responding, Rouges-Mixer notes where in a hang.log file, to help fix the problem."
+          ],
+          "it": [
+            "Rouges-Mixer ora parla otto lingue: inglese, italiano, spagnolo, francese, tedesco, portoghese, polacco e giapponese. Segue la lingua di Rouges-Launcher o di Windows, e il menu in fondo alla finestra la cambia.",
+            "Nuovo pulsante sotto il microfono per sentirlo in cuffia (\"Ascolta questo dispositivo\" di Windows).",
+            "Il pulsante che elimina un profilo ora mostra di nuovo la ✕.",
+            "Se la finestra smette di rispondere, Rouges-Mixer annota dove in un file hang.log, per aiutare a correggere il problema."
+          ],
+          "version": "0.1.4"
+        },
+        {
+          "en": [
+            "A volume change right after switching device (a hotkey pressed quickly, or a profile) now goes to the new device, not to the previous one."
+          ],
+          "it": [
+            "Un cambio di volume subito dopo il cambio di dispositivo (una scorciatoia premuta in fretta, o un profilo) ora va al dispositivo nuovo e non a quello di prima."
+          ],
+          "version": "0.1.3"
+        },
+        {
+          "en": [
+            "The name at the top of the window now reads ROUGES-MIXER too."
+          ],
+          "it": [
+            "Anche il nome in cima alla finestra ora è ROUGES-MIXER."
+          ],
+          "version": "0.1.2"
+        },
+        {
+          "en": [
+            "The app is now called Rouges-Mixer everywhere: window title, notification area and its menu.",
+            "Updated the component behind the notification-area icon."
+          ],
+          "it": [
+            "L'app ora si chiama Rouges-Mixer ovunque: titolo della finestra, area di notifica e il suo menu.",
+            "Aggiornato il componente dell'icona nell'area di notifica."
+          ],
+          "version": "0.1.1"
+        }
+      ],
       "package": {
         "exe": "RougesMixer.exe",
-        "sha256": "4f86387fbc1418c6ff09a951b9650f8a14ff6cc1e0899c5af99ca95b337ceeb4",
-        "size": 5432889,
-        "url": "https://github.com/rouges78/Rouges-Suite/releases/download/mixer-v0.1.7/mixer-0.1.7.zip"
+        "sha256": "a49d565b4fb55a352db46b7469daef592436cba49e9fb00d1b2dc3ba6cb1f493",
+        "size": 5433447,
+        "url": "https://github.com/rouges78/Rouges-Suite/releases/download/mixer-v0.1.8/mixer-0.1.8.zip"
       },
       "released": "2026-12-17",
       "screenshots": [
@@ -2914,7 +3018,7 @@
         "pl": "Głośność dla każdej aplikacji i szybka zmiana urządzenia",
         "pt": "Volume por app e troca rápida de dispositivo"
       },
-      "version": "0.1.7"
+      "version": "0.1.8"
     },
     {
       "accent_dark": "#63e6be",
@@ -6586,5 +6690,5 @@
       "version": "0.1.32"
     }
   ],
-  "serial": 340
+  "serial": 341
 }
