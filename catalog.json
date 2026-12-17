@@ -2929,13 +2929,87 @@
       },
       "id": "twinfinder",
       "name": "TwinFinder",
+      "notes": [
+        {
+          "en": [
+            "New Rouge Noir look, and by default the app now uses the theme chosen in Rouges-Launcher. The Theme menu in the header can also follow Windows instead.",
+            "In each group of duplicates the part of the path that tells the copies apart is in bold, while the folders they share are dimmed.",
+            "New By folder menu above the duplicates: with one click select every copy in a folder, keep a folder's copies as the originals, or leave a folder alone.",
+            "A bar above the duplicates shows which folders waste the most space; click a folder to see only its groups.",
+            "Keyboard triage: J and K move between groups, 1 to 9 choose the copy to keep, Space ticks or unticks the copies of the group, Ctrl+Enter opens the confirmation.",
+            "After moving copies to the Recycle Bin, TwinFinder saves a copy → original map (twinfinder-relink.json) to help point your projects back at the files that stay.",
+            "Optional \"Find twins here\" entry in the Explorer menu of folders, switched on from the About window. If the app is already open, the folder is added to it.",
+            "Safer cache: a file rewritten with its old date is no longer taken for unchanged, and the app and the command line can now save the cache at the same time.",
+            "Actions on duplicates and orphans now name each file by its path, so a choice can never land on a different file."
+          ],
+          "it": [
+            "Nuovo aspetto Rouge Noir; di default l'app usa ora il tema scelto in Rouges-Launcher. Dal menu Tema nell'intestazione può anche seguire Windows.",
+            "In ogni gruppo di duplicati la parte del percorso che distingue le copie è in grassetto, mentre le cartelle in comune sono attenuate.",
+            "Nuovo menu Per cartella sopra i duplicati: con un clic selezioni tutte le copie di una cartella, tieni come originali quelle di una cartella o lasci stare una cartella.",
+            "Una barra sopra i duplicati mostra le cartelle che sprecano più spazio; un clic su una cartella mostra solo i suoi gruppi.",
+            "Triage da tastiera: J e K passano da un gruppo all'altro, da 1 a 9 scegli la copia da tenere, Spazio spunta o toglie le copie del gruppo, Ctrl+Invio apre la conferma.",
+            "Dopo aver mandato copie nel Cestino, TwinFinder salva una mappa copia → originale (twinfinder-relink.json) per ricollegare i progetti ai file che restano.",
+            "Voce facoltativa \"Trova gemelli qui\" nel menu delle cartelle di Esplora risorse, da attivare nella finestra Informazioni. Se l'app è già aperta, la cartella viene aggiunta lì.",
+            "Cache più sicura: un file riscritto con la vecchia data non passa più per invariato, e l'app e la riga di comando possono salvare la cache nello stesso momento.",
+            "Le azioni su duplicati e orfani indicano ogni file con il suo percorso, così una scelta non può mai finire su un file diverso."
+          ],
+          "version": "0.2.2"
+        },
+        {
+          "en": [
+            "The app now speaks the eight languages of the Rouges suite: English, Italian, Spanish, French, German, Portuguese, Polish and Japanese. It starts in the language chosen in Rouges-Launcher (or in Windows' language), and the menu inside the app lists all eight.",
+            "In the orphan list, the Folder column shows paths in the right order again: the final backslash and the \"(protected)\" label are no longer on the wrong side.",
+            "New app icon, in the style of the rest of the suite."
+          ],
+          "it": [
+            "L'app ora parla le otto lingue della suite Rouges: italiano, inglese, spagnolo, francese, tedesco, portoghese, polacco e giapponese. Parte nella lingua scelta in Rouges-Launcher (o in quella di Windows), e il menu dentro l'app le elenca tutte e otto.",
+            "Nell'elenco degli orfani la colonna Cartella mostra di nuovo i percorsi nell'ordine giusto: la barra finale e l'etichetta \"(protetto)\" non finiscono più dalla parte sbagliata.",
+            "Nuova icona dell'app, nello stile del resto della suite."
+          ],
+          "version": "0.2.1"
+        },
+        {
+          "en": [
+            "Safer on network and removable drives: where Windows would delete a file for good instead of moving it to the Recycle Bin (network shares, USB drives, Bin turned off or too small), the file is left where it is and you are told why.",
+            "Orphan assets now only go to a quarantine folder, and \"Restore from quarantine\" puts them back where they were. The Recycle Bin and permanent delete are gone.",
+            "Orphans are only listed when the search is complete: project files are always read in full, whatever the filters say, and project files that could not be read (or are only in the cloud) are shown so you can check before moving anything.",
+            "UDIM tiles and image sequences count as one asset, and references inside compressed .blend files, DaVinci Resolve .drp and .usdz archives and names written with %20 are found.",
+            "New protected folders: nothing inside them is ever touched, and in a group of duplicates the protected copy is the one kept. System folders and drive roots can no longer be scanned.",
+            "Each tab has its own options, results can be exported to a report, and a warning explains that editing one hardlinked copy edits all of them."
+          ],
+          "it": [
+            "Più sicuro su dischi di rete e rimovibili: dove Windows cancellerebbe un file per sempre invece di metterlo nel Cestino (condivisioni di rete, chiavette USB, Cestino disattivato o troppo piccolo), il file resta dov'è e ti viene detto perché.",
+            "Gli asset orfani ora vanno solo in una cartella di quarantena, e \"Ripristina dalla quarantena\" li rimette dov'erano. Il Cestino e l'eliminazione definitiva non ci sono più.",
+            "Gli orfani compaiono solo se la ricerca è completa: i file di progetto vengono letti sempre tutti, qualunque siano i filtri, e quelli che non si sono potuti leggere (o che sono solo nel cloud) vengono mostrati, così puoi controllare prima di spostare qualcosa.",
+            "Le tile UDIM e le sequenze di immagini contano come un solo asset, e vengono trovati i riferimenti dentro i .blend compressi, i .drp di DaVinci Resolve, gli archivi .usdz e i nomi scritti con %20.",
+            "Nuove cartelle protette: niente al loro interno viene mai toccato, e in un gruppo di duplicati si tiene la copia protetta. Non si possono più analizzare le cartelle di sistema e la radice dei dischi.",
+            "Ogni scheda ha le sue opzioni, i risultati si possono esportare in un report, e un avviso spiega che modificare una copia collegata con hardlink modifica anche le altre."
+          ],
+          "version": "0.2.0"
+        },
+        {
+          "en": [
+            "First version. Finds bit-for-bit duplicate files with BLAKE3 on every core: files with a unique size are skipped, then only the first and last 16 KB are compared, and only the files that still have a twin are read in full.",
+            "For each group you choose which copy to keep; the others go to the Recycle Bin, are replaced by hardlinks (same paths, no extra space) or are deleted. Before touching anything the hashes are checked again.",
+            "Finds orphan assets: textures, models, audio and video that no scene, material or video project mentions. They can be moved to the Recycle Bin or to a quarantine folder.",
+            "Second scans are almost instant: unchanged files are not read again."
+          ],
+          "it": [
+            "Prima versione. Trova i file duplicati bit a bit con BLAKE3 su tutti i core: i file di dimensione unica vengono scartati, poi si confrontano solo i primi e gli ultimi 16 KB, e si leggono per intero solo i file che hanno ancora un gemello.",
+            "Per ogni gruppo scegli quale copia tenere; le altre vanno nel Cestino, diventano hardlink (stessi percorsi, nessuno spazio in più) o vengono eliminate. Prima di toccare qualsiasi file gli hash vengono ricontrollati.",
+            "Trova gli asset orfani: texture, modelli, audio e video che nessuna scena, materiale o progetto video nomina. Si possono spostare nel Cestino o in una cartella di quarantena.",
+            "Le scansioni successive sono quasi istantanee: i file non cambiati non vengono riletti."
+          ],
+          "version": "0.1.0"
+        }
+      ],
       "package": {
         "exe": "RougesTwinFinder.exe",
-        "sha256": "2116e20571f9d530e82d14eea5d8981e922d4410a09a3e7cc4ceb41df1dce256",
-        "size": 2914165,
-        "url": "https://github.com/rouges78/Rouges-Suite/releases/download/twinfinder-v0.2.1/twinfinder-0.2.1.zip"
+        "sha256": "9783812eb64d2f73a0d4e9462fe924e87067c48fe7053ede7a0aa541e7730b51",
+        "size": 2990761,
+        "url": "https://github.com/rouges78/Rouges-Suite/releases/download/twinfinder-v0.2.2/twinfinder-0.2.2.zip"
       },
-      "released": "2026-11-29",
+      "released": "2026-12-17",
       "screenshots": [
         {
           "caption": {
@@ -2978,7 +3052,7 @@
         "pl": "Zduplikowane pliki i osierocone zasoby",
         "pt": "Arquivos duplicados e assets órfãos"
       },
-      "version": "0.2.1"
+      "version": "0.2.2"
     },
     {
       "accent_dark": "#a9e34b",
@@ -6049,5 +6123,5 @@
       "version": "0.1.31"
     }
   ],
-  "serial": 332
+  "serial": 333
 }
