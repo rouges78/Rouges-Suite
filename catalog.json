@@ -3052,6 +3052,17 @@
       "notes": [
         {
           "en": [
+            "The copy → original map (twinfinder-relink.json) is no longer overwritten when it cannot be read: a damaged one is kept aside, and if the map cannot be saved the error now appears among those of the operation.",
+            "Extra safety check on duplicate actions: a request that names the same group twice is refused."
+          ],
+          "it": [
+            "La mappa copia → originale (twinfinder-relink.json) non viene più sovrascritta quando non si riesce a leggerla: una danneggiata viene messa da parte, e se la mappa non si può salvare l'errore compare tra quelli dell'operazione.",
+            "Un controllo di sicurezza in più sulle azioni sui duplicati: una richiesta che indica lo stesso gruppo due volte viene rifiutata."
+          ],
+          "version": "0.2.3"
+        },
+        {
+          "en": [
             "New Rouge Noir look, and by default the app now uses the theme chosen in Rouges-Launcher. The Theme menu in the header can also follow Windows instead.",
             "In each group of duplicates the part of the path that tells the copies apart is in bold, while the folders they share are dimmed.",
             "New By folder menu above the duplicates: with one click select every copy in a folder, keep a folder's copies as the originals, or leave a folder alone.",
@@ -3125,9 +3136,9 @@
       ],
       "package": {
         "exe": "RougesTwinFinder.exe",
-        "sha256": "9783812eb64d2f73a0d4e9462fe924e87067c48fe7053ede7a0aa541e7730b51",
-        "size": 2990761,
-        "url": "https://github.com/rouges78/Rouges-Suite/releases/download/twinfinder-v0.2.2/twinfinder-0.2.2.zip"
+        "sha256": "c444b7293cae12f5e0663f53a6c6199abe43635024ea52ad25b2815364a43e8d",
+        "size": 2992124,
+        "url": "https://github.com/rouges78/Rouges-Suite/releases/download/twinfinder-v0.2.3/twinfinder-0.2.3.zip"
       },
       "released": "2026-12-17",
       "screenshots": [
@@ -3172,7 +3183,7 @@
         "pl": "Zduplikowane pliki i osierocone zasoby",
         "pt": "Arquivos duplicados e assets órfãos"
       },
-      "version": "0.2.2"
+      "version": "0.2.3"
     },
     {
       "accent_dark": "#a9e34b",
@@ -6459,5 +6470,5 @@
       "version": "0.1.32"
     }
   ],
-  "serial": 337
+  "serial": 338
 }
