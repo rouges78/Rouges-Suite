@@ -4718,6 +4718,19 @@
       "notes": [
         {
           "en": [
+            "For each intercom contact you choose how they reach you: at once, with a soft chime before their voice, or silenced.",
+            "Rouges-Mixer can now see who is in the call and set how loud each person is heard.",
+            "The codes of saved rooms are now encrypted for your Windows account in the settings file."
+          ],
+          "it": [
+            "Per ogni contatto dell'interfono scegli come ti raggiunge: subito, con un suono leggero prima della voce, oppure silenziato.",
+            "Rouges-Mixer ora può vedere chi è in chiamata e regolare quanto si sente ogni persona.",
+            "I codici delle stanze salvate ora sono cifrati per il tuo account Windows nel file delle impostazioni."
+          ],
+          "version": "0.6.10"
+        },
+        {
+          "en": [
             "Intercom: in a call, press INTERCOM on someone's tile (they do the same on yours). From then on, hold Ctrl+F9 to talk to them from any app, without calling. ONLY sends your voice to one contact, SILENCE stops hearing one, and pressing Ctrl+F9 twice calls them.",
             "With intercom contacts, closing the window keeps Rouges-Call in the notification area, listening; it can also start with Windows. A notice tells you who is talking or calling you.",
             "F7 plays the last seconds of the call again.",
@@ -4806,26 +4819,13 @@
             "SUONO DEL PC CON LO SCHERMO in VIDEO lo attiva o lo disattiva, anche durante la chiamata."
           ],
           "version": "0.6.3"
-        },
-        {
-          "en": [
-            "GOOGLE MEET on the start page: NEW MEET starts a Google Workspace (G Suite) meeting and JOIN MEET opens Google Meet, both in your browser.",
-            "VIDEO on the start page: choose the webcam to use in calls, the webcam quality (480p, 720p or 1080p) and the screen sharing quality (3, 6 or 10 Mbit/s). Changes apply the next time the camera or the screen is turned on.",
-            "Your own webcam preview can be shown mirrored or as the others see it."
-          ],
-          "it": [
-            "GOOGLE MEET nella pagina iniziale: NUOVO MEET avvia una riunione di Google Workspace (G Suite) ed ENTRA IN MEET apre Google Meet, entrambi nel browser.",
-            "VIDEO nella pagina iniziale: scegli la webcam da usare nelle chiamate, la qualità della webcam (480p, 720p o 1080p) e quella della condivisione schermo (3, 6 o 10 Mbit/s). Le modifiche valgono dalla prossima accensione di webcam o schermo.",
-            "L'anteprima della tua webcam si può vedere speculare o come la vedono gli altri."
-          ],
-          "version": "0.6.2"
         }
       ],
       "package": {
         "exe": "RougesCall.exe",
-        "sha256": "3577231dd3af3549343985b3a346351d87bdab5621ebea26c8330318dce6f0ec",
-        "size": 14555205,
-        "url": "https://github.com/rouges78/Rouges-Suite/releases/download/call-v0.6.9/call-0.6.9.zip"
+        "sha256": "7afd97bb5f98cf8a7e3d30dd60715f87bad24d971cdf6604790d6b3a2e3b5cd2",
+        "size": 14564598,
+        "url": "https://github.com/rouges78/Rouges-Suite/releases/download/call-v0.6.10/call-0.6.10.zip"
       },
       "released": "2026-12-17",
       "screenshots": [
@@ -4855,7 +4855,7 @@
         "pl": "Rozmowy między komputerami, do 5 osób",
         "pt": "Chamadas de PC para PC, até 5 pessoas"
       },
-      "version": "0.6.9"
+      "version": "0.6.10"
     },
     {
       "accent_dark": "#9ad0c2",
@@ -6690,5 +6690,5 @@
       "version": "0.1.32"
     }
   ],
-  "serial": 341
+  "serial": 342
 }
