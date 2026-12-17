@@ -4484,13 +4484,119 @@
       },
       "id": "call",
       "name": "Call",
+      "notes": [
+        {
+          "en": [
+            "Intercom: in a call, press INTERCOM on someone's tile (they do the same on yours). From then on, hold Ctrl+F9 to talk to them from any app, without calling. ONLY sends your voice to one contact, SILENCE stops hearing one, and pressing Ctrl+F9 twice calls them.",
+            "With intercom contacts, closing the window keeps Rouges-Call in the notification area, listening; it can also start with Windows. A notice tells you who is talking or calling you.",
+            "F7 plays the last seconds of the call again.",
+            "Recordings: whoever records also gets everyone's own microphone without loss, a REAPER project and Audacity labels; F8 adds a marker.",
+            "Each call can leave its minutes as a text file (CALL MINUTES).",
+            "Rooms can be saved and reopened with the same code, and invite links (rouges-call://join/...) open the app.",
+            "Files dropped on the window go to everyone in the call, and an interrupted transfer resumes where it stopped.",
+            "You can point at a shared screen for everyone to see, open a clean window of one person's camera for OBS, and use mute and hang up from the taskbar or a small bar while the window is minimized.",
+            "Rouges-Call answers commands from the command line, Stream Deck or AutoHotkey (--mute, --hangup, --status...) and keeps a single copy open.",
+            "Better sound and video: voices levelled to a common loudness, echo from someone's computer detected, almost nothing sent while nobody speaks, a slow connection gets a smaller camera picture instead of slowing everyone, and the camera is encoded on the graphics card when it can be.",
+            "The start page shows your microphone level, keeps its settings in one panel, and tells what a half-typed room code lacks."
+          ],
+          "it": [
+            "Interfono: in chiamata premi INTERFONO sul riquadro di una persona (lei fa lo stesso sul tuo). Da quel momento tieni premuto Ctrl+F9 per parlarle da qualsiasi app, senza chiamare. SOLO manda la tua voce a un contatto solo, SILENZIA smette di sentirne uno, e premere Ctrl+F9 due volte lo chiama.",
+            "Con contatti dell'interfono, chiudere la finestra lascia Rouges-Call nell'area di notifica, in ascolto; può anche partire con Windows. Un avviso ti dice chi ti sta parlando o chiamando.",
+            "F7 fa riascoltare gli ultimi secondi della chiamata.",
+            "Registrazioni: chi registra riceve anche il microfono di ognuno senza perdite, un progetto REAPER e le etichette per Audacity; F8 aggiunge un segnalibro.",
+            "Ogni chiamata può lasciare il suo verbale in un file di testo (VERBALE DELLE CHIAMATE).",
+            "Le stanze si possono salvare e riaprire con lo stesso codice, e i link di invito (rouges-call://join/...) aprono l'app.",
+            "I file trascinati sulla finestra arrivano a tutti in chiamata, e un trasferimento interrotto riprende da dove si era fermato.",
+            "Puoi indicare un punto dello schermo condiviso a tutti, aprire una finestra pulita della webcam di una persona per OBS, e usare microfono e riaggancio dalla barra delle applicazioni o da una piccola barra mentre la finestra è ridotta a icona.",
+            "Rouges-Call risponde a comandi da riga di comando, Stream Deck o AutoHotkey (--mute, --hangup, --status...) e tiene aperta una sola copia.",
+            "Audio e video migliori: voci portate allo stesso volume, eco dal computer di qualcuno riconosciuta, quasi niente inviato quando nessuno parla, una connessione lenta riceve una webcam più piccola invece di rallentare tutti, e la webcam è codificata dalla scheda video quando si può.",
+            "La pagina iniziale mostra il livello del microfono, raccoglie le impostazioni in un pannello e dice cosa manca a un codice scritto a metà."
+          ],
+          "version": "0.6.9"
+        },
+        {
+          "en": [
+            "During a call you can choose one program (Spotify, a browser, a game) and send only its sound, with or without sharing your screen. \"Automatic\" goes back to the sound following the shared screen or window."
+          ],
+          "it": [
+            "Durante una chiamata puoi scegliere un programma (Spotify, un browser, un gioco) e mandare solo il suo suono, con o senza condividere lo schermo. \"Automatico\" torna al suono che segue lo schermo o la finestra condivisa."
+          ],
+          "version": "0.6.8"
+        },
+        {
+          "en": [
+            "With the webcam on, you can send an open window in its place (an OBS preview, a slide show): the others see it in your webcam's tile, and you can still share the screen on its own."
+          ],
+          "it": [
+            "Con la webcam accesa puoi mandare una finestra aperta al suo posto (l'anteprima di OBS, una presentazione): gli altri la vedono nel riquadro della tua webcam, e puoi comunque condividere lo schermo a parte."
+          ],
+          "version": "0.6.7"
+        },
+        {
+          "en": [
+            "When you share a single window, the others hear only the sound of that window's program, not the rest of your computer.",
+            "Windows of File Explorer, and of programs that would bring the call's own sound with them, send no sound: never the whole computer in their place."
+          ],
+          "it": [
+            "Quando condividi una sola finestra, gli altri sentono solo il suono del programma di quella finestra, non il resto del tuo computer.",
+            "Le finestre di Esplora risorse, e dei programmi che porterebbero con sé il suono della chiamata stessa, non mandano suono: mai tutto il computer al loro posto."
+          ],
+          "version": "0.6.6"
+        },
+        {
+          "en": [
+            "While sharing, you can choose a single window instead of the whole screen: the others see only that window, even when something covers it.",
+            "If the chosen screen or window cannot be shared, sharing stops with a message instead of going on showing what was shared before."
+          ],
+          "it": [
+            "Mentre condividi puoi scegliere una sola finestra invece di tutto lo schermo: gli altri vedono solo quella, anche se qualcosa la copre.",
+            "Se lo schermo o la finestra scelti non si possono condividere, la condivisione si ferma con un messaggio invece di continuare a mostrare quello di prima."
+          ],
+          "version": "0.6.5"
+        },
+        {
+          "en": [
+            "Each person in the call has their own volume: − and + under their picture, from 0 to 200%; a click on the value puts it back to 100%.",
+            "Screen and webcam adapt their quality to the slowest connection, so the picture stays fluid when the network struggles and gets sharp again when it recovers."
+          ],
+          "it": [
+            "Ogni persona in chiamata ha il suo volume: − e + sotto la sua immagine, da 0 a 200%; un clic sul valore lo riporta a 100%.",
+            "Schermo e webcam adattano la qualità alla connessione più lenta: l'immagine resta fluida quando la rete fatica e torna nitida quando si riprende."
+          ],
+          "version": "0.6.4"
+        },
+        {
+          "en": [
+            "When you share your screen, the others also hear what your computer plays (videos, music, games), but not their own voices. Needs Windows 10 version 2004 or newer.",
+            "PC SOUND WITH THE SCREEN in VIDEO turns it on or off, also during a call."
+          ],
+          "it": [
+            "Quando condividi lo schermo, gli altri sentono anche ciò che il tuo computer riproduce (video, musica, giochi), ma non le proprie voci. Serve Windows 10 versione 2004 o successiva.",
+            "SUONO DEL PC CON LO SCHERMO in VIDEO lo attiva o lo disattiva, anche durante la chiamata."
+          ],
+          "version": "0.6.3"
+        },
+        {
+          "en": [
+            "GOOGLE MEET on the start page: NEW MEET starts a Google Workspace (G Suite) meeting and JOIN MEET opens Google Meet, both in your browser.",
+            "VIDEO on the start page: choose the webcam to use in calls, the webcam quality (480p, 720p or 1080p) and the screen sharing quality (3, 6 or 10 Mbit/s). Changes apply the next time the camera or the screen is turned on.",
+            "Your own webcam preview can be shown mirrored or as the others see it."
+          ],
+          "it": [
+            "GOOGLE MEET nella pagina iniziale: NUOVO MEET avvia una riunione di Google Workspace (G Suite) ed ENTRA IN MEET apre Google Meet, entrambi nel browser.",
+            "VIDEO nella pagina iniziale: scegli la webcam da usare nelle chiamate, la qualità della webcam (480p, 720p o 1080p) e quella della condivisione schermo (3, 6 o 10 Mbit/s). Le modifiche valgono dalla prossima accensione di webcam o schermo.",
+            "L'anteprima della tua webcam si può vedere speculare o come la vedono gli altri."
+          ],
+          "version": "0.6.2"
+        }
+      ],
       "package": {
         "exe": "RougesCall.exe",
-        "sha256": "4f78d0abd6cf257fa0816f0c254ce6d25d619cd441bc56dc534ace100d629781",
-        "size": 13874921,
-        "url": "https://github.com/rouges78/Rouges-Suite/releases/download/call-v0.6.8/call-0.6.8.zip"
+        "sha256": "3577231dd3af3549343985b3a346351d87bdab5621ebea26c8330318dce6f0ec",
+        "size": 14555205,
+        "url": "https://github.com/rouges78/Rouges-Suite/releases/download/call-v0.6.9/call-0.6.9.zip"
       },
-      "released": "2026-12-11",
+      "released": "2026-12-17",
       "screenshots": [
         {
           "caption": {
@@ -4518,7 +4624,7 @@
         "pl": "Rozmowy między komputerami, do 5 osób",
         "pt": "Chamadas de PC para PC, até 5 pessoas"
       },
-      "version": "0.6.8"
+      "version": "0.6.9"
     },
     {
       "accent_dark": "#9ad0c2",
@@ -6353,5 +6459,5 @@
       "version": "0.1.31"
     }
   ],
-  "serial": 335
+  "serial": 336
 }
