@@ -1092,13 +1092,123 @@
       },
       "id": "pc2pc",
       "name": "Pc2Pc",
+      "notes": [
+        {
+          "en": [
+            "While someone controls this computer, a red frame around the screens says who it is. The person controlling does not see it.",
+            "Ctrl+Alt+Backspace (or Pause, or F12, whichever is free; the frame says which) ends the session straight from this computer's keyboard.",
+            "Less memory used: started hidden with Windows, the app weighs less until it is opened, and the remote window reuses its buffers instead of allocating one per frame."
+          ],
+          "it": [
+            "Mentre qualcuno controlla questo computer, una cornice rossa intorno agli schermi dice chi è. Chi controlla non la vede.",
+            "Ctrl+Alt+Backspace (o Pausa, o F12, quella libera: la dice la cornice) chiude la sessione direttamente dalla tastiera di questo computer.",
+            "Meno memoria: avviata nascosta con Windows, l'app pesa meno finché non la apri, e la finestra remota riusa i suoi buffer invece di crearne uno per fotogramma."
+          ],
+          "version": "0.7.4"
+        },
+        {
+          "en": [
+            "The bar of the remote window now also shows the video format in use next to the encoder, for example \"NVENC · AV1\" or \"AMF · H.265\"."
+          ],
+          "it": [
+            "La barra della finestra remota ora mostra anche il formato video in uso accanto all'encoder, per esempio \"NVENC · AV1\" o \"AMF · H.265\"."
+          ],
+          "version": "0.7.3"
+        },
+        {
+          "en": [
+            "A SAVE button in the remote window's bar adds the computer you are connected to among your devices, with the name you choose, or renames it if it is already there.",
+            "Sharper and smoother picture: the stream goes up to 40 Mbit/s, the video is decoded by your graphics card, and frames follow your screen's refresh rate, up to 120 a second.",
+            "When both computers' graphics cards support them, the picture travels as AV1 or H.265, which need less bandwidth for the same quality.",
+            "If the connection drops, the window stays open and connects again by itself for up to 5 minutes."
+          ],
+          "it": [
+            "Un pulsante SALVA nella barra della finestra remota aggiunge il computer a cui sei collegato ai tuoi dispositivi, con il nome che scegli, o lo rinomina se c'è già.",
+            "Immagine più nitida e fluida: il flusso arriva a 40 Mbit/s, il video lo decodifica la scheda video e i fotogrammi seguono la frequenza del tuo schermo, fino a 120 al secondo.",
+            "Quando le schede video dei due computer li supportano, l'immagine viaggia in AV1 o H.265, che a parità di qualità usano meno banda.",
+            "Se la connessione cade, la finestra resta aperta e si ricollega da sola per un massimo di 5 minuti."
+          ],
+          "version": "0.7.2"
+        },
+        {
+          "en": [
+            "Rouges-Pc2Pc now also speaks Spanish, French, German, Portuguese, Polish and Japanese: it follows the language of the launcher or of Windows, and the language menu in SETTINGS lists all eight.",
+            "A computer's own key is now remembered only under the ID you called: another computer can no longer slip its key in under a different ID."
+          ],
+          "it": [
+            "Rouges-Pc2Pc ora parla anche spagnolo, francese, tedesco, portoghese, polacco e giapponese: segue la lingua del launcher o quella di Windows, e il menu della lingua in IMPOSTAZIONI le elenca tutte e otto.",
+            "La chiave propria di un computer ora si ricorda solo sotto l'ID che hai chiamato: un altro computer non può più infilare la sua chiave sotto un ID diverso."
+          ],
+          "version": "0.7.1"
+        },
+        {
+          "en": [
+            "The app and the system service now keep a log of starts, sessions and errors, to find out what went wrong; passwords never end up in it.",
+            "Wrong passwords from one address now lock out only that address, for 10 minutes: whoever knows your ID can no longer change your password or suspend unattended access.",
+            "The fixed password of unattended access now needs at least 10 characters and counts capitals, with an indicator of how strong it is; update both computers to 0.7 to use it.",
+            "Each computer now also has a key of its own: after the first connection, recents, saved devices and invitation links go straight to it, and nobody can send you elsewhere.",
+            "The video bitrate now follows the connection: smoother over slow or distant connections, without the delay of a queue that keeps growing.",
+            "Sharing the keyboard and mouse moved to the DEVICES page.",
+            "Permissions during a session, invitation links and sharp text are always on and left the settings; waking a computer through another Rouges-Pc2Pc, which worked without a password, is gone."
+          ],
+          "it": [
+            "L'app e il servizio di sistema ora tengono un log di avvii, sessioni ed errori, per capire cosa è andato storto; le password non ci finiscono mai.",
+            "Le password errate da un indirizzo ora chiudono fuori solo quell'indirizzo, per 10 minuti: chi conosce il tuo ID non può più cambiarti la password o sospendere l'accesso non presidiato.",
+            "La password fissa dell'accesso non presidiato ora vuole almeno 10 caratteri e conta le maiuscole, con un indicatore della sua robustezza; aggiorna entrambi i computer alla 0.7 per usarla.",
+            "Ogni computer ora ha anche una chiave sua: dopo il primo collegamento recenti, dispositivi salvati e link d'invito vanno dritti a lei, e nessuno può mandarti altrove.",
+            "Il bitrate del video ora segue la connessione: più fluido sulle connessioni lente o lontane, senza il ritardo di una coda che continua a crescere.",
+            "La condivisione di tastiera e mouse si è spostata nella pagina DISPOSITIVI.",
+            "Permessi durante una sessione, link d'invito e testo nitido sono sempre attivi e sono usciti dalle impostazioni; la sveglia di un computer tramite un altro Rouges-Pc2Pc, che funzionava senza password, non c'è più."
+          ],
+          "version": "0.7.0"
+        },
+        {
+          "en": [
+            "With the system service, privacy mode also switches off the controlled computer's monitors: only the viewer sees the screen, also on the lock screen and UAC prompts. The monitors come back on when privacy or the session ends.",
+            "A controlled computer that is locked, with its screen in power saving, now turns the screen back on when you connect.",
+            "Quitting the app from the notification area during a recording now saves the recording instead of leaving an unreadable file."
+          ],
+          "it": [
+            "Con il servizio di sistema la modalità privacy spegne anche i monitor del computer controllato: lo schermo resta visibile solo a chi controlla, anche nella schermata di blocco e nelle finestre UAC. I monitor si riaccendono alla fine della privacy o della sessione.",
+            "Un computer controllato bloccato, con lo schermo in risparmio energetico, ora riaccende lo schermo quando ti colleghi.",
+            "Uscendo dall'app dall'area di notifica durante una registrazione, la registrazione viene salvata invece di restare un file illeggibile."
+          ],
+          "version": "0.6.3"
+        },
+        {
+          "en": [
+            "Stopping a recording no longer freezes the remote window for a moment, and quitting the app waits for the recording to be saved.",
+            "Recording works with remote computers that have a very long name.",
+            "When the remote screen changes, a recording continues in a new file instead of damaging the current one.",
+            "Sharing the keyboard and mouse with a computer that still has a version before 0.6 no longer counts as a wrong password there.",
+            "Notices over the remote screen last 6 seconds again; to restart the remote computer, choose Restart a second time within those 6 seconds."
+          ],
+          "it": [
+            "Fermare una registrazione non blocca più per un attimo la finestra remota, e uscendo dall'app si aspetta che la registrazione sia salvata.",
+            "La registrazione funziona anche con computer remoti dal nome molto lungo.",
+            "Quando lo schermo remoto cambia, la registrazione continua in un file nuovo invece di rovinare quello in corso.",
+            "Condividere tastiera e mouse con un computer che ha ancora una versione prima della 0.6 non conta più lì come password sbagliata.",
+            "Gli avvisi sullo schermo remoto tornano a durare 6 secondi; per riavviare il computer remoto scegli di nuovo Riavvia entro quei 6 secondi."
+          ],
+          "version": "0.6.2"
+        },
+        {
+          "en": [
+            "STOP SHARING now brings the page back to normal: it no longer stays as if the keyboard and mouse were still shared."
+          ],
+          "it": [
+            "FERMA LA CONDIVISIONE ora riporta la pagina allo stato normale: non resta più come se tastiera e mouse fossero ancora condivisi."
+          ],
+          "version": "0.6.1"
+        }
+      ],
       "package": {
         "exe": "RougesPc2Pc.exe",
-        "sha256": "f3e5c898c5f1cd66246bbb87009f4bb3c6f93ed5afc514d643d376a92624cdb1",
-        "size": 13404497,
-        "url": "https://github.com/rouges78/Rouges-Suite/releases/download/pc2pc-v0.7.3/pc2pc-0.7.3.zip"
+        "sha256": "19ca434a9b3a413fd85a82278ce14175b8b460d625aba3955deee7ee3a6c7b44",
+        "size": 13420429,
+        "url": "https://github.com/rouges78/Rouges-Suite/releases/download/pc2pc-v0.7.4/pc2pc-0.7.4.zip"
       },
-      "released": "2026-12-03",
+      "released": "2026-12-17",
       "screenshots": [
         {
           "caption": {
@@ -1126,7 +1236,7 @@
         "pl": "Lekki pulpit zdalny",
         "pt": "Área de trabalho remota leve"
       },
-      "version": "0.7.3"
+      "version": "0.7.4"
     },
     {
       "accent_dark": "#f783ac",
@@ -6690,5 +6800,5 @@
       "version": "0.1.32"
     }
   ],
-  "serial": 342
+  "serial": 343
 }
