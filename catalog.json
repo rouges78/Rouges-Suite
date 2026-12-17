@@ -4243,13 +4243,60 @@
       },
       "id": "env",
       "name": "Env",
+      "notes": [
+        {
+          "en": [
+            "PATH: each folder shows the package manager that put it there (Scoop, winget, Chocolatey, Cargo, npm, pipx), folders left behind by an uninstalled program, folders that are junctions, new or moved entries and the total length against the Windows limits; rows can also be reordered from the keyboard.",
+            "Before APPLY you can review every line it will write, undo and redo, and removed variables stay in sight; APPLY no longer overwrites changes made outside Env and stops if they would be lost.",
+            "TERMINAL opens a console that already sees the variables just applied, and Env shows which open programs still see the old environment.",
+            "Export to .env, PowerShell, cmd and Dockerfile, import .env, export without the variables of this PC, compare a backup with now and restore only some variables.",
+            "New tools: which program answers a command and which commands are found in more than one folder, slots to switch runtime versions, links searched in subfolders and repointed to a new target, lists separated by ; edited one entry at a time.",
+            "Env follows the theme and language of Rouges-Launcher while it is open, can be opened from the File Explorer right-click menu, and has a command line (--export, --import, --add-path, --which)."
+          ],
+          "it": [
+            "PATH: ogni cartella mostra il gestore di pacchetti che l'ha aggiunta (Scoop, winget, Chocolatey, Cargo, npm, pipx), le cartelle rimaste da un programma disinstallato, quelle che sono junction, le voci nuove o spostate e la lunghezza totale rispetto ai limiti di Windows; le righe si riordinano anche da tastiera.",
+            "Prima di APPLICA puoi rivedere ogni riga che scriverà, annullare e ripetere, e le variabili tolte restano in vista; APPLICA non sovrascrive più le modifiche fatte fuori da Env e si ferma se andrebbero perse.",
+            "TERMINALE apre una console che vede già le variabili appena applicate, ed Env mostra quali programmi aperti vedono ancora il vecchio ambiente.",
+            "Esportazione in .env, PowerShell, cmd e Dockerfile, importazione da .env, esportazione senza le variabili di questo PC, confronto di un backup con lo stato attuale e ripristino solo di alcune variabili.",
+            "Nuovi strumenti: quale programma risponde a un comando e quali comandi si trovano in più cartelle, slot per cambiare versione dei runtime, collegamenti cercati nelle sottocartelle e spostati su una nuova destinazione, liste separate da ; modificate una voce alla volta.",
+            "Env segue il tema e la lingua di Rouges-Launcher mentre è aperto, si apre dal menu del tasto destro di Esplora file e ha una riga di comando (--export, --import, --add-path, --which)."
+          ],
+          "version": "0.1.2"
+        },
+        {
+          "en": [
+            "Env now speaks the eight languages of the suite: English, Italian, Spanish, French, German, Portuguese, Polish and Japanese. It follows the language chosen in Rouges-Launcher, and the menu in the status bar changes it.",
+            "Numbers and backup dates are written the way each language writes them.",
+            "New icon in the suite's style; the link count and the closing dialog no longer cut off their texts."
+          ],
+          "it": [
+            "Env parla le otto lingue della suite: inglese, italiano, spagnolo, francese, tedesco, portoghese, polacco e giapponese. Segue la lingua scelta in Rouges-Launcher, e il menu nella barra di stato la cambia.",
+            "Numeri e date dei backup si scrivono come nella lingua scelta.",
+            "Nuova icona nello stile della suite; il conteggio dei collegamenti e la finestra di chiusura non tagliano più i testi."
+          ],
+          "version": "0.1.1"
+        },
+        {
+          "en": [
+            "First version: edit user and system environment variables with a preview of the expanded value; changes are written only with APPLY and Windows is notified at once.",
+            "PATH editor: missing folders, duplicates and empty entries are highlighted, rows can be reordered by dragging, CLEAN UP removes the broken ones.",
+            "Create and inspect NTFS junctions and symlinks without mklink; export and import every variable as JSON, with an automatic backup before every change."
+          ],
+          "it": [
+            "Prima versione: modifica delle variabili d'ambiente utente e di sistema con l'anteprima del valore espanso; le modifiche si scrivono solo con APPLICA e Windows ne viene avvisato subito.",
+            "Editor del PATH: cartelle inesistenti, doppioni e voci vuote evidenziati, righe da riordinare trascinandole, PULISCI toglie quelle rotte.",
+            "Creazione e ispezione di junction e symlink NTFS senza mklink; esportazione e importazione di tutte le variabili in JSON, con un backup automatico prima di ogni modifica."
+          ],
+          "version": "0.1.0"
+        }
+      ],
       "package": {
         "exe": "RougesEnv.exe",
-        "sha256": "a78458dbcc97efb4a3df16ca284943259f7e28f5035140936ab7bf7ed3204604",
-        "size": 7863293,
-        "url": "https://github.com/rouges78/Rouges-Suite/releases/download/env-v0.1.1/env-0.1.1.zip"
+        "sha256": "4bf052122ed68aae1594af0810415a6610a79a7879f9b6c42f0be84d7213ef37",
+        "size": 8671349,
+        "url": "https://github.com/rouges78/Rouges-Suite/releases/download/env-v0.1.2/env-0.1.2.zip"
       },
-      "released": "2026-11-28",
+      "released": "2026-12-17",
       "screenshots": [
         {
           "caption": {
@@ -4277,7 +4324,7 @@
         "pl": "Zmienne środowiskowe, PATH i dowiązania",
         "pt": "Variáveis de ambiente, PATH e links"
       },
-      "version": "0.1.1"
+      "version": "0.1.2"
     },
     {
       "accent_dark": "#99e9f2",
@@ -6800,5 +6847,5 @@
       "version": "0.1.32"
     }
   ],
-  "serial": 343
+  "serial": 344
 }
