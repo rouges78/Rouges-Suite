@@ -2997,6 +2997,31 @@
       "notes": [
         {
           "en": [
+            "The device lists now show what kind of device each one is and the format it plays or records in.",
+            "The list of apps can now be used from the keyboard alone.",
+            "Volumes saved for an app that is not open yet are now shown, and you can drop the ones you no longer want.",
+            "While the window is open, a small meter under each slider shows how loud it is playing.",
+            "During a Rouges-Call call, the people in the call appear in the Mixer, each with their own volume.",
+            "The Mixer can now be driven from the command line: profiles, volumes, mute, devices and undo.",
+            "Profiles can be shared: one button writes a .rmprofile file, and a double click opens it on another PC.",
+            "New rules apply a profile by themselves while a device is connected or an app plays, then put the audio back as it was.",
+            "A theme or language chosen in Rouges-Launcher now reaches the open Mixer right away, without restarting it."
+          ],
+          "it": [
+            "Gli elenchi dei dispositivi ora mostrano che tipo di dispositivo è ognuno e il formato in cui suona o registra.",
+            "L'elenco delle app ora si usa anche solo con la tastiera.",
+            "I volumi salvati per un'app non ancora aperta ora sono visibili, e puoi eliminare quelli che non vuoi più.",
+            "Con la finestra aperta, un piccolo indicatore sotto ogni cursore mostra quanto forte sta suonando.",
+            "Durante una chiamata di Rouges-Call, le persone in chiamata compaiono nel Mixer, ognuna con il suo volume.",
+            "Ora il Mixer si comanda anche dalla riga di comando: profili, volumi, muto, dispositivi e annulla.",
+            "I profili si possono condividere: un pulsante scrive un file .rmprofile, e un doppio clic lo apre su un altro PC.",
+            "Le nuove regole applicano da sole un profilo finché un dispositivo è collegato o un'app suona, poi rimettono l'audio com'era.",
+            "Un tema o una lingua scelti in Rouges-Launcher ora arrivano subito al Mixer aperto, senza riavviarlo."
+          ],
+          "version": "0.1.9"
+        },
+        {
+          "en": [
             "The icon in the notification area now shows the output level with three small bars, crossed out when the sound is muted.",
             "Push-to-talk and push-to-mute now put the microphone back the way it was before you pressed the keys.",
             "The profile tab now says right away when the active profile no longer matches, as soon as you move a volume."
@@ -3085,26 +3110,15 @@
             "Anche il nome in cima alla finestra ora è ROUGES-MIXER."
           ],
           "version": "0.1.2"
-        },
-        {
-          "en": [
-            "The app is now called Rouges-Mixer everywhere: window title, notification area and its menu.",
-            "Updated the component behind the notification-area icon."
-          ],
-          "it": [
-            "L'app ora si chiama Rouges-Mixer ovunque: titolo della finestra, area di notifica e il suo menu.",
-            "Aggiornato il componente dell'icona nell'area di notifica."
-          ],
-          "version": "0.1.1"
         }
       ],
       "package": {
         "exe": "RougesMixer.exe",
-        "sha256": "a49d565b4fb55a352db46b7469daef592436cba49e9fb00d1b2dc3ba6cb1f493",
-        "size": 5433447,
-        "url": "https://github.com/rouges78/Rouges-Suite/releases/download/mixer-v0.1.8/mixer-0.1.8.zip"
+        "sha256": "5a6d9af8f1408aa717ca4aeb1c2b184dbac756d64544994e54ecb661eccbcf3d",
+        "size": 5548654,
+        "url": "https://github.com/rouges78/Rouges-Suite/releases/download/mixer-v0.1.9/mixer-0.1.9.zip"
       },
-      "released": "2026-12-17",
+      "released": "2026-12-18",
       "screenshots": [
         {
           "caption": {
@@ -3132,7 +3146,7 @@
         "pl": "Głośność dla każdej aplikacji i szybka zmiana urządzenia",
         "pt": "Volume por app e troca rápida de dispositivo"
       },
-      "version": "0.1.8"
+      "version": "0.1.9"
     },
     {
       "accent_dark": "#63e6be",
@@ -7009,5 +7023,5 @@
       "version": "0.1.33"
     }
   ],
-  "serial": 351
+  "serial": 352
 }
