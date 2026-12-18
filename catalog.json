@@ -4871,6 +4871,17 @@
       "notes": [
         {
           "en": [
+            "Received files are now checked in full: a file that arrives damaged, even in the middle of a resumed transfer, is discarded instead of kept.",
+            "If your Rouges-Mixer call profile lets you hear just one app that is playing, its sound alone goes to the call, and Rouges-Call tells you which one."
+          ],
+          "it": [
+            "I file ricevuti ora si controllano per intero: un file che arriva danneggiato, anche a metà di un trasferimento ripreso, viene scartato invece di essere tenuto.",
+            "Se il profilo di chiamata di Rouges-Mixer lascia sentire una sola app che sta suonando, alla chiamata va solo il suo suono, e Rouges-Call ti dice quale."
+          ],
+          "version": "0.6.11"
+        },
+        {
+          "en": [
             "For each intercom contact you choose how they reach you: at once, with a soft chime before their voice, or silenced.",
             "Rouges-Mixer can now see who is in the call and set how loud each person is heard.",
             "The codes of saved rooms are now encrypted for your Windows account in the settings file."
@@ -4961,26 +4972,15 @@
             "Schermo e webcam adattano la qualità alla connessione più lenta: l'immagine resta fluida quando la rete fatica e torna nitida quando si riprende."
           ],
           "version": "0.6.4"
-        },
-        {
-          "en": [
-            "When you share your screen, the others also hear what your computer plays (videos, music, games), but not their own voices. Needs Windows 10 version 2004 or newer.",
-            "PC SOUND WITH THE SCREEN in VIDEO turns it on or off, also during a call."
-          ],
-          "it": [
-            "Quando condividi lo schermo, gli altri sentono anche ciò che il tuo computer riproduce (video, musica, giochi), ma non le proprie voci. Serve Windows 10 versione 2004 o successiva.",
-            "SUONO DEL PC CON LO SCHERMO in VIDEO lo attiva o lo disattiva, anche durante la chiamata."
-          ],
-          "version": "0.6.3"
         }
       ],
       "package": {
         "exe": "RougesCall.exe",
-        "sha256": "7afd97bb5f98cf8a7e3d30dd60715f87bad24d971cdf6604790d6b3a2e3b5cd2",
-        "size": 14564598,
-        "url": "https://github.com/rouges78/Rouges-Suite/releases/download/call-v0.6.10/call-0.6.10.zip"
+        "sha256": "401a1ef2bb5937df156517f579719a0e427edc1d08a326a8678fba1ebdf72107",
+        "size": 14577206,
+        "url": "https://github.com/rouges78/Rouges-Suite/releases/download/call-v0.6.11/call-0.6.11.zip"
       },
-      "released": "2026-12-17",
+      "released": "2026-12-18",
       "screenshots": [
         {
           "caption": {
@@ -5008,7 +5008,7 @@
         "pl": "Rozmowy między komputerami, do 5 osób",
         "pt": "Chamadas de PC para PC, até 5 pessoas"
       },
-      "version": "0.6.10"
+      "version": "0.6.11"
     },
     {
       "accent_dark": "#9ad0c2",
@@ -7005,5 +7005,5 @@
       "version": "0.1.32"
     }
   ],
-  "serial": 348
+  "serial": 349
 }
