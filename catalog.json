@@ -5165,13 +5165,62 @@
       },
       "id": "docuextract",
       "name": "DocuExtract",
+      "notes": [
+        {
+          "en": [
+            "The app joins the Rouges Suite with a new name, Rouges-DocuExtract: it is installed and updated from the Rouges launcher.",
+            "Italian or English interface: the IT/EN button at the top switches language at once, without restarting.",
+            "About: the installed version and what is new in each version.",
+            "Settings, API keys and logs now live in your Windows profile, so an update never loses them.",
+            "Alloggiati Web: builds the fixed-width file for the Italian State Police portal from the processed documents, and checks every row before saving."
+          ],
+          "it": [
+            "L'app entra nella Rouges Suite con un nuovo nome, Rouges-DocuExtract: si installa e si aggiorna dal launcher Rouges.",
+            "Interfaccia in italiano o in inglese: il pulsante IT/EN in alto cambia lingua subito, senza riavviare.",
+            "Informazioni: la versione installata e le novità di ogni versione.",
+            "Impostazioni, API key e log ora stanno nel tuo profilo di Windows, così un aggiornamento non li perde mai.",
+            "Alloggiati Web: genera il file a lunghezza fissa per il portale della Polizia di Stato dai documenti elaborati, e controlla ogni riga prima di salvare."
+          ],
+          "version": "1.2.0"
+        },
+        {
+          "en": [
+            "Folder watch: new documents arriving in a folder are processed and added to the list on their own.",
+            "Extracted values can be corrected before the export, with a green, yellow or red light for the confidence of each field.",
+            "Document preview next to the fields, with the image and the raw OCR text.",
+            "Light or dark theme, and a processing report that can be exported as CSV.",
+            "Optional AI refinement of low-confidence fields with an Anthropic API key."
+          ],
+          "it": [
+            "Sorveglianza cartella: i nuovi documenti che arrivano in una cartella vengono elaborati e aggiunti alla lista da soli.",
+            "I valori estratti si correggono prima dell'export, con un semaforo verde, giallo o rosso per la confidenza di ogni campo.",
+            "Anteprima del documento accanto ai campi, con l'immagine e il testo OCR grezzo.",
+            "Tema chiaro o scuro, e un report di elaborazione esportabile in CSV.",
+            "Raffinamento facoltativo con l'AI dei campi a bassa confidenza, con una API key Anthropic."
+          ],
+          "version": "1.1.0"
+        },
+        {
+          "en": [
+            "Data extraction from Italian identity cards, driving licences, passports and health cards.",
+            "CSV export with a configurable folder, file name and delimiter.",
+            "Settings screen for OCR, logging and CSV export."
+          ],
+          "it": [
+            "Estrazione dei dati da carta d'identità, patente, passaporto e tessera sanitaria italiani.",
+            "Export CSV con cartella, nome del file e delimitatore configurabili.",
+            "Schermata delle impostazioni per OCR, log ed export CSV."
+          ],
+          "version": "1.0.0"
+        }
+      ],
       "package": {
         "exe": "RougesDocuExtract.exe",
-        "sha256": "d4d37f12510c77747937e3157db4e01dcf9a1d34b43eb2192cd7054dd7773b42",
-        "size": 42425967,
-        "url": "https://github.com/rouges78/Rouges-Suite/releases/download/docuextract-v2.0.3/docuextract-2.0.3.zip"
+        "sha256": "2c90fac95bdbc27b9c080441e2d91a5d5962014087f1374cd04630dd68d9acfa",
+        "size": 42750848,
+        "url": "https://github.com/rouges78/Rouges-Suite/releases/download/docuextract-v2.0.4/docuextract-2.0.4.zip"
       },
-      "released": "2026-11-24",
+      "released": "2026-12-18",
       "screenshots": [
         {
           "caption": {
@@ -5199,7 +5248,7 @@
         "pl": "Dane z włoskich dokumentów tożsamości do CSV",
         "pt": "Dados de documentos de identidade italianos para CSV"
       },
-      "version": "2.0.3"
+      "version": "2.0.4"
     },
     {
       "accent_dark": "#f2b66d",
@@ -6956,5 +7005,5 @@
       "version": "0.1.32"
     }
   ],
-  "serial": 347
+  "serial": 348
 }
