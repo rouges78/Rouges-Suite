@@ -6729,6 +6729,25 @@
       "notes": [
         {
           "en": [
+            "Type + in the search box followed by plain words to add an item at once, for example \"+ dentist Friday 15:30\" (in all of Calen's languages).",
+            "Overdue tasks have a Plan button that moves them to the first free time in the next working days.",
+            "With Rouges FutureNote installed, an event has a Meeting notes button that opens the notes of that meeting, kept next to your calendar.",
+            "From the command line Calen can add an item, open the day of an item, print the coming days as JSON, and write the answer to an invitation.",
+            "Months, weeks and the agenda are faster with large subscribed calendars, and moving between months redraws less.",
+            "Fixes to undo after a sync, to monthly repeats on the n-th weekday when editing, and to the reminders of imported events."
+          ],
+          "it": [
+            "Scrivi + nella casella di ricerca seguito da parole normali per aggiungere subito un elemento, per esempio \"+ dentista venerdì 15:30\" (in tutte le lingue di Calen).",
+            "I task scaduti hanno il pulsante Pianifica, che li sposta nel primo momento libero dei prossimi giorni lavorativi.",
+            "Con Rouges FutureNote installato, un evento ha il pulsante Note della riunione, che apre gli appunti di quella riunione, tenuti accanto al calendario.",
+            "Da riga di comando Calen può aggiungere un elemento, aprire il giorno di un elemento, stampare i prossimi giorni in JSON e scrivere la risposta a un invito.",
+            "Mesi, settimane e agenda sono più veloci con grandi calendari in abbonamento, e passare da un mese all'altro ridisegna meno.",
+            "Correzioni all'annullamento dopo una sincronizzazione, alle ripetizioni mensili sull'n-esimo giorno della settimana durante la modifica e ai promemoria degli eventi importati."
+          ],
+          "version": "0.3.1"
+        },
+        {
+          "en": [
             "Repeating items can now fall on several weekdays or on the n-th weekday of the month (for example the second Tuesday), and an item can remind you more than once.",
             "Items that last several days are drawn as one continuous bar across the month, and the week view opens at the current hour.",
             "Reminders show a banner with Done and Snooze, reminders missed while the PC was off or asleep are shown when it wakes up, and snoozes survive a restart.",
@@ -6823,26 +6842,15 @@
             "Le Impostazioni ora dicono che i tuoi elementi restano sul tuo PC."
           ],
           "version": "0.1.14"
-        },
-        {
-          "en": [
-            "The Week view is now a grid of hours: timed items are blocks as long as they last, side by side when they overlap, with a line at the current time. Double-click an empty hour to add an item there.",
-            "Calen now wears the Rouges Suite themes: it follows the one chosen in Rouges@Launcher, or pick another in Settings."
-          ],
-          "it": [
-            "La vista Settimana ora è una griglia di ore: gli elementi con orario sono blocchi lunghi quanto durano, affiancati se si sovrappongono, con una linea sull'ora attuale. Doppio clic su un'ora libera per aggiungere un elemento lì.",
-            "Calen ora usa i temi della Rouges Suite: segue quello scelto in Rouges@Launcher, oppure ne scegli un altro nelle Impostazioni."
-          ],
-          "version": "0.1.13"
         }
       ],
       "package": {
         "exe": "RougesCalen.exe",
-        "sha256": "9d2f061c65d9f0b1e897542a43f65a93e7cc4acb6594057cd49e043bc3260328",
-        "size": 10539467,
-        "url": "https://github.com/rouges78/Rouges-Suite/releases/download/calen-v0.3.0/calen-0.3.0.zip"
+        "sha256": "53d3b50b36d841c864fdefc108cec2581711a4e41900b157f7e365277c906f90",
+        "size": 10674502,
+        "url": "https://github.com/rouges78/Rouges-Suite/releases/download/calen-v0.3.1/calen-0.3.1.zip"
       },
-      "released": "2026-12-17",
+      "released": "2026-12-18",
       "screenshots": [
         {
           "caption": {
@@ -6885,7 +6893,7 @@
         "pl": "Kalendarz i przypomnienia",
         "pt": "Calendário e lembretes"
       },
-      "version": "0.3.0"
+      "version": "0.3.1"
     }
   ],
   "bundles": [
@@ -7015,5 +7023,5 @@
       "version": "0.1.33"
     }
   ],
-  "serial": 354
+  "serial": 355
 }
