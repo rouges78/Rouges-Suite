@@ -1095,6 +1095,15 @@
       "notes": [
         {
           "en": [
+            "An invitation link made by another program of yours (such as Rouges-Call) now starts the session without the keyboard and mouse: the person connecting sees the screen, and you turn their control on from the window when you want."
+          ],
+          "it": [
+            "Un link d'invito creato da un altro tuo programma (come Rouges-Call) ora avvia la sessione senza tastiera e mouse: chi si collega vede lo schermo, e tu attivi il suo controllo dalla finestra quando vuoi."
+          ],
+          "version": "0.7.6"
+        },
+        {
+          "en": [
             "Windows notifications for what happens while the app is out of sight: a session that starts, a temporary password replaced after too many wrong attempts, an invitation link that is used. They stay quiet in Do not disturb, and a click opens the window.",
             "The name of whoever connects is cleaned up in notifications and in the status line, so it cannot fake the text.",
             "Another program of yours (such as Rouges-Call) can ask the open app for an invitation link that lasts one minute: RougesPc2Pc.exe --make-invite."
@@ -1187,30 +1196,13 @@
             "Uscendo dall'app dall'area di notifica durante una registrazione, la registrazione viene salvata invece di restare un file illeggibile."
           ],
           "version": "0.6.3"
-        },
-        {
-          "en": [
-            "Stopping a recording no longer freezes the remote window for a moment, and quitting the app waits for the recording to be saved.",
-            "Recording works with remote computers that have a very long name.",
-            "When the remote screen changes, a recording continues in a new file instead of damaging the current one.",
-            "Sharing the keyboard and mouse with a computer that still has a version before 0.6 no longer counts as a wrong password there.",
-            "Notices over the remote screen last 6 seconds again; to restart the remote computer, choose Restart a second time within those 6 seconds."
-          ],
-          "it": [
-            "Fermare una registrazione non blocca più per un attimo la finestra remota, e uscendo dall'app si aspetta che la registrazione sia salvata.",
-            "La registrazione funziona anche con computer remoti dal nome molto lungo.",
-            "Quando lo schermo remoto cambia, la registrazione continua in un file nuovo invece di rovinare quello in corso.",
-            "Condividere tastiera e mouse con un computer che ha ancora una versione prima della 0.6 non conta più lì come password sbagliata.",
-            "Gli avvisi sullo schermo remoto tornano a durare 6 secondi; per riavviare il computer remoto scegli di nuovo Riavvia entro quei 6 secondi."
-          ],
-          "version": "0.6.2"
         }
       ],
       "package": {
         "exe": "RougesPc2Pc.exe",
-        "sha256": "d557501e142609ef6a93e8c3e71de39ac60942fa44861b9d4a81252925048522",
-        "size": 13452949,
-        "url": "https://github.com/rouges78/Rouges-Suite/releases/download/pc2pc-v0.7.5/pc2pc-0.7.5.zip"
+        "sha256": "00224835676e0375be0597cbaac428e01708eb19d7dbab0da2b0b3359ef35665",
+        "size": 13455353,
+        "url": "https://github.com/rouges78/Rouges-Suite/releases/download/pc2pc-v0.7.6/pc2pc-0.7.6.zip"
       },
       "released": "2026-12-18",
       "screenshots": [
@@ -1240,7 +1232,7 @@
         "pl": "Lekki pulpit zdalny",
         "pt": "Área de trabalho remota leve"
       },
-      "version": "0.7.5"
+      "version": "0.7.6"
     },
     {
       "accent_dark": "#f783ac",
@@ -7023,5 +7015,5 @@
       "version": "0.1.33"
     }
   ],
-  "serial": 352
+  "serial": 353
 }
