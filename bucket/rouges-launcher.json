@@ -1,6 +1,6 @@
 {
   "description": "One launcher that installs, updates and removes the Rouges apps for Windows.",
-  "hash": "b4b5b16fd9cd22b6ab6b3e13a2b7d779dba40d1ffbf9ab37541a5e1694ceae17",
+  "hash": "c46bc739a241763ef95765b458ed183b862afa5f70be08d1527552c58478bd7e",
   "homepage": "https://github.com/rouges78/Rouges-Suite",
   "installer": {
     "script": [
@@ -15,6 +15,6 @@
       "if (Test-Path $launcher) { (Start-Process -FilePath $launcher -ArgumentList '--uninstall-launcher' -PassThru).WaitForExit() }"
     ]
   },
-  "url": "https://github.com/rouges78/Rouges-Suite/releases/download/launcher-v0.1.42/RougesSetup.exe",
-  "version": "0.1.42"
+  "url": "https://github.com/rouges78/Rouges-Suite/releases/download/launcher-v0.1.44/RougesSetup.exe",
+  "version": "0.1.44"
 }
