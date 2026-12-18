@@ -1095,6 +1095,19 @@
       "notes": [
         {
           "en": [
+            "Windows notifications for what happens while the app is out of sight: a session that starts, a temporary password replaced after too many wrong attempts, an invitation link that is used. They stay quiet in Do not disturb, and a click opens the window.",
+            "The name of whoever connects is cleaned up in notifications and in the status line, so it cannot fake the text.",
+            "Another program of yours (such as Rouges-Call) can ask the open app for an invitation link that lasts one minute: RougesPc2Pc.exe --make-invite."
+          ],
+          "it": [
+            "Notifiche di Windows per quello che succede mentre l'app non è in vista: una sessione che inizia, una password temporanea sostituita dopo troppi tentativi sbagliati, un link d'invito usato. In Non disturbare restano silenziose, e un clic apre la finestra.",
+            "Il nome di chi si collega viene ripulito nelle notifiche e nella riga di stato, così non può falsare il testo.",
+            "Un altro tuo programma (come Rouges-Call) può chiedere all'app aperta un link d'invito che dura un minuto: RougesPc2Pc.exe --make-invite."
+          ],
+          "version": "0.7.5"
+        },
+        {
+          "en": [
             "While someone controls this computer, a red frame around the screens says who it is. The person controlling does not see it.",
             "Ctrl+Alt+Backspace (or Pause, or F12, whichever is free; the frame says which) ends the session straight from this computer's keyboard.",
             "Less memory used: started hidden with Windows, the app weighs less until it is opened, and the remote window reuses its buffers instead of allocating one per frame."
@@ -1191,24 +1204,15 @@
             "Gli avvisi sullo schermo remoto tornano a durare 6 secondi; per riavviare il computer remoto scegli di nuovo Riavvia entro quei 6 secondi."
           ],
           "version": "0.6.2"
-        },
-        {
-          "en": [
-            "STOP SHARING now brings the page back to normal: it no longer stays as if the keyboard and mouse were still shared."
-          ],
-          "it": [
-            "FERMA LA CONDIVISIONE ora riporta la pagina allo stato normale: non resta più come se tastiera e mouse fossero ancora condivisi."
-          ],
-          "version": "0.6.1"
         }
       ],
       "package": {
         "exe": "RougesPc2Pc.exe",
-        "sha256": "19ca434a9b3a413fd85a82278ce14175b8b460d625aba3955deee7ee3a6c7b44",
-        "size": 13420429,
-        "url": "https://github.com/rouges78/Rouges-Suite/releases/download/pc2pc-v0.7.4/pc2pc-0.7.4.zip"
+        "sha256": "d557501e142609ef6a93e8c3e71de39ac60942fa44861b9d4a81252925048522",
+        "size": 13452949,
+        "url": "https://github.com/rouges78/Rouges-Suite/releases/download/pc2pc-v0.7.5/pc2pc-0.7.5.zip"
       },
-      "released": "2026-12-17",
+      "released": "2026-12-18",
       "screenshots": [
         {
           "caption": {
@@ -1236,7 +1240,7 @@
         "pl": "Lekki pulpit zdalny",
         "pt": "Área de trabalho remota leve"
       },
-      "version": "0.7.4"
+      "version": "0.7.5"
     },
     {
       "accent_dark": "#f783ac",
@@ -7005,5 +7009,5 @@
       "version": "0.1.32"
     }
   ],
-  "serial": 349
+  "serial": 350
 }
