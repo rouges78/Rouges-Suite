@@ -416,6 +416,17 @@
       "notes": [
         {
           "en": [
+            "A space can be tied to an isolated profile: right-click its pill and choose Isolate this space (or type @ws name iso). Its new tabs open in that profile, with its own logins and proxy, and the pill shows the profile's colored dot.",
+            "Snapshots of the whole page: Shift+click on the camera (or @snap full) captures the page from top to bottom, not just the visible part."
+          ],
+          "it": [
+            "Uno spazio si può legare a un profilo isolato: clic destro sulla sua pillola e Isola questo spazio (oppure @ws nome iso). Le sue schede nuove si aprono in quel profilo, con accessi e proxy propri, e la pillola mostra il punto colorato del profilo.",
+            "Catture dell'intera pagina: Maiusc+clic sulla fotocamera (oppure @snap full) cattura la pagina da cima a fondo, non solo la parte visibile."
+          ],
+          "version": "0.7.1"
+        },
+        {
+          "en": [
             "Pages in another language: a button in the toolbar (or @translate) translates the page in place with Google, which finds the page's language by itself; the page's text goes to Google only when you click. Click again for the original.",
             "The bookmark LED tells what changed: the new lines of a page show in its tooltip, and a click on a green LED unfolds them under the bookmark, with Mark as read.",
             "The shield menu lists what it blocked on the page (host, type, how many) and lets one host through on that site only.",
@@ -520,26 +531,15 @@
             "Anche un PDF nella lista dei download si apre in PDFKing; da Opzioni → Generale si possono tenere i PDF nel browser."
           ],
           "version": "0.5.8"
-        },
-        {
-          "en": [
-            "Side panels (WhatsApp, Telegram, Instagram…) no longer stay empty after using more windows: opened in another window, the panel is made again there.",
-            "A tab moved to another window, or left by a window you close, no longer shows an empty page: it reloads in the window that shows it."
-          ],
-          "it": [
-            "I pannelli laterali (WhatsApp, Telegram, Instagram…) non restano più vuoti dopo aver usato più finestre: aperto in un'altra finestra, il pannello viene ricreato lì.",
-            "Una scheda spostata in un'altra finestra, o rimasta da una finestra chiusa, non mostra più una pagina vuota: si ricarica nella finestra che la mostra."
-          ],
-          "version": "0.5.7"
         }
       ],
       "package": {
         "exe": "RougesBrowser.exe",
-        "sha256": "97c4a9d6f38253660a84f3572646d1d90f30492abbdfc6131ca0eff0e734358b",
-        "size": 4378937,
-        "url": "https://github.com/rouges78/Rouges-Suite/releases/download/browser-v0.7.0/browser-0.7.0.zip"
+        "sha256": "fb46a831bdc5ff80a844d70ff8203b89491564a35fd6a8cfbedec2b4ba5efc58",
+        "size": 4384440,
+        "url": "https://github.com/rouges78/Rouges-Suite/releases/download/browser-v0.7.1/browser-0.7.1.zip"
       },
-      "released": "2026-12-17",
+      "released": "2026-12-18",
       "screenshots": [],
       "subtitle": {
         "de": "Leichtes Surfen ohne Tracker",
@@ -551,7 +551,7 @@
         "pl": "Lekkie przeglądanie bez trackerów",
         "pt": "Navegação leve e sem rastreadores"
       },
-      "version": "0.7.0"
+      "version": "0.7.1"
     },
     {
       "accent_dark": "#ffd43b",
@@ -6956,5 +6956,5 @@
       "version": "0.1.32"
     }
   ],
-  "serial": 346
+  "serial": 347
 }
