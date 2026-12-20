@@ -4877,6 +4877,15 @@
       "notes": [
         {
           "en": [
+            "After you give control of this computer from a call, Ctrl+Alt+End ends it from anywhere, and every half hour Rouges-Call reminds you that the session is still open. It needs Rouges-Pc2Pc 0.7.7 or later."
+          ],
+          "it": [
+            "Dopo che hai dato il controllo di questo computer da una chiamata, Ctrl+Alt+Fine lo chiude da qualunque app, e ogni mezz'ora Rouges-Call ti ricorda che la sessione è ancora aperta. Serve Rouges-Pc2Pc 0.7.7 o successivo."
+          ],
+          "version": "0.6.13"
+        },
+        {
+          "en": [
             "Take control: in the window with someone's shared screen, ASK FOR CONTROL opens their computer in Rouges-Pc2Pc without another code. Only your intercom contacts can be given it, the person sharing decides in a window that asks them, and they keep the keyboard and mouse until they turn them on in Rouges-Pc2Pc (0.7.6 or later on both computers).",
             "A Microsoft Teams or Zoom meeting link pasted in the join field opens in the Teams or Zoom app (or in the browser when the app is not installed)."
           ],
@@ -4967,26 +4976,15 @@
             "Le finestre di Esplora risorse, e dei programmi che porterebbero con sé il suono della chiamata stessa, non mandano suono: mai tutto il computer al loro posto."
           ],
           "version": "0.6.6"
-        },
-        {
-          "en": [
-            "While sharing, you can choose a single window instead of the whole screen: the others see only that window, even when something covers it.",
-            "If the chosen screen or window cannot be shared, sharing stops with a message instead of going on showing what was shared before."
-          ],
-          "it": [
-            "Mentre condividi puoi scegliere una sola finestra invece di tutto lo schermo: gli altri vedono solo quella, anche se qualcosa la copre.",
-            "Se lo schermo o la finestra scelti non si possono condividere, la condivisione si ferma con un messaggio invece di continuare a mostrare quello di prima."
-          ],
-          "version": "0.6.5"
         }
       ],
       "package": {
         "exe": "RougesCall.exe",
-        "sha256": "7b8b58dbdd45cadf1938dd081b4db78563f8c7df43c44ec3d408851e012b4c86",
-        "size": 14651031,
-        "url": "https://github.com/rouges78/Rouges-Suite/releases/download/call-v0.6.12/call-0.6.12.zip"
+        "sha256": "70628ae811a75b8745c15d13a36bcb77300324e7f1994e9da0aedb2df84dae72",
+        "size": 14659305,
+        "url": "https://github.com/rouges78/Rouges-Suite/releases/download/call-v0.6.13/call-0.6.13.zip"
       },
-      "released": "2026-12-18",
+      "released": "2026-12-20",
       "screenshots": [
         {
           "caption": {
@@ -5014,7 +5012,7 @@
         "pl": "Rozmowy między komputerami, do 5 osób",
         "pt": "Chamadas de PC para PC, até 5 pessoas"
       },
-      "version": "0.6.12"
+      "version": "0.6.13"
     },
     {
       "accent_dark": "#9ad0c2",
@@ -7028,5 +7026,5 @@
       "version": "0.1.33"
     }
   ],
-  "serial": 358
+  "serial": 359
 }
