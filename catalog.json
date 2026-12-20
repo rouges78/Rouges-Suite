@@ -1095,6 +1095,15 @@
       "notes": [
         {
           "en": [
+            "Another program of yours (such as Rouges-Call) can ask whether someone is controlling this computer and end that session: RougesPc2Pc.exe --session and --end-session."
+          ],
+          "it": [
+            "Un altro tuo programma (come Rouges-Call) può chiedere se qualcuno sta controllando questo computer e chiudere quella sessione: RougesPc2Pc.exe --session e --end-session."
+          ],
+          "version": "0.7.7"
+        },
+        {
+          "en": [
             "An invitation link made by another program of yours (such as Rouges-Call) now starts the session without the keyboard and mouse: the person connecting sees the screen, and you turn their control on from the window when you want."
           ],
           "it": [
@@ -1183,28 +1192,15 @@
             "Permessi durante una sessione, link d'invito e testo nitido sono sempre attivi e sono usciti dalle impostazioni; la sveglia di un computer tramite un altro Rouges-Pc2Pc, che funzionava senza password, non c'è più."
           ],
           "version": "0.7.0"
-        },
-        {
-          "en": [
-            "With the system service, privacy mode also switches off the controlled computer's monitors: only the viewer sees the screen, also on the lock screen and UAC prompts. The monitors come back on when privacy or the session ends.",
-            "A controlled computer that is locked, with its screen in power saving, now turns the screen back on when you connect.",
-            "Quitting the app from the notification area during a recording now saves the recording instead of leaving an unreadable file."
-          ],
-          "it": [
-            "Con il servizio di sistema la modalità privacy spegne anche i monitor del computer controllato: lo schermo resta visibile solo a chi controlla, anche nella schermata di blocco e nelle finestre UAC. I monitor si riaccendono alla fine della privacy o della sessione.",
-            "Un computer controllato bloccato, con lo schermo in risparmio energetico, ora riaccende lo schermo quando ti colleghi.",
-            "Uscendo dall'app dall'area di notifica durante una registrazione, la registrazione viene salvata invece di restare un file illeggibile."
-          ],
-          "version": "0.6.3"
         }
       ],
       "package": {
         "exe": "RougesPc2Pc.exe",
-        "sha256": "00224835676e0375be0597cbaac428e01708eb19d7dbab0da2b0b3359ef35665",
-        "size": 13455353,
-        "url": "https://github.com/rouges78/Rouges-Suite/releases/download/pc2pc-v0.7.6/pc2pc-0.7.6.zip"
+        "sha256": "69202d270bae3e5b0b9f27d9bb468a336aa8b731947241d3c17b4a67bb46b4b0",
+        "size": 13456409,
+        "url": "https://github.com/rouges78/Rouges-Suite/releases/download/pc2pc-v0.7.7/pc2pc-0.7.7.zip"
       },
-      "released": "2026-12-18",
+      "released": "2026-12-20",
       "screenshots": [
         {
           "caption": {
@@ -1232,7 +1228,7 @@
         "pl": "Lekki pulpit zdalny",
         "pt": "Área de trabalho remota leve"
       },
-      "version": "0.7.6"
+      "version": "0.7.7"
     },
     {
       "accent_dark": "#f783ac",
@@ -7032,5 +7028,5 @@
       "version": "0.1.33"
     }
   ],
-  "serial": 357
+  "serial": 358
 }
