@@ -5418,6 +5418,15 @@
       "notes": [
         {
           "en": [
+            "Scanned PDF statements (images with no text) are now read too: Windows recognises the text on this computer, nothing is sent anywhere, and the import summary asks you to compare dates and amounts with the statement."
+          ],
+          "it": [
+            "Ora si leggono anche gli estratti PDF scansionati (immagini senza testo): il testo lo riconosce Windows su questo computer, senza inviare niente, e il riepilogo dell'importazione chiede di confrontare date e importi con l'estratto."
+          ],
+          "version": "0.2.4"
+        },
+        {
+          "en": [
             "The Overview shows the next 12 months of charges, and which months each account has statements for, so a missing statement is easy to spot.",
             "Each subscription explains why it was recognised, draws its price over time, and shows the last day to cancel a contract with notice.",
             "Sort the subscriptions by price, next charge, name or last charge; every transaction shows which subscription it belongs to.",
@@ -5530,11 +5539,11 @@
       ],
       "package": {
         "exe": "RougesCCard.exe",
-        "sha256": "a7b5d62334b7fcc4a3087be1748445e1a7a2aaf96e38cd0e3923dd9e3f9eb68f",
-        "size": 12597173,
-        "url": "https://github.com/rouges78/Rouges-Suite/releases/download/ccard-v0.2.3/ccard-0.2.3.zip"
+        "sha256": "8866cc1f3c85a1fb2389353296a7fe50f79295d4aa5207ae692b6045ba3b58f2",
+        "size": 12619650,
+        "url": "https://github.com/rouges78/Rouges-Suite/releases/download/ccard-v0.2.4/ccard-0.2.4.zip"
       },
-      "released": "2026-12-17",
+      "released": "2026-12-20",
       "screenshots": [
         {
           "caption": {
@@ -5592,7 +5601,7 @@
         "pl": "Subskrypcje i opłaty cykliczne",
         "pt": "Assinaturas e cobranças recorrentes"
       },
-      "version": "0.2.3"
+      "version": "0.2.4"
     },
     {
       "accent_dark": "#f783ac",
@@ -7023,5 +7032,5 @@
       "version": "0.1.33"
     }
   ],
-  "serial": 356
+  "serial": 357
 }
