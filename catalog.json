@@ -1205,6 +1205,15 @@
       "notes": [
         {
           "en": [
+            "Invitation links for watching only, made by another program of yours (such as Rouges-Call), now work also when Rouges-Pc2Pc runs with the system host; the system host must be the same version as the app, otherwise Rouges-Pc2Pc asks you to update it from its window."
+          ],
+          "it": [
+            "I link di invito per la sola visione, creati da un altro tuo programma (come Rouges-Call), ora funzionano anche quando Rouges-Pc2Pc usa l'host di sistema; l'host di sistema deve essere della stessa versione dell'app, altrimenti Rouges-Pc2Pc chiede di aggiornarlo dalla sua finestra."
+          ],
+          "version": "0.7.8"
+        },
+        {
+          "en": [
             "Another program of yours (such as Rouges-Call) can ask whether someone is controlling this computer and end that session: RougesPc2Pc.exe --session and --end-session."
           ],
           "it": [
@@ -1281,36 +1290,15 @@
             "La chiave propria di un computer ora si ricorda solo sotto l'ID che hai chiamato: un altro computer non può più infilare la sua chiave sotto un ID diverso."
           ],
           "version": "0.7.1"
-        },
-        {
-          "en": [
-            "The app and the system service now keep a log of starts, sessions and errors, to find out what went wrong; passwords never end up in it.",
-            "Wrong passwords from one address now lock out only that address, for 10 minutes: whoever knows your ID can no longer change your password or suspend unattended access.",
-            "The fixed password of unattended access now needs at least 10 characters and counts capitals, with an indicator of how strong it is; update both computers to 0.7 to use it.",
-            "Each computer now also has a key of its own: after the first connection, recents, saved devices and invitation links go straight to it, and nobody can send you elsewhere.",
-            "The video bitrate now follows the connection: smoother over slow or distant connections, without the delay of a queue that keeps growing.",
-            "Sharing the keyboard and mouse moved to the DEVICES page.",
-            "Permissions during a session, invitation links and sharp text are always on and left the settings; waking a computer through another Rouges-Pc2Pc, which worked without a password, is gone."
-          ],
-          "it": [
-            "L'app e il servizio di sistema ora tengono un log di avvii, sessioni ed errori, per capire cosa è andato storto; le password non ci finiscono mai.",
-            "Le password errate da un indirizzo ora chiudono fuori solo quell'indirizzo, per 10 minuti: chi conosce il tuo ID non può più cambiarti la password o sospendere l'accesso non presidiato.",
-            "La password fissa dell'accesso non presidiato ora vuole almeno 10 caratteri e conta le maiuscole, con un indicatore della sua robustezza; aggiorna entrambi i computer alla 0.7 per usarla.",
-            "Ogni computer ora ha anche una chiave sua: dopo il primo collegamento recenti, dispositivi salvati e link d'invito vanno dritti a lei, e nessuno può mandarti altrove.",
-            "Il bitrate del video ora segue la connessione: più fluido sulle connessioni lente o lontane, senza il ritardo di una coda che continua a crescere.",
-            "La condivisione di tastiera e mouse si è spostata nella pagina DISPOSITIVI.",
-            "Permessi durante una sessione, link d'invito e testo nitido sono sempre attivi e sono usciti dalle impostazioni; la sveglia di un computer tramite un altro Rouges-Pc2Pc, che funzionava senza password, non c'è più."
-          ],
-          "version": "0.7.0"
         }
       ],
       "package": {
         "exe": "RougesPc2Pc.exe",
-        "sha256": "69202d270bae3e5b0b9f27d9bb468a336aa8b731947241d3c17b4a67bb46b4b0",
-        "size": 13456409,
-        "url": "https://github.com/rouges78/Rouges-Suite/releases/download/pc2pc-v0.7.7/pc2pc-0.7.7.zip"
+        "sha256": "e06c6e74ceb69c7e4a9c993af76bce41d1877923072db5d9fd424fa119dc1625",
+        "size": 13458053,
+        "url": "https://github.com/rouges78/Rouges-Suite/releases/download/pc2pc-v0.7.8/pc2pc-0.7.8.zip"
       },
-      "released": "2026-12-20",
+      "released": "2026-12-21",
       "screenshots": [
         {
           "caption": {
@@ -1338,7 +1326,7 @@
         "pl": "Lekki pulpit zdalny",
         "pt": "Área de trabalho remota leve"
       },
-      "version": "0.7.7"
+      "version": "0.7.8"
     },
     {
       "accent_dark": "#f783ac",
@@ -7136,5 +7124,5 @@
       "version": "0.1.33"
     }
   ],
-  "serial": 360
+  "serial": 361
 }
