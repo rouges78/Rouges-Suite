@@ -708,13 +708,123 @@
       },
       "id": "futurenote",
       "name": "FutureNote",
+      "notes": [
+        {
+          "en": [
+            "The window no longer turns see-through when other apps are open.",
+            "Session time machine: reopen the tabs and texts of any past moment, and rewind just one part of a note with the time lens.",
+            "Calculations in notes: a line ending with = gets its result, and the status bar adds up the selected amounts.",
+            "Live line filter, change marks in the gutter and ticks on the scrollbar.",
+            "Run PowerShell and cmd code blocks with the output right below.",
+            "Compare a file with its last Git commit, and a timeline version with the note as it is now.",
+            "Search the whole history of every note, and the drawer faster on big notes.",
+            "Other Rouges apps can send text to FutureNote, and files and text can be opened from the command line."
+          ],
+          "it": [
+            "La finestra non diventa più trasparente quando ci sono altre app aperte.",
+            "Macchina del tempo della sessione: riapri le schede e i testi di qualsiasi momento passato, e riavvolgi solo una parte di una nota con la lente del tempo.",
+            "Calcoli nelle note: una riga che finisce con = riceve il risultato, e la barra di stato somma gli importi selezionati.",
+            "Filtro righe in tempo reale, segni delle modifiche nel margine e tacche sulla barra di scorrimento.",
+            "Esegui i blocchi di codice PowerShell e cmd con l'output subito sotto.",
+            "Confronta un file con l'ultimo commit Git e una versione della cronologia con la nota di adesso.",
+            "Cerca in tutta la cronologia di ogni nota, e il cassetto è più veloce sulle note grandi.",
+            "Le altre app Rouges possono inviare testo a FutureNote, e file e testo si aprono dalla riga di comando."
+          ],
+          "version": "0.3.4"
+        },
+        {
+          "en": [
+            "The Rouges Suite links now include Snap too, when it is installed."
+          ],
+          "it": [
+            "I link alla Rouges Suite ora comprendono anche Snap, se è installato."
+          ],
+          "version": "0.3.3"
+        },
+        {
+          "en": [
+            "The About panel has a Rouges Suite section that opens your other Rouges apps (Mail, Calen, Kalc+, Browser, PDFKing). Only the ones installed on your PC are shown."
+          ],
+          "it": [
+            "Il pannello Informazioni ha una sezione Rouges Suite che apre le tue altre app Rouges (Mail, Calen, Kalc+, Browser, PDFKing). Compaiono solo quelle installate sul tuo PC."
+          ],
+          "version": "0.3.2"
+        },
+        {
+          "en": [
+            "FutureNote now speaks the eight languages of the suite.",
+            "New app icon in the suite's style.",
+            "Autosave never fails silently: if a note cannot be saved you are told and it tries again, a note it cannot read is never written over, and saves survive a power cut."
+          ],
+          "it": [
+            "FutureNote ora parla le otto lingue della suite.",
+            "Nuova icona nello stile della suite.",
+            "Il salvataggio automatico non fallisce più in silenzio: se una nota non si salva te lo dice e riprova, non sovrascrive mai una nota che non riesce a leggere, e i salvataggi resistono a un'interruzione di corrente."
+          ],
+          "version": "0.3.1"
+        },
+        {
+          "en": [
+            "Saving never changes a file behind your back: FutureNote asks first if the file changed on disk after you opened it (overwrite, compare first or cancel), if it had invalid bytes or mixed line endings, or if some characters do not exist in its encoding.",
+            "Reopen with encoding (command palette): ANSI, Central European, Cyrillic, UTF-16, Shift_JIS, GBK. UTF-16 files without BOM are recognised.",
+            "OPEN and SAVE at the top, files dropped on the window, recent files and Find in all tabs in the command palette.",
+            "SETTINGS at the bottom right: address and model of the local AI, what Tab inserts, text size, language.",
+            "The Tab key follows the indentation a file already uses, and code pasted in a note is recognised: its # comments no longer become headings.",
+            "Forget the history of a note, and delete closed notes for good.",
+            "A smaller program, and long Markdown notes stay quick while you type."
+          ],
+          "it": [
+            "Salvare non cambia mai un file alle tue spalle: FutureNote chiede prima se il file è cambiato su disco dopo che l'hai aperto (sovrascrivi, confronta prima o annulla), se aveva byte non validi o fine riga misti, o se alcuni caratteri non esistono nella sua codifica.",
+            "Riapri con codifica (palette dei comandi): ANSI, Europa centrale, cirillico, UTF-16, Shift_JIS, GBK. I file UTF-16 senza BOM vengono riconosciuti.",
+            "APRI e SALVA in alto, file trascinati sulla finestra, file recenti e Cerca in tutte le schede nella palette dei comandi.",
+            "IMPOSTAZIONI in basso a destra: indirizzo e modello dell'IA locale, cosa inserisce Tab, dimensione del testo, lingua.",
+            "Il tasto Tab segue l'indentazione che un file usa già, e il codice incollato in una nota viene riconosciuto: i suoi commenti # non diventano più titoli.",
+            "Dimentica la cronologia di una nota ed elimina definitivamente le note chiuse.",
+            "Un programma più leggero, e le note Markdown lunghe restano veloci mentre scrivi."
+          ],
+          "version": "0.3.0"
+        },
+        {
+          "en": [
+            "About (click the version at the bottom right, or use the command palette): the installed version and what is new in each version.",
+            "After an update a notice says so, and a dot stays until you look at the news."
+          ],
+          "it": [
+            "Informazioni (clic sulla versione in basso a destra, o dalla palette dei comandi): la versione installata e le novità di ogni versione.",
+            "Dopo un aggiornamento un avviso lo dice, e un pallino resta finché non guardi le novità."
+          ],
+          "version": "0.2.3"
+        },
+        {
+          "en": [
+            "FutureNote has its own icon in the Start menu, in File Explorer, on the taskbar and on the window: the same as its card in the launcher."
+          ],
+          "it": [
+            "FutureNote ha la sua icona nel menu Start, in Esplora file, sulla barra delle applicazioni e sulla finestra: la stessa della sua scheda nel launcher."
+          ],
+          "version": "0.2.2"
+        },
+        {
+          "en": [
+            "COLORS at the bottom right (or the command palette) opens, beside the note, the choice of accent and theme: every click shows at once and stays saved.",
+            "The theme can follow the one chosen in Rouges@Launcher.",
+            "The editor fits in narrower windows."
+          ],
+          "it": [
+            "COLORI in basso a destra (o la palette dei comandi) apre, accanto alla nota, la scelta dell'accento e del tema: ogni clic si vede subito e resta salvato.",
+            "Il tema può seguire quello scelto in Rouges@Launcher.",
+            "L'editor entra anche nelle finestre più strette."
+          ],
+          "version": "0.2.1"
+        }
+      ],
       "package": {
         "exe": "FutureNote.exe",
-        "sha256": "40385d8b9ba2eb80f6cc99f8ea45ba2526a98e1e259aec1bd6a05081e97ee494",
-        "size": 8485222,
-        "url": "https://github.com/rouges78/Rouges-Suite/releases/download/futurenote-v0.3.3/futurenote-0.3.3.zip"
+        "sha256": "14381a2f2a6a298e3ea92c1f818283d351ad6b77ba3f0982599e45ba50c71920",
+        "size": 8887522,
+        "url": "https://github.com/rouges78/Rouges-Suite/releases/download/futurenote-v0.3.4/futurenote-0.3.4.zip"
       },
-      "released": "2026-12-11",
+      "released": "2026-12-21",
       "screenshots": [
         {
           "caption": {
@@ -742,7 +852,7 @@
         "pl": "Edytor tekstu i notatki",
         "pt": "Editor de texto e notas"
       },
-      "version": "0.3.3"
+      "version": "0.3.4"
     },
     {
       "accent_dark": "#4dabf7",
@@ -7026,5 +7136,5 @@
       "version": "0.1.33"
     }
   ],
-  "serial": 359
+  "serial": 360
 }
