@@ -6830,6 +6830,17 @@
       "notes": [
         {
           "en": [
+            "The Join and Plan buttons, and those of the preparation steps and shift types, no longer stretch across the whole row.",
+            "Quick capture now reads a weekday written with a date, such as \"Friday 15 January\", as that date."
+          ],
+          "it": [
+            "I pulsanti Entra e Pianifica, e quelli delle tappe di preparazione e dei tipi di turno, non si allargano più su tutta la riga.",
+            "La cattura rapida ora legge un giorno della settimana scritto insieme alla data, come «venerdì 15 gennaio», come quella data."
+          ],
+          "version": "0.3.3"
+        },
+        {
+          "en": [
             "Sync Calen with another PC on your local network: pair the two with a PIN, no account and no server needed.",
             "In the week view, drag an item to move it to another time or day, or drag its lower edge to change how long it lasts.",
             "New Tide view: the next two weeks as a river of time, with your free stretches named and the tasks still waiting for a place, ready to be dropped on it.",
@@ -6950,24 +6961,13 @@
             "Sincronizzazione col server di calendario più sicura: la password va solo al server che hai scritto, non viene mai salvata in chiaro e gli indirizzi con un nome utente dentro sono rifiutati."
           ],
           "version": "0.2.1"
-        },
-        {
-          "en": [
-            "New: sync with a calendar server (CalDAV: Nextcloud, Fastmail, Radicale...). Your items and that calendar are kept equal, both ways. If both change, nothing is lost: your version stays as a copy.",
-            "Exported .ics files now include reminders."
-          ],
-          "it": [
-            "Novità: sincronizzazione con un server di calendario (CalDAV: Nextcloud, Fastmail, Radicale...). I tuoi elementi e quel calendario restano uguali, in entrambe le direzioni. Se cambiano entrambi non si perde nulla: la tua versione resta come copia.",
-            "I file .ics esportati ora contengono anche i promemoria."
-          ],
-          "version": "0.2.0"
         }
       ],
       "package": {
         "exe": "RougesCalen.exe",
-        "sha256": "92be2739081831860c22dce367f691370e9a952843e0f94cc0db8b9028b99665",
-        "size": 11467442,
-        "url": "https://github.com/rouges78/Rouges-Suite/releases/download/calen-v0.3.2/calen-0.3.2.zip"
+        "sha256": "0c0d802a27c1bb8da9529b865396a140c12bb3246d51ca63247d76e74842cf3d",
+        "size": 11467226,
+        "url": "https://github.com/rouges78/Rouges-Suite/releases/download/calen-v0.3.3/calen-0.3.3.zip"
       },
       "released": "2026-12-24",
       "screenshots": [
@@ -7012,7 +7012,7 @@
         "pl": "Kalendarz i przypomnienia",
         "pt": "Calendário e lembretes"
       },
-      "version": "0.3.2"
+      "version": "0.3.3"
     }
   ],
   "bundles": [
@@ -7142,5 +7142,5 @@
       "version": "0.1.33"
     }
   ],
-  "serial": 362
+  "serial": 363
 }
