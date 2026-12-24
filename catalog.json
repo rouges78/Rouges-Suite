@@ -416,6 +416,45 @@
       "notes": [
         {
           "en": [
+            "Downloads show their size, speed and time left, and can be paused, resumed, cancelled or tried again. An icon in the toolbar shows how far they have gone, the list stays after a restart, and an option asks where to save each file.",
+            "Feeds from a news reader: import an OPML file and its feeds become followed bookmarks; the followed bookmarks can be exported as OPML too.",
+            "@digest shows on one page what is new in the followed bookmarks. The new lines no longer include menus and page footers.",
+            "Right-click a tab with subtabs to copy the whole branch as an outline of links.",
+            "Extensions that work in a side panel, such as Claude for Chrome, open it in the browser's own panel.",
+            "When the engine that shows the pages stops, the pages open again by themselves, with a notice.",
+            "Sign-in and payment windows now open as a tab that stays linked to the page, with the shield and the downloads list, and closes when done. Windows that a page opens without a click are blocked.",
+            "Clear cookies, logins and cache now also empties the isolated profiles that are not open, and Clear history also removes the backup copies.",
+            "PDFs and retried downloads of temporary tabs stay out of the normal profile and of the saved downloads list.",
+            "Every isolated profile has its own data, even when two names look alike. A profile with spaces, dots or symbols in its name, or called \"default\", starts empty: sign in again there.",
+            "The notice of a snapshot has Annotate in Snap: it opens the picture in the Rouges@Snap editor (Snap 0.4.4 or later).",
+            "@pdf saves the page as a PDF in Documents and opens it in Rouges-PDFKing, to sign it or highlight it.",
+            "E-mail links open a draft in Rouges-LightMail when it is installed, and @mail sends the link of the page.",
+            "The LED of followed bookmarks now reads whole pages, such as GitHub's, of which it saw only the start. These pages may show news once after the update.",
+            "Security: the browser's interface can no longer be replaced by a page, a damaged extension file no longer removes the installed version, search suggestions can no longer run commands, and the components with known flaws are updated.",
+            "Settings, bookmarks and history are safer: a file held by another program or a power cut no longer makes the browser start empty."
+          ],
+          "it": [
+            "I download mostrano dimensione, velocità e tempo rimanente, e si possono mettere in pausa, riprendere, annullare o riprovare. Un'icona nella barra mostra a che punto sono, l'elenco resta dopo il riavvio e un'opzione chiede dove salvare ogni file.",
+            "I feed di un lettore di notizie: importa un file OPML e i suoi feed diventano preferiti seguiti; anche i preferiti seguiti si possono esportare in OPML.",
+            "@digest mostra in una sola pagina le novità dei preferiti seguiti. Le righe nuove non comprendono più i menu e i piè di pagina.",
+            "Clic destro su una scheda con sottoschede per copiare tutto il ramo come elenco strutturato di link.",
+            "Le estensioni che lavorano in un pannello laterale, come Claude for Chrome, lo aprono nel pannello del browser.",
+            "Quando il motore che mostra le pagine si ferma, le pagine si riaprono da sole, con un avviso.",
+            "Le finestre di accesso e di pagamento ora si aprono come una scheda che resta collegata alla pagina, con lo scudo e l'elenco dei download, e si chiude quando ha finito. Le finestre che una pagina apre senza un clic vengono bloccate.",
+            "Cancella cookie, accessi e cache ora svuota anche i profili isolati che non sono aperti, e Cancella cronologia toglie anche le copie di riserva.",
+            "I PDF e i download riprovati delle schede usa e getta restano fuori dal profilo normale e dall'elenco salvato dei download.",
+            "Ogni profilo isolato ha i suoi dati, anche quando due nomi si somigliano. Un profilo con spazi, punti o simboli nel nome, o chiamato «default», riparte vuoto: lì va rifatto l'accesso.",
+            "L'avviso di una cattura ha Annota in Snap: apre l'immagine nell'editor di Rouges@Snap (Snap 0.4.4 o successiva).",
+            "@pdf salva la pagina in PDF in Documenti e la apre in Rouges-PDFKing, per firmarla o evidenziarla.",
+            "I link di posta aprono una bozza in Rouges-LightMail quando è installata, e @mail invia il link della pagina.",
+            "Il LED dei preferiti seguiti ora legge per intero pagine come quelle di GitHub, di cui vedeva solo l'inizio. Queste pagine possono segnalare novità una volta dopo l'aggiornamento.",
+            "Sicurezza: una pagina non può più prendere il posto dell'interfaccia del browser, un file di estensione rovinato non toglie più la versione installata, i suggerimenti di ricerca non possono più eseguire comandi e i componenti con falle note sono aggiornati.",
+            "Impostazioni, preferiti e cronologia sono più al sicuro: un file tenuto occupato da un altro programma o un'interruzione di corrente non fanno più ripartire il browser da vuoto."
+          ],
+          "version": "0.7.2"
+        },
+        {
+          "en": [
             "A space can be tied to an isolated profile: right-click its pill and choose Isolate this space (or type @ws name iso). Its new tabs open in that profile, with its own logins and proxy, and the pill shows the profile's colored dot.",
             "Snapshots of the whole page: Shift+click on the camera (or @snap full) captures the page from top to bottom, not just the visible part."
           ],
@@ -520,26 +559,15 @@
             "Una pagina iniziale più chiara, @kill non svuota più la cache, e una barra laterale più leggera con tanti preferiti."
           ],
           "version": "0.5.9"
-        },
-        {
-          "en": [
-            "With Rouges-PDFKing installed, a PDF you open in the browser opens in PDFKing: it is saved in Downloads and the tab goes back to the page you were on.",
-            "A PDF in the downloads list opens in PDFKing too; Options → General can keep PDFs in the browser instead."
-          ],
-          "it": [
-            "Con Rouges-PDFKing installato, un PDF aperto nel browser si apre in PDFKing: viene salvato in Download e la scheda torna alla pagina di prima.",
-            "Anche un PDF nella lista dei download si apre in PDFKing; da Opzioni → Generale si possono tenere i PDF nel browser."
-          ],
-          "version": "0.5.8"
         }
       ],
       "package": {
         "exe": "RougesBrowser.exe",
-        "sha256": "fb46a831bdc5ff80a844d70ff8203b89491564a35fd6a8cfbedec2b4ba5efc58",
-        "size": 4384440,
-        "url": "https://github.com/rouges78/Rouges-Suite/releases/download/browser-v0.7.1/browser-0.7.1.zip"
+        "sha256": "aea393aad16054a6bc4e65003f580c9bb03e43cfa7e2b99aac8b4d59a58593e4",
+        "size": 4494256,
+        "url": "https://github.com/rouges78/Rouges-Suite/releases/download/browser-v0.7.2/browser-0.7.2.zip"
       },
-      "released": "2026-12-18",
+      "released": "2026-12-24",
       "screenshots": [],
       "subtitle": {
         "de": "Leichtes Surfen ohne Tracker",
@@ -551,7 +579,7 @@
         "pl": "Lekkie przeglądanie bez trackerów",
         "pt": "Navegação leve e sem rastreadores"
       },
-      "version": "0.7.1"
+      "version": "0.7.2"
     },
     {
       "accent_dark": "#ffd43b",
@@ -7234,5 +7262,5 @@
       "version": "0.1.33"
     }
   ],
-  "serial": 364
+  "serial": 365
 }
