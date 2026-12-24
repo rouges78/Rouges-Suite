@@ -416,6 +416,29 @@
       "notes": [
         {
           "en": [
+            "Lens view (Ctrl+Shift+\\ or @lens): the links of a page open next to it, without new tabs. J and K go through the list, Enter keeps the page as a tab, Esc closes.",
+            "Delta view (Ctrl+Shift+D or @delta): the followed bookmarks with news, one after the other, with the new parts marked in green. N goes to the next one, Space after the last marks the page read and opens the next page.",
+            "Follow only a part of a page, such as a price or a table: right-click the page or use @part, then click the part. The LED lights up when it changes and shows the old text and the new one.",
+            "The history no longer stops at 3000 pages. With Search in the text of the pages (Options, General; off by default) it also finds pages by what they say; the text stays on this computer.",
+            "Send the selection, or the text of a page, to Rouges-FutureNote with its title and address: right-click the page or use @note. A branch of tabs can be sent as an outline.",
+            "When a page describes an event, such as a concert or a conference, a button in the toolbar adds it to Rouges-Calen.",
+            "Right-click the taskbar icon to go straight to a space; the icon also shows the unread messages of the side panels.",
+            "Scripts and other programs can use the browser with --space, --cmd and --tabs, limited to commands that show and arrange."
+          ],
+          "it": [
+            "Modalità Lente (Ctrl+Shift+\\ o @lens): i link di una pagina si aprono di fianco, senza schede nuove. J e K scorrono l'elenco, Invio tiene la pagina come scheda, Esc chiude.",
+            "Modalità Delta (Ctrl+Shift+D o @delta): i preferiti seguiti con novità, uno dopo l'altro, con le parti nuove segnate in verde. N va alla successiva, Spazio dopo l'ultima segna la pagina come letta e apre la prossima.",
+            "Segui solo una parte di una pagina, per esempio un prezzo o una tabella: tasto destro sulla pagina o @part, poi un clic sulla parte. Il LED si accende quando cambia e mostra il testo vecchio e quello nuovo.",
+            "La cronologia non si ferma più a 3000 pagine. Con Cerca nel testo delle pagine (Opzioni, Generale; spento di default) trova le pagine anche da ciò che dicono; il testo resta su questo computer.",
+            "Invia la selezione, o il testo di una pagina, a Rouges-FutureNote con titolo e indirizzo: tasto destro sulla pagina o @note. Un ramo di schede si può inviare come scaletta.",
+            "Quando una pagina descrive un evento, per esempio un concerto o una conferenza, un pulsante nella barra lo aggiunge a Rouges-Calen.",
+            "Tasto destro sull'icona nella barra delle applicazioni per andare subito a uno spazio; l'icona mostra anche i messaggi non letti dei pannelli laterali.",
+            "Script e altri programmi possono usare il browser con --space, --cmd e --tabs, solo per i comandi che mostrano e dispongono."
+          ],
+          "version": "0.7.3"
+        },
+        {
+          "en": [
             "Downloads show their size, speed and time left, and can be paused, resumed, cancelled or tried again. An icon in the toolbar shows how far they have gone, the list stays after a restart, and an option asks where to save each file.",
             "Feeds from a news reader: import an OPML file and its feeds become followed bookmarks; the followed bookmarks can be exported as OPML too.",
             "@digest shows on one page what is new in the followed bookmarks. The new lines no longer include menus and page footers.",
@@ -536,36 +559,13 @@
             "YouTube Music, SoundCloud e Twitch tra i pannelli laterali."
           ],
           "version": "0.6.0"
-        },
-        {
-          "en": [
-            "Tabs keep what you type: a page with something written in it is never closed in the background, and idle tabs now close after an hour instead of 5 minutes (Options → General).",
-            "Pinned tabs keep running in the background, so mail and chats go on notifying.",
-            "A welcome on the first start helps bring your bookmarks and make Rouges-Browser the default.",
-            "Search suggestions under the address bar, off unless you turn them on in Options → General.",
-            "Options say what the shield can't block and what happens to saved passwords; About has Report a problem….",
-            "Reader, split view and focus mode left the toolbar: they are in Ctrl+K, their shortcuts and the @ commands, which now have their English names only.",
-            "Spanish, French, German, Portuguese, Polish and Japanese are marked beta until a native speaker checks them.",
-            "A clearer start page, @kill no longer empties the cache, and a lighter sidebar with many bookmarks."
-          ],
-          "it": [
-            "Le schede tengono quello che scrivi: una pagina in cui hai scritto qualcosa non viene mai chiusa in background, e le schede inattive ora si chiudono dopo un'ora invece che dopo 5 minuti (Opzioni → Generale).",
-            "Le schede fissate restano attive in background, così posta e chat continuano a notificare.",
-            "Un benvenuto al primo avvio aiuta a portare i preferiti e a rendere Rouges-Browser il predefinito.",
-            "Suggerimenti di ricerca sotto la barra degli indirizzi, spenti finché non li accendi in Opzioni → Generale.",
-            "Le Opzioni dicono cosa lo scudo non può bloccare e cosa succede alle password salvate; in Informazioni c'è Segnala un problema….",
-            "Lettura, schermo diviso e modalità focus hanno lasciato la barra in alto: sono in Ctrl+K, nelle loro scorciatoie e nei comandi @, che ora hanno solo il nome inglese.",
-            "Spagnolo, francese, tedesco, portoghese, polacco e giapponese sono segnati beta finché un madrelingua non li rivede.",
-            "Una pagina iniziale più chiara, @kill non svuota più la cache, e una barra laterale più leggera con tanti preferiti."
-          ],
-          "version": "0.5.9"
         }
       ],
       "package": {
         "exe": "RougesBrowser.exe",
-        "sha256": "aea393aad16054a6bc4e65003f580c9bb03e43cfa7e2b99aac8b4d59a58593e4",
-        "size": 4494256,
-        "url": "https://github.com/rouges78/Rouges-Suite/releases/download/browser-v0.7.2/browser-0.7.2.zip"
+        "sha256": "f9de17135117379e85b47be9db50ca9363a98befc736e7283907ca0aa3872a5a",
+        "size": 4626218,
+        "url": "https://github.com/rouges78/Rouges-Suite/releases/download/browser-v0.7.3/browser-0.7.3.zip"
       },
       "released": "2026-12-24",
       "screenshots": [],
@@ -579,7 +579,7 @@
         "pl": "Lekkie przeglądanie bez trackerów",
         "pt": "Navegação leve e sem rastreadores"
       },
-      "version": "0.7.2"
+      "version": "0.7.3"
     },
     {
       "accent_dark": "#ffd43b",
@@ -7262,5 +7262,5 @@
       "version": "0.1.33"
     }
   ],
-  "serial": 365
+  "serial": 366
 }

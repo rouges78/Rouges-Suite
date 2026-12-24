@@ -53,7 +53,7 @@ It downloads the same `RougesSetup.exe`, checks its SHA-256 and runs it.
 |:-:|---|---|
 | <img src="assets/icons/ftp.svg" width="48" alt=""> | **Rouges-FTP**<br><sub>v0.3.4 · 2026-12-16 · 9.4 MB</sub> | FTP, FTPS and SFTP file transfer: dual pane, parallel queue with resume, saved sites with passwords in the Windows Credential Manager, and sites imported from or exported to FileZilla. |
 | <img src="assets/icons/mail.svg" width="48" alt=""> | **Rouges-LightMail**<br><sub>v0.2.21 · 2026-12-17 · 4.7 MB</sub> | Lightweight email: a fast, minimal desktop client. |
-| <img src="assets/icons/browser.svg" width="48" alt=""> | **Rouges-Browser**<br><sub>v0.7.2 · 2026-12-24 · 4.5 MB</sub> | Light, tracker-free browsing: vertical tabs, spaces, a native tracker shield, split view. |
+| <img src="assets/icons/browser.svg" width="48" alt=""> | **Rouges-Browser**<br><sub>v0.7.3 · 2026-12-24 · 4.6 MB</sub> | Light, tracker-free browsing: vertical tabs, spaces, a native tracker shield, split view. |
 | <img src="assets/icons/futurenote.svg" width="48" alt=""> | **Rouges-FutureNote**<br><sub>v0.3.4 · 2026-12-21 · 8.9 MB</sub> | Text editor and notes: a session that is never lost, multi-cursor, fluid Markdown, local AI. |
 | <img src="assets/icons/pdfking.svg" width="48" alt=""> | **Rouges-PDFKing**<br><sub>v0.1.20 · 2026-12-16 · 29 MB</sub> | PDF reader and editor: instant opening, a light table to reorder pages, OCR. |
 | <img src="assets/icons/db.svg" width="48" alt=""> | **Rouges-DB**<br><sub>v0.2.5 · 2026-12-16 · 3.1 MB</sub> | Lightweight database client: PostgreSQL and SQLite, fast grid, safe edits with SQL review. |
