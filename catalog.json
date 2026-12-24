@@ -3849,13 +3849,105 @@
       },
       "id": "snap",
       "name": "Snap",
+      "notes": [
+        {
+          "en": [
+            "Annotate in Snap: after a snapshot in Rouges-Browser (0.7.2 or later), a button opens the picture here in the editor, also with Snap already open. Saving writes over that picture; Save as keeps both.",
+            "Text read from the screen: → KALC+ sends the amounts found in it to the Rouges-Kalc+ tape, when Kalc+ is installed."
+          ],
+          "it": [
+            "Annota in Snap: dopo una cattura in Rouges-Browser (0.7.2 o successivo), un pulsante apre l'immagine qui nell'editor, anche con Snap già aperta. Salvando si sovrascrive quell'immagine; con Salva con nome si tengono entrambe.",
+            "Testo letto dallo schermo: → KALC+ invia gli importi trovati al nastro di Rouges-Kalc+, quando Kalc+ è installata."
+          ],
+          "version": "0.4.4"
+        },
+        {
+          "en": [
+            "Settings → Info has a Rouges Suite section that opens your other Rouges apps (Mail, Calen, FutureNote, Kalc+, Browser, PDFKing). Only the ones installed on your PC are shown."
+          ],
+          "it": [
+            "Impostazioni → Info ha una sezione Rouges Suite che apre le tue altre app Rouges (Mail, Calen, FutureNote, Kalc+, Browser, PDFKing). Compaiono solo quelle installate sul tuo PC."
+          ],
+          "version": "0.4.3"
+        },
+        {
+          "en": [
+            "When Snap is only in the notification area, a small note at the bottom right says what a hotkey did (text copied, capture saved, an error), without taking the focus; a click opens the window.",
+            "If Windows keeps PrtSc for the Snipping Tool, the main window says so at once, with a button to give it back, and Snap uses PrtSc as soon as it is free. The fallback hotkeys are now Ctrl+Alt+Shift+2…7, which no longer take away Excel's shortcuts.",
+            "Editor: zoom with Ctrl+wheel (Ctrl+0 fits, Ctrl+1 is 100%) and scroll around large captures; new ellipse (E) and line (L).",
+            "Choose the folder for captures and recordings in the settings, and save a capture wherever you want with Save as (Ctrl+Shift+S).",
+            "Recordings can be paused: what happens during the pause stays out of the video and the audio.",
+            "While choosing an area, C copies the colour under the pointer as #RRGGBB.",
+            "Clearer buttons, and lighter captures and recordings on large screens (less memory and processor)."
+          ],
+          "it": [
+            "Quando Snap è solo nell'area di notifica, una piccola nota in basso a destra dice cosa ha fatto una scorciatoia (testo copiato, cattura salvata, un errore), senza togliere il focus; un clic apre la finestra.",
+            "Se Windows tiene STAMP per lo Strumento di cattura, la finestra principale lo dice subito, con un pulsante per liberarlo, e Snap usa STAMP appena è libero. Le scorciatoie alternative ora sono Ctrl+Alt+Maiusc+2…7 e non tolgono più quelle di Excel.",
+            "Editor: zoom con Ctrl+rotellina (Ctrl+0 adatta, Ctrl+1 al 100%) e scorrimento nelle catture grandi; nuove ellisse (E) e linea (L).",
+            "Scegli la cartella di catture e registrazioni nelle impostazioni, e salva una cattura dove vuoi con Salva come (Ctrl+Maiusc+S).",
+            "Le registrazioni si possono mettere in pausa: quello che succede intanto resta fuori dal video e dall'audio.",
+            "Mentre scegli un'area, C copia il colore sotto il puntatore come #RRGGBB.",
+            "Pulsanti più chiari, e catture e registrazioni più leggere su schermi grandi (meno memoria e processore)."
+          ],
+          "version": "0.4.2"
+        },
+        {
+          "en": [
+            "Start with Windows also works when Snap is installed from the Microsoft Store: at logon it opens in the notification area, ready for PrtSc."
+          ],
+          "it": [
+            "L'avvio con Windows funziona anche quando Snap è installato dal Microsoft Store: all'accesso si apre nell'area di notifica, pronto per STAMP."
+          ],
+          "version": "0.4.1"
+        },
+        {
+          "en": [
+            "Region: after dragging, the area can still be adjusted with handles and arrow keys, then confirmed with Enter; a magnifier shows the pixels and the colour under the pointer.",
+            "Editor: shapes stay objects you can select, move, recolour and delete; new solid block to redact passwords and personal data; COPY & CLOSE (Enter); closing with unsaved changes asks first.",
+            "Text from a region: the text in an area is read offline by Windows and copied to the clipboard; also from the editor and from any capture.",
+            "Pin a capture on top of the other windows, and the latest captures and recordings stay in the window, also from earlier days.",
+            "Recordings: clicks and keyboard shortcuts can be shown in the video (never plain typing); quick trim of the MP4s without re-encoding; areas larger than 4096 × 2304 are scaled down instead of refused.",
+            "A recording is never lost halfway: an error or a nearly full disk stops it and saves what was recorded; an audio device unplugged and plugged back is picked up again.",
+            "Settings page: every hotkey can be changed, start with Windows, language, and a button to free the PrtSc key from the Snipping Tool.",
+            "Messages are clearer and all translated; errors and crashes go to a log file you can open from the settings."
+          ],
+          "it": [
+            "Regione: dopo il trascinamento l'area si può ancora correggere con le maniglie e le frecce, poi si conferma con Invio; una lente mostra i pixel e il colore sotto il puntatore.",
+            "Editor: le forme restano oggetti da selezionare, spostare, ricolorare ed eliminare; nuovo blocco pieno per censurare password e dati personali; COPIA E CHIUDI (Invio); chiudendo con modifiche non salvate chiede prima.",
+            "Testo da una regione: il testo di un'area viene letto da Windows senza internet e copiato negli appunti; anche dall'editor e da qualsiasi cattura.",
+            "Fissa una cattura sopra le altre finestre, e le ultime catture e registrazioni restano nella finestra, anche dei giorni precedenti.",
+            "Registrazioni: clic e scorciatoie da tastiera si possono mostrare nel video (mai quello che scrivi); taglio veloce degli MP4 senza ricodifica; le aree più grandi di 4096 × 2304 vengono ridotte invece che rifiutate.",
+            "Una registrazione non si perde mai a metà: un errore o il disco quasi pieno la fermano e salvano quello che c'era; un dispositivo audio scollegato e ricollegato viene ripreso.",
+            "Pagina impostazioni: ogni scorciatoia si può cambiare, avvio con Windows, lingua, e un pulsante per liberare il tasto STAMP dallo Strumento di cattura.",
+            "Messaggi più chiari e tutti tradotti; errori e chiusure impreviste finiscono in un file di registro che si apre dalle impostazioni."
+          ],
+          "version": "0.4.0"
+        },
+        {
+          "en": [
+            "First beta: region, window and full-screen capture with global hotkeys and a notification area icon. In a region you can also click a window to capture it.",
+            "Editor with rectangle, arrow, pen, highlighter, text, numbered steps, pixelate and crop, with undo.",
+            "Screen recording to MP4 (H.264, hardware encoder when available) with system audio and/or the microphone, and to animated GIF that stays small.",
+            "While recording, a bar shows the time with STOP and CANCEL; neither it nor the frame around the area ends up in the recording.",
+            "Captures go to the clipboard and to Pictures\\Rouges Snap; recordings are copied as files, ready to paste into a chat or an e-mail."
+          ],
+          "it": [
+            "Prima beta: cattura di una regione, di una finestra o dello schermo intero, con scorciatoie globali e icona nell'area di notifica. Nella regione puoi anche fare clic su una finestra per catturarla.",
+            "Editor con rettangolo, freccia, penna, evidenziatore, testo, passi numerati, pixel e ritaglio, con annulla.",
+            "Registrazione dello schermo in MP4 (H.264, encoder hardware se c'è) con l'audio del sistema e/o il microfono, e in GIF animata che resta leggera.",
+            "Durante la registrazione una barra mostra il tempo con STOP e ANNULLA; né la barra né il bordo dell'area finiscono nella registrazione.",
+            "Le catture vanno negli appunti e in Immagini\\Rouges Snap; le registrazioni vengono copiate come file, pronte da incollare in una chat o in una mail."
+          ],
+          "version": "0.3.0"
+        }
+      ],
       "package": {
         "exe": "RougesSnap.exe",
-        "sha256": "ce2e9b18b8d7316ff2eec6bac6abb9936dd4d2701ee3db45f1a35cc6935ffbc9",
-        "size": 7886183,
-        "url": "https://github.com/rouges78/Rouges-Suite/releases/download/snap-v0.4.3/snap-0.4.3.zip"
+        "sha256": "e78561777f4d28fd121e94aefd95891c50627e3b6f4a9aec8bdb7a34367cefd3",
+        "size": 7904861,
+        "url": "https://github.com/rouges78/Rouges-Suite/releases/download/snap-v0.4.4/snap-0.4.4.zip"
       },
-      "released": "2026-12-11",
+      "released": "2026-12-24",
       "screenshots": [
         {
           "caption": {
@@ -3883,7 +3975,7 @@
         "pl": "Zrzuty ekranu, adnotacje i nagrywanie",
         "pt": "Capturas de tela, anotações e gravação"
       },
-      "version": "0.4.3"
+      "version": "0.4.4"
     },
     {
       "accent_dark": "#f06bd0",
@@ -7142,5 +7234,5 @@
       "version": "0.1.33"
     }
   ],
-  "serial": 363
+  "serial": 364
 }
