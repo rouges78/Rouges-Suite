@@ -6830,6 +6830,35 @@
       "notes": [
         {
           "en": [
+            "Sync Calen with another PC on your local network: pair the two with a PIN, no account and no server needed.",
+            "In the week view, drag an item to move it to another time or day, or drag its lower edge to change how long it lasts.",
+            "New Tide view: the next two weeks as a river of time, with your free stretches named and the tasks still waiting for a place, ready to be dropped on it.",
+            "Prepare backwards: list the steps an event needs and how many days before; they move with it, and Calen warns you when one is late or falls on a full day.",
+            "Items have a location, and the Join button also finds a meeting link written there. An item can have as many reminders as you like.",
+            "Deleting a single item no longer asks for confirmation: the message has an Undo button.",
+            "Choose your working hours and the shortest free time to offer, and save the week's free times as a free/busy .ics file.",
+            "Shift types can have a break, and the shift bar shows the hours worked in the month.",
+            "An .ics file opened from Windows or from the command line now asks before importing, and pasted text is read for its date and time.",
+            "Subscribed calendars are not downloaded again after a restart if they have not changed, and the window no longer waits for the disk after a sync.",
+            "Fixes: Plan no longer closes Calen when used after working hours, the preview of the next occurrences is right for repeats many years apart, and three problems in syncing with a calendar server are solved."
+          ],
+          "it": [
+            "Sincronizza Calen con un altro PC della rete locale: i due si abbinano con un PIN, senza account e senza server.",
+            "Nella vista Settimana trascina un elemento per spostarlo a un'altra ora o a un altro giorno, oppure trascina il bordo inferiore per cambiarne la durata.",
+            "Nuova vista Marea: le prossime due settimane come un fiume di tempo, con i momenti liberi indicati e le attività ancora senza posto, pronte da trascinarci sopra.",
+            "Prepara a ritroso: elenca i passi che servono per un evento e quanti giorni prima; si spostano insieme a lui, e Calen ti avvisa se uno è in ritardo o cade in un giorno pieno.",
+            "Gli elementi hanno un luogo, e il pulsante Entra trova anche il link della riunione scritto lì. Un elemento può avere tutti i promemoria che vuoi.",
+            "Eliminare un singolo elemento non chiede più conferma: il messaggio ha il pulsante Annulla.",
+            "Scegli il tuo orario di lavoro e il tempo libero minimo da proporre, e salva la disponibilità della settimana in un file .ics.",
+            "I tipi di turno possono avere una pausa, e la barra dei turni mostra le ore lavorate nel mese.",
+            "Un file .ics aperto da Windows o da riga di comando ora chiede conferma prima di importare, e di un testo incollato vengono riconosciuti data e ora.",
+            "I calendari in abbonamento non si riscaricano dopo un riavvio se non sono cambiati, e la finestra non aspetta più il disco dopo una sincronizzazione.",
+            "Correzioni: Pianifica non chiude più Calen se usato dopo l'orario di lavoro, l'anteprima delle prossime ripetizioni è giusta anche a molti anni di distanza, e sono risolti tre problemi nella sincronizzazione con un server di calendario."
+          ],
+          "version": "0.3.2"
+        },
+        {
+          "en": [
             "Type + in the search box followed by plain words to add an item at once, for example \"+ dentist Friday 15:30\" (in all of Calen's languages).",
             "Overdue tasks have a Plan button that moves them to the first free time in the next working days.",
             "With Rouges FutureNote installed, an event has a Meeting notes button that opens the notes of that meeting, kept next to your calendar.",
@@ -6932,26 +6961,15 @@
             "I file .ics esportati ora contengono anche i promemoria."
           ],
           "version": "0.2.0"
-        },
-        {
-          "en": [
-            "The color of each item now goes into exported .ics files and is read back when you import them.",
-            "Settings now say that your items stay on your PC."
-          ],
-          "it": [
-            "Il colore di ogni elemento ora finisce nei file .ics esportati e viene riletto quando li importi.",
-            "Le Impostazioni ora dicono che i tuoi elementi restano sul tuo PC."
-          ],
-          "version": "0.1.14"
         }
       ],
       "package": {
         "exe": "RougesCalen.exe",
-        "sha256": "53d3b50b36d841c864fdefc108cec2581711a4e41900b157f7e365277c906f90",
-        "size": 10674502,
-        "url": "https://github.com/rouges78/Rouges-Suite/releases/download/calen-v0.3.1/calen-0.3.1.zip"
+        "sha256": "92be2739081831860c22dce367f691370e9a952843e0f94cc0db8b9028b99665",
+        "size": 11467442,
+        "url": "https://github.com/rouges78/Rouges-Suite/releases/download/calen-v0.3.2/calen-0.3.2.zip"
       },
-      "released": "2026-12-18",
+      "released": "2026-12-24",
       "screenshots": [
         {
           "caption": {
@@ -6994,7 +7012,7 @@
         "pl": "Kalendarz i przypomnienia",
         "pt": "Calendário e lembretes"
       },
-      "version": "0.3.1"
+      "version": "0.3.2"
     }
   ],
   "bundles": [
@@ -7124,5 +7142,5 @@
       "version": "0.1.33"
     }
   ],
-  "serial": 361
+  "serial": 362
 }
