@@ -1902,12 +1902,12 @@
         "kind": "installer",
         "previous_exe": "%LOCALAPPDATA%\\Rouges@Mail\\lightmail.exe",
         "previous_uninstaller": "%LOCALAPPDATA%\\Rouges@Mail\\uninstall.exe",
-        "sha256": "6493d8401677cfe4dad8a84983b7708ec1bc4ed074e41f2cc48eecfa39bf7b12",
-        "size": 4722094,
+        "sha256": "8b8c3889ce9715eb7ba6bc487787fb4e76bf7dbc91cb32513100439551eb5e1a",
+        "size": 4780325,
         "uninstaller": "%LOCALAPPDATA%\\Rouges-LightMail\\uninstall.exe",
-        "url": "https://github.com/rouges78/Rouges-Suite/releases/download/mail-v0.2.21/Rouges-LightMail_0.2.21_x64-setup.exe"
+        "url": "https://github.com/rouges78/Rouges-Suite/releases/download/mail-v0.2.22/Rouges-LightMail_0.2.22_x64-setup.exe"
       },
-      "released": "2026-12-17",
+      "released": "2026-12-26",
       "screenshots": [],
       "subtitle": {
         "de": "Schlanker E-Mail-Client",
@@ -1919,7 +1919,7 @@
         "pl": "Lekka poczta e-mail",
         "pt": "E-mail leve"
       },
-      "version": "0.2.21"
+      "version": "0.2.22"
     },
     {
       "accent_dark": "#7bd88f",
@@ -7262,5 +7262,5 @@
       "version": "0.1.34"
     }
   ],
-  "serial": 367
+  "serial": 368
 }
