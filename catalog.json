@@ -416,6 +416,15 @@
       "notes": [
         {
           "en": [
+            "The downloads buttons, in the sidebar and in the toolbar, light up bright green with the number of downloads going on or finished and not seen yet. They turn red if one fails."
+          ],
+          "it": [
+            "I pulsanti dei download, nella barra laterale e in quella in alto, si accendono di verde fosforescente con il numero dei download in corso o finiti e non ancora visti. Diventano rossi se uno non riesce."
+          ],
+          "version": "0.7.4"
+        },
+        {
+          "en": [
             "Lens view (Ctrl+Shift+\\ or @lens): the links of a page open next to it, without new tabs. J and K go through the list, Enter keeps the page as a tab, Esc closes.",
             "Delta view (Ctrl+Shift+D or @delta): the followed bookmarks with news, one after the other, with the new parts marked in green. N goes to the next one, Space after the last marks the page read and opens the next page.",
             "Follow only a part of a page, such as a price or a table: right-click the page or use @part, then click the part. The LED lights up when it changes and shows the old text and the new one.",
@@ -540,34 +549,15 @@
             "Forza pagine scure: in Opzioni → Generale o con @dark, le pagine chiare vengono ridisegnate in colori scuri (immagini comprese) all'istante; la luna nella barra in alto ridà a un sito i suoi colori."
           ],
           "version": "0.6.1"
-        },
-        {
-          "en": [
-            "Panic button: F1 (or @panic) silences and pauses every page, hides the interface and the other windows and shows a harmless page; F1 again brings everything back. The page is chosen in Options → General.",
-            "Snapshot: the camera in the toolbar, Ctrl+Shift+S or @snap copies the visible page and saves it in Pictures\\Rouges-Browser.",
-            "Video in its own window: while a page plays sound, a button in the toolbar (or @pip) takes its video out into a small window over every other.",
-            "Emoji on tabs: right-click a tab → Emoji… puts one in place of its icon.",
-            "A color of your choice for the interface's highlights, and short interface sounds (off unless you turn them on), in Options → General.",
-            "YouTube Music, SoundCloud and Twitch among the side panels."
-          ],
-          "it": [
-            "Panic button: F1 (o @panic) zittisce e mette in pausa ogni pagina, nasconde l'interfaccia e le altre finestre e mostra una pagina innocua; di nuovo F1 e tutto torna com'era. La pagina si sceglie in Opzioni → Generale.",
-            "Cattura: la fotocamera nella barra in alto, Ctrl+Shift+S o @snap copia la pagina visibile e la salva in Immagini\\Rouges-Browser.",
-            "Video in una finestra a parte: mentre una pagina suona, un pulsante nella barra in alto (o @pip) porta il suo video in una finestrella sopra tutte le altre.",
-            "Emoji sulle schede: tasto destro su una scheda → Emoji… ne mette una al posto della sua icona.",
-            "Un colore a scelta per i dettagli dell'interfaccia e brevi suoni dell'interfaccia (spenti finché non li accendi), in Opzioni → Generale.",
-            "YouTube Music, SoundCloud e Twitch tra i pannelli laterali."
-          ],
-          "version": "0.6.0"
         }
       ],
       "package": {
         "exe": "RougesBrowser.exe",
-        "sha256": "f9de17135117379e85b47be9db50ca9363a98befc736e7283907ca0aa3872a5a",
-        "size": 4626218,
-        "url": "https://github.com/rouges78/Rouges-Suite/releases/download/browser-v0.7.3/browser-0.7.3.zip"
+        "sha256": "f53bea5fddae9cc32add94be641d1364c1c749ac3e36cf91e390fa38360a52e1",
+        "size": 4626915,
+        "url": "https://github.com/rouges78/Rouges-Suite/releases/download/browser-v0.7.4/browser-0.7.4.zip"
       },
-      "released": "2026-12-24",
+      "released": "2026-12-26",
       "screenshots": [],
       "subtitle": {
         "de": "Leichtes Surfen ohne Tracker",
@@ -579,7 +569,7 @@
         "pl": "Lekkie przeglądanie bez trackerów",
         "pt": "Navegação leve e sem rastreadores"
       },
-      "version": "0.7.3"
+      "version": "0.7.4"
     },
     {
       "accent_dark": "#ffd43b",
@@ -7388,5 +7378,5 @@
       "version": "0.1.34"
     }
   ],
-  "serial": 370
+  "serial": 371
 }
