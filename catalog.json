@@ -2762,13 +2762,123 @@
       },
       "id": "videoenhancer",
       "name": "VideoEnhancer",
+      "notes": [
+        {
+          "en": [
+            "Other programs, such as Rouges-AVEditor, can have a video enhanced from the command line, without opening the window, at an exact output size."
+          ],
+          "it": [
+            "Altri programmi, come Rouges-AVEditor, possono far migliorare un video da riga di comando, senza aprire la finestra, a una dimensione finale precisa."
+          ],
+          "version": "0.1.8"
+        },
+        {
+          "en": [
+            "If the app closes because of an error, the next start tells you, and the error is kept in a log on your PC.",
+            "Copy diagnostics, in About and next to a failed video, copies the details needed to report a problem: version, graphics card, components and the end of the log.",
+            "A new app icon: a play sign taking shape from pixels, with the suite's red sparkle."
+          ],
+          "it": [
+            "Se l'app si chiude per un errore, all'avvio successivo te lo dice, e l'errore resta in un log sul tuo PC.",
+            "Copia diagnostica, in Informazioni e accanto a un video non riuscito, copia i dati che servono per segnalare un problema: versione, scheda grafica, componenti e la fine del log.",
+            "Nuova icona dell'app: un simbolo play che prende forma dai pixel, con la scintilla rossa della suite."
+          ],
+          "version": "0.1.7"
+        },
+        {
+          "en": [
+            "The AI models now download from the Rouges Suite's own servers, with a second source if the first does not answer, so they stay available even if the original copies go away."
+          ],
+          "it": [
+            "I modelli AI ora si scaricano dai server della Rouges Suite, con una seconda fonte se la prima non risponde, così restano disponibili anche se le copie originali spariscono."
+          ],
+          "version": "0.1.6"
+        },
+        {
+          "en": [
+            "The window speaks eight languages: English, Italian, Spanish, French, German, Portuguese, Polish and Japanese, messages during the job included.",
+            "A language menu in the title bar: pick a language, or leave Automatic to follow Rouges-Launcher or Windows. Changing it keeps the videos in the queue.",
+            "New app icon: the before/after divider over a picture that goes from pixelated to smooth."
+          ],
+          "it": [
+            "La finestra parla otto lingue: inglese, italiano, spagnolo, francese, tedesco, portoghese, polacco e giapponese, compresi i messaggi durante il lavoro.",
+            "Un menu della lingua nella barra del titolo: scegli una lingua, o lascia Automatica per seguire Rouges-Launcher o Windows. Cambiandola i video in coda restano.",
+            "Icona nuova: il divisore prima/dopo su un'immagine che passa da sgranata a nitida."
+          ],
+          "version": "0.1.5"
+        },
+        {
+          "en": [
+            "The original video is never deleted or damaged: the result is written to a temporary file and takes its place only when it is complete.",
+            "Vertical phone videos come out upright, and DVDs with non-square pixels keep their proportions.",
+            "Interlaced videos are deinterlaced before the AI, colours stay faithful to the source, and HDR videos are converted to normal brightness instead of coming out washed out.",
+            "A queue: add several videos, each with its own settings, and choose where each one starts and ends.",
+            "If a job is interrupted, starting it again with the same settings picks up where it stopped.",
+            "After the preview the window estimates how long the job will take and how big the file will be.",
+            "FMV retrò recognises the format of CD-ROM videos (VMD, Smacker, RoQ, Bink, Interplay MVE, Westwood VQA, FLIC and others) and uses the cleanup made for it. These files can now be opened too.",
+            "The window is in Italian or English, following the system. Format and acceleration are under Advanced options, and the log is folded away.",
+            "The PC does not go to sleep during a job. The app asks before closing during a job and before replacing an existing file.",
+            "The acceleration menu lists only what this PC has. If the one you chose does not work, a clear message says so instead of a silent switch to the CPU.",
+            "Less memory at 2x, output limited to 8K, all processor cores used, and model downloads no longer hang on a stalled connection.",
+            "The PNG sequence and Theora output formats have been removed."
+          ],
+          "it": [
+            "Il video originale non viene mai cancellato né rovinato: il risultato va in un file temporaneo e prende il suo posto solo quando è completo.",
+            "I video verticali del telefono escono dritti, e i DVD con pixel non quadrati mantengono le proporzioni.",
+            "I video interlacciati vengono deinterlacciati prima dell'AI, i colori restano fedeli all'originale e i video HDR vengono convertiti a luminosità normale invece di uscire slavati.",
+            "Una coda: aggiungi più video, ognuno con le sue impostazioni, e scegli dove inizia e finisce ciascuno.",
+            "Se un lavoro si interrompe, riavviandolo con le stesse impostazioni riprende da dove si era fermato.",
+            "Dopo l'anteprima la finestra stima quanto durerà il lavoro e quanto peserà il file.",
+            "FMV retrò riconosce il formato dei video da CD-ROM (VMD, Smacker, RoQ, Bink, Interplay MVE, Westwood VQA, FLIC e altri) e usa la pulizia fatta per quel formato. Ora questi file si possono anche aprire.",
+            "La finestra è in italiano o in inglese, secondo il sistema. Formato e accelerazione sono in Opzioni avanzate, e il log è ripiegato.",
+            "Il PC non va in sospensione durante un lavoro. L'app chiede conferma prima di chiudersi durante un lavoro e prima di sostituire un file esistente.",
+            "Il menu dell'accelerazione elenca solo quello che c'è su questo PC. Se quella scelta non funziona, un messaggio chiaro lo dice invece di passare in silenzio alla CPU.",
+            "Meno memoria a 2x, uscita limitata a 8K, tutti i core del processore usati, e il download dei modelli non resta più bloccato su una connessione ferma.",
+            "Sono stati tolti i formati di uscita sequenza PNG e Theora."
+          ],
+          "version": "0.1.4"
+        },
+        {
+          "en": [
+            "Opens the .VMD videos of Sierra's 90s games, with Browse or by dragging them in.",
+            "New option FMV retrò (90s): for CD-ROM videos it softens dithering and compression blocks before the AI and adds a light grain afterwards. The \"before\" of the preview stays the original.",
+            "New app icon in the style of the Rouges Suite: the enlarge symbol on an orange square."
+          ],
+          "it": [
+            "Apre i video .VMD dei giochi Sierra anni '90, con Sfoglia o trascinandoli.",
+            "Nuova opzione FMV retrò (anni '90): per i filmati da CD-ROM attenua dithering e blocchi di compressione prima dell'AI e aggiunge poi una grana leggera. Il \"prima\" dell'anteprima resta l'originale.",
+            "Icona nuova nello stile della Rouges Suite: il simbolo ingrandisci su un quadrato arancione."
+          ],
+          "version": "0.1.3"
+        },
+        {
+          "en": [
+            "About (the ⓘ button in the title bar): the installed version and what is new in each version.",
+            "After an update a notice says so, and a dot stays until you look at the news."
+          ],
+          "it": [
+            "Informazioni (il pulsante ⓘ nella barra del titolo): la versione installata e le novità di ogni versione.",
+            "Dopo un aggiornamento un avviso lo dice, e un pallino resta finché non guardi le novità."
+          ],
+          "version": "0.1.2"
+        },
+        {
+          "en": [
+            "The app now shows its name as Rouges-VideoEnhancer, like the rest of the suite."
+          ],
+          "it": [
+            "L'app ora mostra il suo nome come Rouges-VideoEnhancer, come il resto della suite."
+          ],
+          "version": "0.1.1"
+        }
+      ],
       "package": {
         "exe": "RougesVideoEnhancer.exe",
-        "sha256": "b0cad52a53b43b38eee21008d2cbb8fab25c413616e4a1af23ead23c5ca02a6d",
-        "size": 112891599,
-        "url": "https://github.com/rouges78/Rouges-Suite/releases/download/videoenhancer-v0.1.7/videoenhancer-0.1.7.zip"
+        "sha256": "3eee4cd09d40a3f9020e9d27bb3aaa171740134e19c951a5fa21c2033ccae5b6",
+        "size": 112903329,
+        "url": "https://github.com/rouges78/Rouges-Suite/releases/download/videoenhancer-v0.1.8/videoenhancer-0.1.8.zip"
       },
-      "released": "2026-12-10",
+      "released": "2026-12-26",
       "screenshots": [
         {
           "caption": {
@@ -2796,7 +2906,7 @@
         "pl": "Skalowanie wideo AI i interpolacja klatek",
         "pt": "Upscaling de vídeo com IA e interpolação de quadros"
       },
-      "version": "0.1.7"
+      "version": "0.1.8"
     },
     {
       "accent_dark": "#748ffc",
@@ -7500,5 +7610,5 @@
       "version": "0.1.34"
     }
   ],
-  "serial": 372
+  "serial": 373
 }
