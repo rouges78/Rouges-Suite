@@ -6859,13 +6859,69 @@
       },
       "id": "aveditor",
       "name": "AVEditor",
+      "notes": [
+        {
+          "en": [
+            "Faster work: a live draft of the first stage, four takes in one go, a queue you can reorder or leave for the night, and Repaint and Widen are quicker.",
+            "Takes, library and queue stay saved: compare with a difference view, recomposite or reuse a take, and ask the Director for a verdict.",
+            "Stretches up to 60 seconds, undo and redo for the mask, follow a subject by words and reusable reference characters.",
+            "Outside the edit the picture keeps its original colours, and only the part around the stretch is encoded again.",
+            "Open a video from Explorer's menu or an rouges-aveditor:// link; generated clips can be enhanced with Rouges-VideoEnhancer, and generated files record how they were made."
+          ],
+          "it": [
+            "Si lavora più in fretta: bozza dal vivo del primo stadio, quattro take in un colpo, una coda da riordinare o lasciare per la notte, e Ridipingi e Allarga sono più rapidi.",
+            "Take, libreria e coda restano salvati: confronta con la vista a differenza, ricomponi o riusa un take e chiedi un giudizio al Director.",
+            "Tratti fino a 60 secondi, annulla e ripeti per la maschera, inseguimento di un soggetto a parole e personaggi di riferimento riutilizzabili.",
+            "Fuori dalla modifica l'immagine mantiene i colori originali e viene ricodificata solo la parte attorno al tratto.",
+            "Apri un video dal menu di Esplora file o da un link rouges-aveditor://; le clip generate si possono migliorare con Rouges-VideoEnhancer e i file generati registrano come sono stati creati."
+          ],
+          "version": "0.1.1"
+        },
+        {
+          "en": [
+            "First version: open a video, pick the stretch to edit and paint the mask with brush, eraser, rectangle and ellipse, or put points on a subject and track it through the stretch.",
+            "Four AI operations, run on your PC by ComfyUI: Repaint what is in the mask, Widen the frame with a soft seam, Distant faces re-rendered with real detail, and New lines with mouth and voice redone.",
+            "Outside the mask, the box or the original frame, every pixel stays the original's; the result can be only the stretch or the whole video with the stretch replaced.",
+            "The Director, a local model through Ollama, describes the shot and turns a short request into a full prompt.",
+            "Generate with MAGI-2 makes a new clip with sound on Higgsfield's cloud, with your key: it continues the stretch, starts from a frame or follows the stretch as reference, and shows the cost before sending.",
+            "AI engines installs ComfyUI, its nodes and the models into a folder you choose, with the size shown before downloading and downloads that resume.",
+            "Started from AetherNLE on a clip, the finished edit goes back into its project with one click."
+          ],
+          "it": [
+            "Prima versione: apri un video, scegli il tratto da modificare e disegna la maschera con pennello, gomma, rettangolo ed ellisse, oppure metti dei punti su un soggetto e seguilo per tutto il tratto.",
+            "Quattro operazioni AI, eseguite sul tuo PC da ComfyUI: Ridipingi ciò che è nella maschera, Allarga inquadratura con un bordo morbido, Volti lontani ri-renderizzati con dettaglio vero e Nuove battute con bocca e voce rifatte.",
+            "Fuori dalla maschera, dal riquadro o dal quadro originale ogni pixel resta quello originale; il risultato può essere solo il tratto o il video intero con il tratto sostituito.",
+            "Il Director, un modello locale tramite Ollama, descrive l'inquadratura e trasforma una richiesta breve in un prompt completo.",
+            "Genera con MAGI-2 crea una clip nuova con audio nel cloud di Higgsfield, con la tua chiave: continua il tratto, parte da un fotogramma o segue il tratto come riferimento, e mostra il costo prima di inviare.",
+            "Motori AI installa ComfyUI, i suoi nodi e i modelli in una cartella a tua scelta, mostrando quanto pesa prima di scaricare, con download che riprendono da dove si erano fermati.",
+            "Aperto da AetherNLE su una clip, la modifica finita torna nel suo progetto con un clic."
+          ],
+          "version": "0.1.0"
+        }
+      ],
       "package": {
         "exe": "RougesAVEditor.exe",
-        "sha256": "a8b161a140a66152996ea5132881f250042e606325932f04ad2e2c7e30627725",
-        "size": 83167524,
-        "url": "https://github.com/rouges78/Rouges-Suite/releases/download/aveditor-v0.1.0/aveditor-0.1.0.zip"
+        "handles": {
+          "extensions": [
+            "mp4",
+            "mov",
+            "mkv",
+            "webm",
+            "m4v",
+            "avi",
+            "mxf",
+            "mts",
+            "m2ts"
+          ],
+          "menu": "Modifica con AVEditor",
+          "scheme": "rouges-aveditor",
+          "verb": "RougesAVEditor"
+        },
+        "sha256": "87c3bb571a6b79260027e3aa26dfaca1b2a0b3e392c60c7266dfc21f8c611ce4",
+        "size": 83559857,
+        "url": "https://github.com/rouges78/Rouges-Suite/releases/download/aveditor-v0.1.1/aveditor-0.1.1.zip"
       },
-      "released": "2026-11-28",
+      "released": "2026-12-26",
       "screenshots": [
         {
           "caption": {
@@ -6893,7 +6949,7 @@
         "pl": "Edycja wideo z AI, na Twoim PC",
         "pt": "Edição de vídeo com IA, no seu PC"
       },
-      "version": "0.1.0"
+      "version": "0.1.1"
     },
     {
       "accent_dark": "#fcc419",
@@ -7785,5 +7841,5 @@
       "version": "0.1.34"
     }
   ],
-  "serial": 377
+  "serial": 378
 }
