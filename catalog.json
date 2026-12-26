@@ -6795,13 +6795,74 @@
       },
       "id": "market",
       "name": "Market",
+      "notes": [
+        {
+          "en": [
+            "New Weather Room and a livelier radar, signal history charts, source reliability and grades for past forecasts.",
+            "Judge ideas better: score breakdown, comparison between report versions, a jury of AI profiles, a trial of an idea and a 7-day validation sprint.",
+            "Paste a link to get a saved idea; watch saved ideas, triage them from the keyboard and save them as Markdown notes.",
+            "The weekly scan can run with the app closed, AI answers arrive as they are written and errors say how to fix them.",
+            "Database backup and restore, export to StudioMok, rouges-market:// links and read-only access for local agents (MCP)."
+          ],
+          "it": [
+            "Nuova Sala Meteo e radar più vivo, grafici dello storico dei segnali, affidabilità delle fonti e voti alle previsioni passate.",
+            "Valuta meglio le idee: scomposizione del punteggio, confronto tra versioni del report, giuria di profili AI, processo all'idea e sprint di validazione di 7 giorni.",
+            "Incolla un link e ottieni un'idea salvata; tieni d'occhio le idee, smistale da tastiera e salvale come note Markdown.",
+            "La scansione settimanale può partire anche ad app chiusa, le risposte AI compaiono mentre vengono scritte e gli errori spiegano come risolvere.",
+            "Backup e ripristino del database, esportazione verso StudioMok, link rouges-market:// e accesso in sola lettura per gli agenti locali (MCP)."
+          ],
+          "version": "0.1.2"
+        },
+        {
+          "en": [
+            "The app speaks the eight languages of the Rouges suite, following the launcher's language unless you pick one.",
+            "Deep dive into an idea: targeted searches on YouTube and Reddit and a skeptical verdict on who really earns, with costs, risks and a 7-day test plan.",
+            "Sharper reports: each idea quotes the numbers behind it, says who would pay and why free alternatives are not enough, and flags other people's characters or styles as a copyright risk. The AI now reads more signals and leaves out variants of the ideas you discarded.",
+            "A radar of the week's ideas with a comparison to the week before (new, growing, falling, gone), and the main numbers of each idea right on its card.",
+            "Hacker News is a new source and needs no key.",
+            "Re-analyzing a week keeps the previous reports: pick them from the menu next to the title.",
+            "An easier start: an example week to see a report without any key, the models already installed in Ollama or LM Studio suggested in the form, and the first scan only once sources and AI engine are ready.",
+            "A cleaner look in the suite's red, a Diagnostics section for the week's sources and the log, and watchlists described in plain words.",
+            "A privacy policy to accept at first launch. YouTube data is deleted after 30 days, Reddit comments after 48 hours, and posts deleted on Reddit are removed every day."
+          ],
+          "it": [
+            "L'app parla le otto lingue della Rouges suite e segue la lingua del launcher, se non ne scegli una.",
+            "Approfondimento di un'idea: ricerche mirate su YouTube e Reddit e un verdetto scettico su chi guadagna davvero, con costi, rischi e un piano di prova di 7 giorni.",
+            "Report più precisi: ogni idea cita i numeri su cui si basa, dice chi pagherebbe e perché le alternative gratuite non bastano, e segnala come rischio di copyright personaggi o stili altrui. L'AI ora legge più segnali e lascia fuori le varianti delle idee che hai scartato.",
+            "Un radar delle idee della settimana con il confronto con la settimana prima (nuove, in crescita, in calo, sparite) e i numeri principali di ogni idea direttamente sulla scheda.",
+            "Hacker News è una nuova fonte e non chiede chiavi.",
+            "Rianalizzare una settimana conserva i report precedenti: li scegli dal menu accanto al titolo.",
+            "Un inizio più semplice: una settimana di esempio per vedere un report senza chiavi, i modelli già installati in Ollama o LM Studio proposti nel form e la prima scansione solo quando fonti e motore AI sono pronti.",
+            "Un aspetto più pulito nel rosso della suite, una sezione Diagnostica con le fonti della settimana e il registro, e watchlist descritte a parole.",
+            "Una privacy policy da accettare al primo avvio. I dati di YouTube si cancellano dopo 30 giorni, i commenti di Reddit dopo 48 ore, e i post cancellati su Reddit si tolgono ogni giorno."
+          ],
+          "version": "0.1.1"
+        },
+        {
+          "en": [
+            "First version: every week it collects signals from YouTube (videos far above their channel's average, Shorts, AI-made videos), Reddit (people looking for a tool) and Product Hunt (launches with real discussion), and an AI engine suggests up to 5 ideas with demand, competition and effort scores.",
+            "The AI engine is your choice: Ollama or LM Studio on your PC, or DeepSeek, OpenAI, OpenRouter and Groq with your own key. Keys stay in the Windows Credential Manager.",
+            "Automatic weekly scan, with a Windows notification when the report is ready and an optional start with Windows.",
+            "Videos from content-farm channels, which publish more than 3 videos a day, are left out.",
+            "Save or discard ideas, and copy the report, save it as Markdown or print it to PDF. The interface is in Italian and English."
+          ],
+          "it": [
+            "Prima versione: ogni settimana raccoglie segnali da YouTube (video molto sopra la media del loro canale, Shorts, video fatti con l'AI), Reddit (chi cerca uno strumento) e Product Hunt (lanci con una discussione vera), e un motore AI propone fino a 5 idee con punteggi di domanda, concorrenza e fattibilità.",
+            "Il motore AI lo scegli tu: Ollama o LM Studio sul tuo PC, oppure DeepSeek, OpenAI, OpenRouter e Groq con la tua chiave. Le chiavi restano nel Gestore credenziali di Windows.",
+            "Scansione automatica settimanale, con una notifica di Windows quando il report è pronto e l'avvio con Windows facoltativo.",
+            "I video dei canali content farm, che pubblicano più di 3 video al giorno, vengono esclusi.",
+            "Salvi o scarti le idee, e il report si copia, si salva in Markdown o si stampa in PDF. L'interfaccia è in italiano e in inglese."
+          ],
+          "version": "0.1.0"
+        }
+      ],
       "package": {
         "exe": "RougesMarket.exe",
-        "sha256": "f619aef12411ef1a6049428078d4988dc4f9074998121b3a3b8590f172eb69b3",
-        "size": 4127063,
-        "url": "https://github.com/rouges78/Rouges-Suite/releases/download/market-v0.1.1/market-0.1.1.zip"
+        "sha256": "c3674b55d3abce4fdc6f21bcfa272ecae946d4b7f1faadf517de0eba39b67833",
+        "size": 4749405,
+        "url": "https://github.com/rouges78/Rouges-Suite/releases/download/market-v0.1.2/market-0.1.2.zip"
       },
-      "released": "2026-11-30",
+      "released": "2026-12-26",
       "screenshots": [],
       "subtitle": {
         "de": "Wöchentlicher Radar für Produkt- und Kanalideen",
@@ -6813,7 +6874,7 @@
         "pl": "Cotygodniowy radar pomysłów na produkty i kanały",
         "pt": "Radar semanal de ideias de produtos e canais"
       },
-      "version": "0.1.1"
+      "version": "0.1.2"
     },
     {
       "accent_dark": "#ff4d5e",
@@ -7952,5 +8013,5 @@
       "version": "0.1.34"
     }
   ],
-  "serial": 379
+  "serial": 380
 }
