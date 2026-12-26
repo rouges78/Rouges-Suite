@@ -3746,6 +3746,15 @@
       "notes": [
         {
           "en": [
+            "The orphan list can be sorted from the keyboard: J and K move between rows, Space selects, Ctrl+Enter starts the quarantine."
+          ],
+          "it": [
+            "La lista degli orfani si smista da tastiera: J e K scorrono le righe, Spazio seleziona, Ctrl+Invio avvia la quarantena."
+          ],
+          "version": "0.2.4"
+        },
+        {
+          "en": [
             "The copy → original map (twinfinder-relink.json) is no longer overwritten when it cannot be read: a damaged one is kept aside, and if the map cannot be saved the error now appears among those of the operation.",
             "Extra safety check on duplicate actions: a request that names the same group twice is refused."
           ],
@@ -3830,11 +3839,11 @@
       ],
       "package": {
         "exe": "RougesTwinFinder.exe",
-        "sha256": "c444b7293cae12f5e0663f53a6c6199abe43635024ea52ad25b2815364a43e8d",
-        "size": 2992124,
-        "url": "https://github.com/rouges78/Rouges-Suite/releases/download/twinfinder-v0.2.3/twinfinder-0.2.3.zip"
+        "sha256": "eb9e0da25cd91639748bf9f3318f011a8757e3d5d66dd1a7d7deccf2c4fc1674",
+        "size": 2992844,
+        "url": "https://github.com/rouges78/Rouges-Suite/releases/download/twinfinder-v0.2.4/twinfinder-0.2.4.zip"
       },
-      "released": "2026-12-17",
+      "released": "2026-12-26",
       "screenshots": [
         {
           "caption": {
@@ -3877,7 +3886,7 @@
         "pl": "Zduplikowane pliki i osierocone zasoby",
         "pt": "Arquivos duplicados e assets órfãos"
       },
-      "version": "0.2.3"
+      "version": "0.2.4"
     },
     {
       "accent_dark": "#a9e34b",
@@ -7610,5 +7619,5 @@
       "version": "0.1.34"
     }
   ],
-  "serial": 373
+  "serial": 374
 }
