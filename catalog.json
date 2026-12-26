@@ -6327,13 +6327,107 @@
       },
       "id": "studiomok",
       "name": "StudioMok",
+      "notes": [
+        {
+          "en": [
+            "A project prepared by another app of the suite, such as a storyboard from Rouges-Market, builds its nodes the first time you open it. Nothing runs until you start it."
+          ],
+          "it": [
+            "Un progetto preparato da un'altra app della suite, per esempio uno storyboard da Rouges-Market, crea i suoi nodi alla prima apertura. Nulla parte finché non lo avvii tu."
+          ],
+          "version": "0.1.5"
+        },
+        {
+          "en": [
+            "Video nodes have a Camera move menu: twelve moves, from dolly in to orbit, drone and the vertigo effect, each with the feeling it gives. The move is added to the prompt for you."
+          ],
+          "it": [
+            "I nodi video hanno un menu Movimento di camera: dodici movimenti, dal dolly in all'orbita, al drone e all'effetto vertigine, ognuno con la sensazione che dà. Il movimento si aggiunge al prompt da solo."
+          ],
+          "version": "0.1.4"
+        },
+        {
+          "en": [
+            "If a download fails, or you close the app while fal.ai is working, Retry or Resume fetches the result you already paid for instead of starting a new one.",
+            "Each node shows only the options its model really supports: Veo clips of 4, 6 or 8 seconds, Seedance clips up to 15 seconds, no game preset for Hunyuan3D.",
+            "Check a key in Settings with a free call, see what each result and each project cost, and set a spending cap for each session.",
+            "Models and prices now update on their own, without waiting for a new version.",
+            "A seed under Advanced makes the same result again.",
+            "Faster start, and less memory used with large pictures and models.",
+            "Eight ready workflows, the most useful ones.",
+            "The export says that OBJ and STL keep only the shape, and Settings has a log for support."
+          ],
+          "it": [
+            "Se un download non riesce, o chiudi l'app mentre fal.ai lavora, Riprova o Riprendi recupera il risultato già pagato invece di avviarne uno nuovo.",
+            "Ogni nodo mostra solo le opzioni che il suo modello supporta davvero: clip Veo da 4, 6 o 8 secondi, clip Seedance fino a 15 secondi, niente preset Gioco per Hunyuan3D.",
+            "Verifica una chiave nelle Impostazioni con una chiamata gratuita, vedi quanto sono costati ogni risultato e ogni progetto, e imposta un tetto di spesa per sessione.",
+            "Modelli e prezzi ora si aggiornano da soli, senza aspettare una nuova versione.",
+            "Un seed in Avanzate rifà lo stesso risultato.",
+            "Avvio più rapido, e meno memoria usata con immagini e modelli grandi.",
+            "Otto flussi pronti, i più utili.",
+            "L'export dice che OBJ e STL tengono solo la forma, e nelle Impostazioni c'è un registro per l'assistenza."
+          ],
+          "version": "0.1.3"
+        },
+        {
+          "en": [
+            "Every node and every Generate show an estimated cost before you pay; larger runs, videos and models without a published price ask first.",
+            "Undo no longer takes a generation away, and deleting a node or closing a project or the window while it is generating asks before stopping it.",
+            "From the home page you can rename, duplicate and move projects to the Recycle Bin; Clean unused files moves leftover files there too.",
+            "New nodes: rig and animate a character, split a model into parts, and 3D models with Meshy.",
+            "Six ready workflows, among them clothes for a character, an animated game character and a figurine to print.",
+            "Pictures reach fal.ai faster, large downloads no longer time out, and a request that hangs is closed and cancelled.",
+            "The app reads and writes only in the projects folder and in the files you choose, drop or save.",
+            "First steps on the home page, a privacy note in Settings, and demo results are marked DEMO.",
+            "Updated Google and OpenAI models; error messages follow the app language."
+          ],
+          "it": [
+            "Ogni nodo e ogni Genera mostrano una stima del costo prima di pagare; le esecuzioni più care, i video e i modelli senza prezzo pubblicato chiedono prima.",
+            "Annulla non toglie più una generazione, ed eliminare un nodo o chiudere un progetto o la finestra mentre genera chiede prima di fermarlo.",
+            "Dalla pagina iniziale puoi rinominare, duplicare e spostare nel Cestino i progetti; Pulisci file non usati sposta lì anche i file avanzati.",
+            "Nuovi nodi: rig e animazioni di un personaggio, divisione di un modello in parti, e modelli 3D con Meshy.",
+            "Sei flussi pronti, tra cui vestiti per un personaggio, un personaggio animato per un gioco e una statuetta da stampare.",
+            "Le immagini arrivano a fal.ai più in fretta, i download grandi non scadono più, e una richiesta bloccata viene chiusa e annullata.",
+            "L'app legge e scrive solo nella cartella dei progetti e nei file che scegli, trascini o salvi.",
+            "Primi passi nella pagina iniziale, un avviso privacy nelle Impostazioni, e i risultati demo sono marcati DEMO.",
+            "Modelli Google e OpenAI aggiornati; i messaggi di errore seguono la lingua dell'app."
+          ],
+          "version": "0.1.2"
+        },
+        {
+          "en": [
+            "Safer Open button: a file whose name contains characters such as & now just opens, and can no longer run a command."
+          ],
+          "it": [
+            "Pulsante Apri più sicuro: un file con caratteri come & nel nome ora si apre e basta, e non può più eseguire un comando."
+          ],
+          "version": "0.1.1"
+        },
+        {
+          "en": [
+            "First version: a node canvas that turns a prompt or a picture into images, multi-views, 3D models and videos, with your own fal.ai key.",
+            "Props extraction splits a character or a room into one picture per object, and one click adds a 3D model for each.",
+            "Run to here also runs the nodes upstream that have no result yet; a node changed upstream is marked as out of date.",
+            "Projects and every generated file stay on your PC, in Documents\\Rouges-StudioMok.",
+            "Demo mode tries every node for free, with placeholder pictures, models and videos."
+          ],
+          "it": [
+            "Prima versione: una canvas a nodi che da un prompt o da un'immagine crea immagini, multi-view, modelli 3D e video, con la tua chiave fal.ai.",
+            "L'estrazione degli oggetti divide un personaggio o una stanza in un'immagine per oggetto, e con un clic aggiunge un modello 3D per ognuno.",
+            "Esegui fino a qui lancia anche i nodi a monte che non hanno ancora un risultato; un nodo cambiato a monte viene segnato come da rigenerare.",
+            "I progetti e tutti i file generati restano sul tuo PC, in Documenti\\Rouges-StudioMok.",
+            "La modalità demo prova ogni nodo gratis, con immagini, modelli e video segnaposto."
+          ],
+          "version": "0.1.0"
+        }
+      ],
       "package": {
         "exe": "RougesStudioMok.exe",
-        "sha256": "8f08968c098151d3cce0df1c3203c417b788064e2e821a2dc9d41ba249e8144a",
-        "size": 4027793,
-        "url": "https://github.com/rouges78/Rouges-Suite/releases/download/studiomok-v0.1.4/studiomok-0.1.4.zip"
+        "sha256": "eb866105f632cc25fa07def325a4dab351c9a080f7ef70a8054926d3f7aa125d",
+        "size": 4028885,
+        "url": "https://github.com/rouges78/Rouges-Suite/releases/download/studiomok-v0.1.5/studiomok-0.1.5.zip"
       },
-      "released": "2026-12-08",
+      "released": "2026-12-26",
       "screenshots": [
         {
           "caption": {
@@ -6361,7 +6455,7 @@
         "pl": "Obrazy, modele 3D i wideo z AI na kanwie węzłów",
         "pt": "Imagens, modelos 3D e vídeo com IA, em um canvas de nós"
       },
-      "version": "0.1.4"
+      "version": "0.1.5"
     },
     {
       "accent_dark": "#8ce99a",
@@ -7619,5 +7713,5 @@
       "version": "0.1.34"
     }
   ],
-  "serial": 374
+  "serial": 375
 }
