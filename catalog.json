@@ -1038,13 +1038,135 @@
       },
       "id": "pdfking",
       "name": "PDFKing",
+      "notes": [
+        {
+          "en": [
+            "Fixed: PDFKing closed with an internal error when a PDF was opened by double-clicking it or from another app.",
+            "Choose which file types open with PDFKing (.pdf, .ai): type “default” and tick them; Windows then asks you to confirm.",
+            "Search or type a command: a mistyped command is corrected, and the correction is the first suggestion.",
+            "When the PC is short of memory, PDFKing keeps fewer drawn pages and gives the memory back.",
+            "Damaged or deliberately tangled PDFs no longer keep PDFKing busy without end.",
+            "AI assistants connected to PDFKing (MCP) can write only next to the files they were given or in the folders you approved."
+          ],
+          "it": [
+            "Corretto: PDFKing si chiudeva con un errore interno aprendo un PDF con il doppio clic o da un'altra app.",
+            "Scegli quali tipi di file si aprono con PDFKing (.pdf, .ai): scrivi «predefinito» e spuntali; poi Windows ti chiede conferma.",
+            "Cerca o scrivi un comando: un comando scritto male viene corretto, e la correzione è il primo suggerimento.",
+            "Quando il PC ha poca memoria libera, PDFKing tiene meno pagine disegnate e la restituisce.",
+            "I PDF rovinati o aggrovigliati di proposito non tengono più PDFKing occupato all'infinito.",
+            "Gli assistenti AI collegati a PDFKing (MCP) possono scrivere solo accanto ai file ricevuti o nelle cartelle che hai approvato."
+          ],
+          "version": "0.1.21"
+        },
+        {
+          "en": [
+            "Right-click a picture in Explorer: “Convert to PDF (PDFKing)” makes a PDF next to it (type “explorer” to add the menu).",
+            "Paste (Ctrl+V): the picture in the clipboard, for example a screenshot, becomes a new page after the current one.",
+            "Send: “send” opens a mail with the PDF attached; “send compressed” attaches a smaller copy, “send protected” a copy that needs a password to open.",
+            "The watched folder can go on with PDFKing closed: “watch always” starts it at every sign-in; what it does goes into watch.log.",
+            "Selection → KALC+: the amounts of the selected text go to the Rouges-Kalc+ tape, labelled with page and file.",
+            "Theme and language changed in the Launcher reach the open window within a few seconds.",
+            "The memory for drawn pages follows the RAM of the PC and the scale of the screen."
+          ],
+          "it": [
+            "Tasto destro su un'immagine in Esplora file: «Converti in PDF (PDFKing)» crea un PDF accanto a lei (scrivi «esplora» per aggiungere il menu).",
+            "Incolla (Ctrl+V): l'immagine negli appunti, per esempio una cattura dello schermo, diventa una nuova pagina dopo quella corrente.",
+            "Invia: «invia» apre una mail con il PDF allegato; «invia compresso» allega una copia più leggera, «invia protetto» una copia che si apre solo con una password.",
+            "La cartella sorvegliata può continuare a PDFKing chiuso: «sorveglia sempre» la avvia a ogni accesso; quello che fa finisce in watch.log.",
+            "Selezione → KALC+: gli importi del testo selezionato vanno sul rotolo di Rouges-Kalc+, con pagina e file.",
+            "Tema e lingua cambiati nel Launcher arrivano alla finestra aperta in pochi secondi.",
+            "La memoria per le pagine disegnate segue la RAM del PC e la scala dello schermo."
+          ],
+          "version": "0.1.20"
+        },
+        {
+          "en": [
+            "Right-click a PDF in Explorer: a PDFKing menu to compress, make searchable (OCR), convert to PDF/A or clean up, plus your own aliases. Type “explorer” to add it, “explorer off” to remove it.",
+            "Aliases: “alias protocol = numbers; watermark FILED; pdfa” saves a name for steps you repeat; it works in the palette, in batches, in watched folders and on the command line.",
+            "Copy table: the selected area (or the page) is copied as columns, ready to paste into Excel; cells that look like formulas are pasted as text.",
+            "Redaction report: hashes and burned areas by page and kind, saved next to the redacted copy.",
+            "Sentinel outlines the hidden text it finds on the page."
+          ],
+          "it": [
+            "Tasto destro su un PDF in Esplora file: un menu PDFKing per comprimere, rendere ricercabile (OCR), convertire in PDF/A o pulire, più i tuoi alias. Scrivi «esplora» per aggiungerlo, «esplora off» per toglierlo.",
+            "Alias: «alias protocollo = numeri; filigrana PROTOCOLLO; pdfa» salva un nome per i passi che ripeti; vale in palette, nei blocchi, nelle cartelle sorvegliate e da riga di comando.",
+            "Copia tabella: l'area selezionata (o la pagina) si copia a colonne, pronta da incollare in Excel; le celle che sembrano formule vengono incollate come testo.",
+            "Report delle redazioni: impronte e aree oscurate per pagina e tipo, salvato accanto alla copia redatta.",
+            "Sentinella contorna sulla pagina il testo nascosto che trova."
+          ],
+          "version": "0.1.19"
+        },
+        {
+          "en": [
+            "Sentinel: when a PDF opens, PDFKing looks for hidden text (invisible, white on white, outside the page, under a picture) and for an IBAN never seen before for that supplier; “sentinel” lists what it found.",
+            "Redacting, deleting or replacing something in a signed PDF now rewrites the whole file, so what was removed cannot be recovered from the earlier version.",
+            "The command line and the MCP server refuse an output folder that holds the originals, so they are never overwritten."
+          ],
+          "it": [
+            "Sentinella: all'apertura di un PDF, PDFKing cerca testo nascosto (invisibile, bianco su bianco, fuori pagina, sotto un'immagine) e IBAN mai visti per quel fornitore; «sentinella» elenca cosa ha trovato.",
+            "Oscurare, eliminare o sostituire qualcosa in un PDF firmato ora riscrive tutto il file, così ciò che è stato tolto non si recupera dalla versione precedente.",
+            "La riga di comando e il server MCP rifiutano una cartella di uscita che contiene gli originali, così non vengono mai sovrascritti."
+          ],
+          "version": "0.1.18"
+        },
+        {
+          "en": [
+            "Page labels: the status bar shows the document's own numbering (iv, A-3…) and “go iv” jumps there.",
+            "Document details (fonts, permissions, dates, PDF/A), two pages side by side, and PDF layers you can show or hide.",
+            "Replies to comments, shown indented under the comment; signed files are saved by appending, so the signature stays valid.",
+            "Better OCR: scans are cleaned and straightened first, “straighten” fixes tilted pages, “ocr check” walks through doubtful words, and Tesseract can be used if installed.",
+            "Command line (run, info, text, search) and an MCP server (PDFKing mcp) so AI assistants can read and process your PDFs."
+          ],
+          "it": [
+            "Etichette di pagina: la barra di stato mostra la numerazione del documento (iv, A-3…) e «vai iv» ci porta lì.",
+            "Dettagli del documento (font, permessi, date, PDF/A), due pagine affiancate e livelli del PDF da mostrare o nascondere.",
+            "Risposte ai commenti, rientrate sotto il commento; i file firmati si salvano in coda, così la firma resta valida.",
+            "OCR migliore: le scansioni vengono ripulite e raddrizzate prima, «raddrizza» corregge le pagine storte, «ocr verifica» scorre le parole dubbie e si può usare Tesseract se installato.",
+            "Riga di comando (run, info, text, search) e server MCP (PDFKing mcp) perché gli assistenti AI possano leggere ed elaborare i tuoi PDF."
+          ],
+          "version": "0.1.17"
+        },
+        {
+          "en": [
+            "Grayscale no longer crashes on some malformed PDFs."
+          ],
+          "it": [
+            "La scala di grigi non si blocca più con alcuni PDF malformati."
+          ],
+          "version": "0.1.16"
+        },
+        {
+          "en": [
+            "A tools panel on the left lists everything PDFKing can do, Print included; the ◧ button next to TOOLS shows or hides it.",
+            "New page commands: a blank page after the current one, delete the blank pages, reverse the page order.",
+            "Remove the comments (notes, highlights, drawings, stamps) while form fields, links and handwritten signatures stay.",
+            "Grayscale: the whole document in shades of grey, colours and pictures included."
+          ],
+          "it": [
+            "Un pannello strumenti a sinistra elenca tutto quello che PDFKing sa fare, Stampa compresa; il pulsante ◧ accanto a STRUMENTI lo mostra o lo nasconde.",
+            "Nuovi comandi per le pagine: una pagina bianca dopo quella corrente, elimina le pagine bianche, inverti l'ordine delle pagine.",
+            "Togli i commenti (note, evidenziazioni, disegni, timbri): restano campi dei moduli, link e firme a mano.",
+            "Scala di grigi: tutto il documento in toni di grigio, colori e immagini compresi."
+          ],
+          "version": "0.1.15"
+        },
+        {
+          "en": [
+            "Converting a web page to PDF works again when PDFKing is started by another program that passes Windows compatibility settings to it."
+          ],
+          "it": [
+            "La conversione di una pagina web in PDF funziona di nuovo quando PDFKing viene avviato da un altro programma che gli passa impostazioni di compatibilità di Windows."
+          ],
+          "version": "0.1.14"
+        }
+      ],
       "package": {
         "exe": "PDFKing.exe",
-        "sha256": "767475f74919b1a93783a913cc701bec2365f259cec03891ee8506ae53729e45",
-        "size": 28556885,
-        "url": "https://github.com/rouges78/Rouges-Suite/releases/download/pdfking-v0.1.20/pdfking-0.1.20.zip"
+        "sha256": "d6ab065ff25fd4ccf1338fdca978fe50c11a573090380f769877460590a69fa7",
+        "size": 28624301,
+        "url": "https://github.com/rouges78/Rouges-Suite/releases/download/pdfking-v0.1.21/pdfking-0.1.21.zip"
       },
-      "released": "2026-12-16",
+      "released": "2026-12-26",
       "screenshots": [
         {
           "caption": {
@@ -1072,7 +1194,7 @@
         "pl": "Czytnik i edytor PDF",
         "pt": "Leitor e editor de PDF"
       },
-      "version": "0.1.20"
+      "version": "0.1.21"
     },
     {
       "accent_dark": "#38d9a9",
@@ -7262,5 +7384,5 @@
       "version": "0.1.34"
     }
   ],
-  "serial": 368
+  "serial": 369
 }
