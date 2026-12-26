@@ -56,7 +56,7 @@ It downloads the same `RougesSetup.exe`, checks its SHA-256 and runs it.
 | <img src="assets/icons/browser.svg" width="48" alt=""> | **Rouges-Browser**<br><sub>v0.7.4 · 2026-12-26 · 4.6 MB</sub> | Light, tracker-free browsing: vertical tabs, spaces, a native tracker shield, split view. |
 | <img src="assets/icons/futurenote.svg" width="48" alt=""> | **Rouges-FutureNote**<br><sub>v0.3.4 · 2026-12-21 · 8.9 MB</sub> | Text editor and notes: a session that is never lost, multi-cursor, fluid Markdown, local AI. |
 | <img src="assets/icons/pdfking.svg" width="48" alt=""> | **Rouges-PDFKing**<br><sub>v0.1.22 · 2026-12-26 · 29 MB</sub> | PDF reader and editor: instant opening, a light table to reorder pages, OCR. |
-| <img src="assets/icons/db.svg" width="48" alt=""> | **Rouges-DB**<br><sub>v0.2.5 · 2026-12-16 · 3.1 MB</sub> | Lightweight database client: PostgreSQL and SQLite, fast grid, safe edits with SQL review. |
+| <img src="assets/icons/db.svg" width="48" alt=""> | **Rouges-DB**<br><sub>v0.2.6 · 2026-12-26 · 3.2 MB</sub> | Lightweight database client: PostgreSQL and SQLite, fast grid, safe edits with SQL review. |
 | <img src="assets/icons/pc2pc.svg" width="48" alt=""> | **Rouges-Pc2Pc**<br><sub>v0.7.8 · 2026-12-21 · 13 MB</sub> | Lightweight remote desktop: ID and password, no account, hardware encoding at 60 FPS. |
 | <img src="assets/icons/kalc.svg" width="48" alt=""> | **Rouges-Kalc+**<br><sub>v0.2.0 · 2026-12-17 · 7.5 MB</sub> | Tape calculator: an editable tape that recalculates as you type, exact calculations. |
 | <img src="assets/icons/playvideo.svg" width="48" alt=""> | **Rouges-PlayVideo**<br><sub>v0.1.7 · 2026-11-28 · 47 MB</sub> | Video player: any format up to 4K HDR with hardware decoding, seek-bar previews, subtitles and A-B loop. |

@@ -1941,13 +1941,124 @@
       },
       "id": "db",
       "name": "DB",
+      "notes": [
+        {
+          "en": [
+            "The rehearsal also works on SQLite and compares updated and deleted rows one by one.",
+            "Ariadne's thread: record an investigation, save it and replay it on another connection.",
+            "A read-only bridge for local AI agents (MCP), with personal data masked.",
+            "Safer checks: EXPLAIN runs on a read-only connection, one statement at a time, and Safe Mode does not delete a row changed in the meantime.",
+            "Presentation mode also hides personal data in review SQL, plans, rehearsal and error messages."
+          ],
+          "it": [
+            "La prova generale funziona anche su SQLite e confronta riga per riga le righe modificate ed eliminate.",
+            "Filo di Arianna: registra un'indagine, salvala e ripercorrila su un'altra connessione.",
+            "Un ponte in sola lettura per gli agenti AI locali (MCP), con i dati personali mascherati.",
+            "Controlli più sicuri: EXPLAIN gira su una connessione in sola lettura, un'istruzione alla volta, e Safe Mode non elimina una riga cambiata nel frattempo.",
+            "La modalità presentazione nasconde i dati personali anche nell'SQL di revisione, nei piani, nella prova generale e nei messaggi di errore."
+          ],
+          "version": "0.2.6"
+        },
+        {
+          "en": [
+            "Safe Mode: changes go through a preview, refuse to overwrite rows changed by others, and staged edits show what they replace.",
+            "Rehearsal: run a script in a transaction that is rolled back, then commit it only if it touches the same rows.",
+            "Visual EXPLAIN in the Inspector (Ctrl+Shift+E), and Postgres errors point at the right token in the editor.",
+            "Saved queries with :placeholders from Ctrl+K, and a query can be compared with its previous run.",
+            "Paste ranges from Excel as edits or as a new table; merge a CSV into the opened table.",
+            "Copy rows as SQL INSERT/UPSERT or as an HTML table; export the schema as one .sql file per table and view.",
+            "Foreign keys navigate both ways with a breadcrumb trail; each table reopens with its column widths and sort.",
+            "Long text and JSON cells open a multi-line editor; profile bars open a histogram that filters the table.",
+            "Production connections are marked in the editor and destructive statements are guarded; presentation mode masks personal data.",
+            "Finds existing Postgres connections in pgpass, pg_service.conf and .env; per-environment timeouts.",
+            "Opens .sqlite, .db and .csv files and rougesdb:// links from Windows, in the window already open.",
+            "Large results stop at a memory budget and say so clearly; profiling no longer freezes the grid."
+          ],
+          "it": [
+            "Safe Mode: le modifiche passano da un'anteprima, non sovrascrivono righe cambiate da altri, e le modifiche in attesa mostrano cosa sostituiscono.",
+            "Prova generale: esegui uno script in una transazione annullata, poi confermalo solo se tocca le stesse righe.",
+            "EXPLAIN visivo nell'Inspector (Ctrl+Shift+E), e gli errori di Postgres indicano il punto giusto nell'editor.",
+            "Query salvate con :segnaposto da Ctrl+K, e una query si può confrontare con l'esecuzione precedente.",
+            "Incolla intervalli da Excel come modifiche o come nuova tabella; unisci un CSV alla tabella aperta.",
+            "Copia le righe come SQL INSERT/UPSERT o come tabella HTML; esporta lo schema come un file .sql per tabella e vista.",
+            "Le chiavi esterne si percorrono nei due sensi con il percorso delle tabelle; ogni tabella si riapre con larghezze delle colonne e ordinamento.",
+            "Le celle con testo lungo e JSON si aprono in un editor su più righe; le barre del profilo aprono un istogramma che filtra la tabella.",
+            "Le connessioni di produzione sono segnalate nell'editor e le istruzioni distruttive protette; la modalità presentazione nasconde i dati personali.",
+            "Trova le connessioni Postgres già presenti in pgpass, pg_service.conf e .env; timeout per ambiente.",
+            "Apre file .sqlite, .db e .csv e link rougesdb:// da Windows, nella finestra già aperta.",
+            "I risultati grandi si fermano a un limite di memoria e lo dicono chiaramente; la profilazione non blocca più la griglia."
+          ],
+          "version": "0.2.5"
+        },
+        {
+          "en": [
+            "Rouges-DB speaks eight languages: English, Italian, Spanish, French, German, Portuguese, Polish and Japanese. It follows the launcher's language (or Windows'), and you can pick another one from the menu in the top bar or with Ctrl+K.",
+            "On a narrow window the edit bar and the toolbar above the data are no longer cut off: the toolbar moves to two rows.",
+            "The app icon follows the suite's new style."
+          ],
+          "it": [
+            "Rouges-DB parla otto lingue: inglese, italiano, spagnolo, francese, tedesco, portoghese, polacco e giapponese. Segue la lingua del launcher (o di Windows), e puoi sceglierne un'altra dal menu nella barra in alto o con Ctrl+K.",
+            "Con la finestra stretta la barra delle modifiche e la barra sopra i dati non sono più tagliate: la barra va su due righe.",
+            "L'icona dell'app segue il nuovo stile della suite."
+          ],
+          "version": "0.2.4"
+        },
+        {
+          "en": [
+            "About (the ⓘ button in the top bar, or Ctrl+K): the installed version and what is new in each version.",
+            "After an update a notice says so, and a dot stays until you look at the news."
+          ],
+          "it": [
+            "Informazioni (il pulsante ⓘ nella barra in alto, o Ctrl+K): la versione installata e le novità di ogni versione.",
+            "Dopo un aggiornamento un avviso lo dice, e un pallino resta finché non guardi le novità."
+          ],
+          "version": "0.2.3"
+        },
+        {
+          "en": [
+            "New app icon, matching the rest of the Rouges suite."
+          ],
+          "it": [
+            "Nuova icona dell'app, come le altre della suite Rouges."
+          ],
+          "version": "0.2.2"
+        },
+        {
+          "en": [
+            "The app is now called Rouges-DB; saved passwords carry over to the new name, with nothing to type again."
+          ],
+          "it": [
+            "L'app ora si chiama Rouges-DB; le password salvate passano al nuovo nome, senza doverle riscrivere."
+          ],
+          "version": "0.2.1"
+        },
+        {
+          "en": [
+            "A light database client for PostgreSQL and SQLite; drop .csv, .tsv or .json files on the window to query them as tables.",
+            "Safe Mode: edits wait to be applied, Review SQL shows the script and Commit (Ctrl+S) applies everything in a single transaction.",
+            "Quick Jump (Ctrl+K) to tables, views, connections and actions; Inspector (Ctrl+I) for the selected row or the structure of the table.",
+            "Column profiles, a preview of the row a foreign key points to, local SQL on the results, a Stop button that cancels queries on the server too, and Mask PII for copies.",
+            "Passwords stay in the system keyring, never on disk; read-only connections cannot write.",
+            "English and Italian: the EN / IT button in the top bar switches language at once."
+          ],
+          "it": [
+            "Un client database leggero per PostgreSQL e SQLite; trascina nella finestra file .csv, .tsv o .json per interrogarli come tabelle.",
+            "Safe Mode: le modifiche restano in sospeso, Review SQL mostra lo script e Commit (Ctrl+S) applica tutto in un'unica transazione.",
+            "Quick Jump (Ctrl+K) per tabelle, viste, connessioni e azioni; Inspector (Ctrl+I) per la riga selezionata o la struttura della tabella.",
+            "Profilo delle colonne, anteprima della riga a cui punta una foreign key, SQL locale sui risultati, il pulsante Stop che annulla le query anche sul server e Mask PII per le copie.",
+            "Le password restano nel Keyring di sistema, mai su disco; le connessioni in sola lettura non possono scrivere.",
+            "Inglese e italiano: il pulsante EN / IT nella barra in alto cambia lingua subito."
+          ],
+          "version": "0.2.0"
+        }
+      ],
       "package": {
         "exe": "RougesDB.exe",
-        "sha256": "829bcd43413bc68784705dd369933b61f408385b6a138f5d44009b0a04e77b58",
-        "size": 3108350,
-        "url": "https://github.com/rouges78/Rouges-Suite/releases/download/db-v0.2.5/db-0.2.5.zip"
+        "sha256": "36dbc088a75f61cc73185d1e3b2bbc8b411178ff77e980583b95d69aff3e651f",
+        "size": 3187095,
+        "url": "https://github.com/rouges78/Rouges-Suite/releases/download/db-v0.2.6/db-0.2.6.zip"
       },
-      "released": "2026-12-16",
+      "released": "2026-12-26",
       "screenshots": [
         {
           "caption": {
@@ -1975,7 +2086,7 @@
         "pl": "Lekki klient baz danych",
         "pt": "Cliente de banco de dados leve"
       },
-      "version": "0.2.5"
+      "version": "0.2.6"
     },
     {
       "accent_dark": "#ffa94d",
@@ -7841,5 +7952,5 @@
       "version": "0.1.34"
     }
   ],
-  "serial": 378
+  "serial": 379
 }
