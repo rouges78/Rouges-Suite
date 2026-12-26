@@ -1041,6 +1041,19 @@
       "notes": [
         {
           "en": [
+            "Right-click a picture in File Explorer to convert it to PDF: the entry is now there by itself after you open PDFKing (“explorer off” removes it).",
+            "Fixed: GIF and TIFF pictures now really convert to PDF.",
+            "Converting several pictures from Explorer works also with more than 15 selected, and a message appears only if something goes wrong."
+          ],
+          "it": [
+            "Tasto destro su un'immagine in Esplora file per convertirla in PDF: la voce ora compare da sola dopo aver aperto PDFKing («esplora off» la toglie).",
+            "Corretto: le immagini GIF e TIFF ora si convertono davvero in PDF.",
+            "La conversione di più immagini da Esplora file funziona anche con più di 15 selezionate, e un messaggio appare solo se qualcosa va storto."
+          ],
+          "version": "0.1.22"
+        },
+        {
+          "en": [
             "Fixed: PDFKing closed with an internal error when a PDF was opened by double-clicking it or from another app.",
             "Choose which file types open with PDFKing (.pdf, .ai): type “default” and tick them; Windows then asks you to confirm.",
             "Search or type a command: a mistyped command is corrected, and the correction is the first suggestion.",
@@ -1149,22 +1162,13 @@
             "Scala di grigi: tutto il documento in toni di grigio, colori e immagini compresi."
           ],
           "version": "0.1.15"
-        },
-        {
-          "en": [
-            "Converting a web page to PDF works again when PDFKing is started by another program that passes Windows compatibility settings to it."
-          ],
-          "it": [
-            "La conversione di una pagina web in PDF funziona di nuovo quando PDFKing viene avviato da un altro programma che gli passa impostazioni di compatibilità di Windows."
-          ],
-          "version": "0.1.14"
         }
       ],
       "package": {
         "exe": "PDFKing.exe",
-        "sha256": "d6ab065ff25fd4ccf1338fdca978fe50c11a573090380f769877460590a69fa7",
-        "size": 28624301,
-        "url": "https://github.com/rouges78/Rouges-Suite/releases/download/pdfking-v0.1.21/pdfking-0.1.21.zip"
+        "sha256": "2db6c1bb794cfb6d9de0c89d6acb8c30cf34baf468f921b283eda219d7070a5e",
+        "size": 28973008,
+        "url": "https://github.com/rouges78/Rouges-Suite/releases/download/pdfking-v0.1.22/pdfking-0.1.22.zip"
       },
       "released": "2026-12-26",
       "screenshots": [
@@ -1194,7 +1198,7 @@
         "pl": "Czytnik i edytor PDF",
         "pt": "Leitor e editor de PDF"
       },
-      "version": "0.1.21"
+      "version": "0.1.22"
     },
     {
       "accent_dark": "#38d9a9",
@@ -7384,5 +7388,5 @@
       "version": "0.1.34"
     }
   ],
-  "serial": 369
+  "serial": 370
 }
