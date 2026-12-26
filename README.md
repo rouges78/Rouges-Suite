@@ -51,7 +51,7 @@ It downloads the same `RougesSetup.exe`, checks its SHA-256 and runs it.
 
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | App | |
 |:-:|---|---|
-| <img src="assets/icons/ftp.svg" width="48" alt=""> | **Rouges-FTP**<br><sub>v0.3.4 · 2026-12-16 · 9.4 MB</sub> | FTP, FTPS and SFTP file transfer: dual pane, parallel queue with resume, saved sites with passwords in the Windows Credential Manager, and sites imported from or exported to FileZilla. |
+| <img src="assets/icons/ftp.svg" width="48" alt=""> | **Rouges-FTP**<br><sub>v0.3.5 · 2026-12-26 · 9.4 MB</sub> | FTP, FTPS and SFTP file transfer: dual pane, parallel queue with resume, saved sites with passwords in the Windows Credential Manager, and sites imported from or exported to FileZilla. |
 | <img src="assets/icons/mail.svg" width="48" alt=""> | **Rouges-LightMail**<br><sub>v0.2.22 · 2026-12-26 · 4.8 MB</sub> | Lightweight email: a fast, minimal desktop client. |
 | <img src="assets/icons/browser.svg" width="48" alt=""> | **Rouges-Browser**<br><sub>v0.7.4 · 2026-12-26 · 4.6 MB</sub> | Light, tracker-free browsing: vertical tabs, spaces, a native tracker shield, split view. |
 | <img src="assets/icons/futurenote.svg" width="48" alt=""> | **Rouges-FutureNote**<br><sub>v0.3.4 · 2026-12-21 · 8.9 MB</sub> | Text editor and notes: a session that is never lost, multi-cursor, fluid Markdown, local AI. |

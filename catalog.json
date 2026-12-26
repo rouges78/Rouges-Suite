@@ -178,13 +178,135 @@
       },
       "id": "ftp",
       "name": "FTP",
+      "notes": [
+        {
+          "en": [
+            "Synchronization deletes files only after all its transfers have succeeded: if one fails, is cancelled or the server is no longer open, nothing is deleted."
+          ],
+          "it": [
+            "La sincronizzazione elimina i file solo dopo che tutti i trasferimenti sono riusciti: se uno fallisce, viene annullato o il server non è più aperto, non elimina nulla."
+          ],
+          "version": "0.3.5"
+        },
+        {
+          "en": [
+            "A .rougesignore file in your local folder (written like .gitignore, for example node_modules/ or *.log) leaves files out: comparisons neither transfer nor delete them on either side and say how many were excluded, and folder transfers skip them.",
+            "Files that Rouges-Optimizer hands over wait in a strip above the panes; Upload here sends them to the remote folder open, with their subfolders."
+          ],
+          "it": [
+            "Un file .rougesignore nella cartella locale (scritto come .gitignore, per esempio node_modules/ o *.log) lascia fuori dei file: il confronto non li trasferisce e non li elimina su nessuno dei due lati e dice quanti ne ha esclusi, e i trasferimenti di cartelle li saltano.",
+            "I file che Rouges-Optimizer ti passa aspettano in una striscia sopra i pannelli; Carica qui li invia nella cartella remota aperta, con le loro sottocartelle."
+          ],
+          "version": "0.3.4"
+        },
+        {
+          "en": [
+            "Uploads and files you edit and save now go to a temporary copy next to the target and replace it only once complete, so the server never serves a half-written file.",
+            "A file replaced by an upload keeps its permissions, so a private file never becomes readable by others; uploading over a link still writes through the link.",
+            "When the FTP server can compute checksums, each transfer is checked with SHA-256: a copy that arrives different is discarded and the old file is kept. The queue summary says how many files were checked.",
+            "Synchronization has a new option, Compare the content: files with the same size and date are compared by checksum, so changes that keep the size are found too (on FTP servers that offer checksums)."
+          ],
+          "it": [
+            "I caricamenti e i file che modifichi e salvi ora passano da una copia temporanea accanto al file di destinazione e lo sostituiscono solo a trasferimento finito, così il server non mostra mai un file scritto a metà.",
+            "Un file sostituito da un caricamento mantiene i suoi permessi, quindi un file privato non diventa mai leggibile da altri; caricando sopra un collegamento si scrive ancora attraverso il collegamento.",
+            "Quando il server FTP sa calcolare i checksum, ogni trasferimento viene controllato con SHA-256: una copia arrivata diversa viene scartata e il file precedente resta. Il riepilogo della coda dice quanti file sono stati controllati.",
+            "La sincronizzazione ha una nuova opzione, Confronta il contenuto: i file con la stessa dimensione e data vengono confrontati con il checksum, così si trovano anche le modifiche che non cambiano la dimensione (sui server FTP che offrono i checksum)."
+          ],
+          "version": "0.3.3"
+        },
+        {
+          "en": [
+            "Importing sites from FileZilla now also fills in the password of a site you already had without one; a password you already saved is never replaced."
+          ],
+          "it": [
+            "L'importazione dei siti da FileZilla ora aggiunge anche la password ai siti che avevi già ma senza password; una password già salvata non viene mai sostituita."
+          ],
+          "version": "0.3.2"
+        },
+        {
+          "en": [
+            "Rouges-FTP speaks eight languages: English, Italian, Spanish, French, German, Portuguese, Polish and Japanese. It follows the Launcher's language, otherwise Windows', and the menu in the status bar switches at once.",
+            "The server's refusals are shown in your language, such as \"permission denied (550)\", and after SFTP's generic \"Failure\" the app finds out whether the name is taken or the folder is not empty.",
+            "Sites can be exported to a file in FileZilla's format, with or without passwords, and imported from any file in that format.",
+            "Security fixes: failed transfers of a previous server never run against the current one, F4 opens only documents, pictures and text with their program, and an HTTP proxy can no longer make the app use unbounded memory."
+          ],
+          "it": [
+            "Rouges-FTP parla otto lingue: inglese, italiano, spagnolo, francese, tedesco, portoghese, polacco e giapponese. Segue la lingua del Launcher, altrimenti quella di Windows, e il menu nella barra di stato la cambia subito.",
+            "I rifiuti del server compaiono nella tua lingua, come \"accesso negato (550)\", e dopo il generico \"Failure\" di SFTP l'app scopre se il nome è già usato o la cartella non è vuota.",
+            "I siti si esportano in un file nel formato di FileZilla, con o senza password, e si importano da qualunque file in quel formato.",
+            "Correzioni di sicurezza: i trasferimenti falliti di un server precedente non partono mai verso quello attuale, F4 apre con il loro programma solo documenti, immagini e testo, e un proxy HTTP non può più far usare all'app memoria senza limiti."
+          ],
+          "version": "0.3.1"
+        },
+        {
+          "en": [
+            "\"Only if changed\", the choice for files that already exist: a file is sent again when it is newer or has another size, never skipped just because its size is the same.",
+            "Modification times are kept on both sides.",
+            "Downloads are written to a .part file and renamed when complete: a failed download never damages the file that was there.",
+            "Closing with transfers still running asks first.",
+            "Compare and synchronize a local and a remote folder: upload, download or both ways, with every change listed before it happens.",
+            "Transfers left unfinished resume the next time the same server is connected, even after closing the app.",
+            "FTP active mode and SOCKS5 or HTTP proxies, chosen per site.",
+            "Edit a remote file with F4 or the context menu: it opens in its usual program, and every save goes back to the server.",
+            "Files and folders dragged from File Explorer onto the window are uploaded; remote ones dragged out of the window to File Explorer are downloaded there.",
+            "Import from FileZilla in the site manager: sites, folders and passwords.",
+            "Implicit FTPS (port 990), keys held by Pageant or the OpenSSH agent, and one-time codes asked during the login.",
+            "Permissions of remote files and folders, from the context menu.",
+            "Two connections by default. A server that refuses the login stops the queue after three tries, and a failed file waits a moment before it is tried again.",
+            "FTP tries every address of the server, IPv6 and IPv4.",
+            "A sites file that cannot be read is kept aside instead of being overwritten.",
+            "The THEME button offers the Launcher's theme, dark, light and high contrast.",
+            "Rouges-FTP is free software under the GNU GPL v3."
+          ],
+          "it": [
+            "\"Solo se cambiato\", la scelta per i file che esistono già: un file viene rinviato se è più recente o ha un'altra dimensione, mai saltato solo perché ha la stessa dimensione.",
+            "Le date di modifica restano uguali da entrambe le parti.",
+            "I download vengono scritti in un file .part e rinominati a fine trasferimento: un download fallito non rovina mai il file che c'era.",
+            "Chiudere con trasferimenti in corso chiede conferma.",
+            "Confronto e sincronizzazione di una cartella locale e una remota: carica, scarica o nei due sensi, con ogni modifica elencata prima di farla.",
+            "I trasferimenti rimasti a metà riprendono alla prossima connessione allo stesso server, anche dopo aver chiuso l'app.",
+            "Modalità FTP attiva e proxy SOCKS5 o HTTP, scelti per ogni sito.",
+            "Modifica di un file remoto con F4 o il menu contestuale: si apre nel suo programma, e ogni salvataggio torna sul server.",
+            "File e cartelle trascinati da Esplora file sulla finestra vengono caricati; quelli remoti trascinati fuori dalla finestra su Esplora file vengono scaricati lì.",
+            "Importazione da FileZilla nella gestione siti: siti, cartelle e password.",
+            "FTPS implicito (porta 990), chiavi custodite da Pageant o dall'agente OpenSSH, e codici monouso chiesti durante l'accesso.",
+            "Permessi di file e cartelle remoti, dal menu contestuale.",
+            "Due connessioni di serie. Un server che rifiuta l'accesso ferma la coda dopo tre tentativi, e un file fallito aspetta un momento prima di riprovare.",
+            "L'FTP prova tutti gli indirizzi del server, IPv6 e IPv4.",
+            "Un file dei siti illeggibile viene messo da parte invece di essere sovrascritto.",
+            "Il pulsante TEMA offre il tema del Launcher, scuro, chiaro e alto contrasto.",
+            "Rouges-FTP è software libero con licenza GNU GPL v3."
+          ],
+          "version": "0.3.0"
+        },
+        {
+          "en": [
+            "About (the ABOUT button in the status bar): the installed version and what is new in each version.",
+            "After an update a notice says so, and a dot stays until you look at the news."
+          ],
+          "it": [
+            "Informazioni (il pulsante INFORMAZIONI nella barra di stato): la versione installata e le novità di ogni versione.",
+            "Dopo un aggiornamento un avviso lo dice, e un pallino resta finché non guardi le novità."
+          ],
+          "version": "0.2.3"
+        },
+        {
+          "en": [
+            "Rouges-FTP has its own icon: in the window, in the Start menu, in File Explorer and on the taskbar."
+          ],
+          "it": [
+            "Rouges-FTP ha la sua icona: nella finestra, nel menu Start, in Esplora file e sulla barra delle applicazioni."
+          ],
+          "version": "0.2.2"
+        }
+      ],
       "package": {
         "exe": "RougesFTP.exe",
-        "sha256": "4c0b2f24ec39a3423b84deb90313ca07da19cd6c02edd935575f7656cf2c7e3d",
-        "size": 9352309,
-        "url": "https://github.com/rouges78/Rouges-Suite/releases/download/ftp-v0.3.4/ftp-0.3.4.zip"
+        "sha256": "5ea509592c45005e340a898c7a3ab5266a611053089ba253794e1c639f3a0c00",
+        "size": 9357708,
+        "url": "https://github.com/rouges78/Rouges-Suite/releases/download/ftp-v0.3.5/ftp-0.3.5.zip"
       },
-      "released": "2026-12-16",
+      "released": "2026-12-26",
       "screenshots": [
         {
           "caption": {
@@ -212,7 +334,7 @@
         "pl": "Przesyłanie plików przez FTP, FTPS i SFTP",
         "pt": "Transferência de arquivos por FTP, FTPS e SFTP"
       },
-      "version": "0.3.4"
+      "version": "0.3.5"
     },
     {
       "accent_dark": "#b197fc",
@@ -7378,5 +7500,5 @@
       "version": "0.1.34"
     }
   ],
-  "serial": 371
+  "serial": 372
 }
