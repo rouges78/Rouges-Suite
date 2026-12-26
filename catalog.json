@@ -7551,13 +7551,64 @@
       },
       "id": "gamebook",
       "name": "GamebookStudio",
+      "notes": [
+        {
+          "en": [
+            "Write while playing, start a test from any paragraph, and record paths to replay them after changes.",
+            "The validator checks that the book can be won; the story map has zoom levels, colour overlays and the paths between two paragraphs.",
+            "In the editor the [[...]] codes are coloured and checked, and a choice can create the paragraph it leads to.",
+            "Saving writes only what changed and a failed save no longer brings back older text; analysis no longer blocks the window."
+          ],
+          "it": [
+            "Scrivi mentre giochi, avvia una prova da qualsiasi paragrafo e registra i percorsi per rigiocarli dopo le modifiche.",
+            "Il validatore controlla che il libro si possa vincere; la mappa della storia ha livelli di zoom, colori e i percorsi tra due paragrafi.",
+            "Nell'editor i codici [[...]] sono colorati e controllati, e una scelta può creare il paragrafo a cui porta.",
+            "Il salvataggio scrive solo ciò che cambia e un salvataggio fallito non riporta più testo vecchio; l'analisi non blocca più la finestra."
+          ],
+          "version": "2.0.2"
+        },
+        {
+          "en": [
+            "AI assistant: your API key is now sent only to the provider you chose, even if the provider redirects the request elsewhere.",
+            "The database engine that stores your books has been updated to fix a known security vulnerability."
+          ],
+          "it": [
+            "Assistente AI: la tua chiave API ora va solo al provider che hai scelto, anche se il provider rimanda la richiesta altrove.",
+            "Il motore del database che conserva i tuoi libri è aggiornato e corregge una vulnerabilità di sicurezza nota."
+          ],
+          "version": "2.0.1"
+        },
+        {
+          "en": [
+            "GameBook Studio joins the Rouges suite as Rouges-GamebookStudio: a much smaller, faster app (3 MB installer instead of 123 MB), updated from the launcher.",
+            "Your books, backups, World maps and paragraph history move from Documents to the app's own folder on the first start; the old folder is copied, not moved.",
+            "Play the book: try your gamebook inside the app, with the same engine as the playable HTML export.",
+            "Import from Twine 2: published HTML and Twee files become a book, with links turned into choices.",
+            "The AI assistant now shows what the model actually writes, with the provider and model you pick in Settings; errors are shown instead of invented text.",
+            "If the book database is damaged, the app tells you and offers to restore the latest backup instead of closing.",
+            "Ctrl+Z works again while writing, the map opens from the editor, the Choices panel opens first, and a book can be created without a cover.",
+            "Removed the features that only pretended to work: cloud sync, collaboration, web publishing, plugins and the performance monitor."
+          ],
+          "it": [
+            "GameBook Studio entra nella suite Rouges come Rouges-GamebookStudio: un'app molto più leggera e veloce (installer da 3 MB invece di 123), aggiornata dal launcher.",
+            "Al primo avvio libri, backup, mappe del Mondo e cronologia dei paragrafi passano da Documenti alla cartella dell'app; la vecchia cartella viene copiata, non spostata.",
+            "Prova il libro: giochi il tuo librogame dentro l'app, con lo stesso motore dell'HTML giocabile esportato.",
+            "Importazione da Twine 2: HTML pubblicato e file Twee diventano un libro, con i collegamenti trasformati in scelte.",
+            "L'assistente AI ora mostra quello che il modello scrive davvero, con il provider e il modello scelti nelle Impostazioni; gli errori si vedono invece di testo inventato.",
+            "Se il database dei libri è danneggiato, l'app lo dice e propone di ripristinare l'ultimo backup invece di chiudersi.",
+            "Ctrl+Z torna a funzionare mentre scrivi, la mappa si apre dall'editor, il pannello Scelte viene per primo, e un libro si crea anche senza copertina.",
+            "Tolte le funzioni che fingevano di funzionare: sincronizzazione cloud, collaborazione, pubblicazione web, plugin e monitor delle prestazioni."
+          ],
+          "version": "2.0.0"
+        }
+      ],
       "package": {
         "exe": "RougesGamebookStudio.exe",
-        "sha256": "78e91d1d66fce5cf9467110181668b4cf4aa39119728c394da4011801743f80b",
-        "size": 3480754,
-        "url": "https://github.com/rouges78/Rouges-Suite/releases/download/gamebook-v2.0.1/gamebook-2.0.1.zip"
+        "sha256": "b6b80f222fab96cbbeab8cd26be926e670dfe54cfeed517c391b605504f77f7c",
+        "size": 3506591,
+        "url": "https://github.com/rouges78/Rouges-Suite/releases/download/gamebook-v2.0.2/gamebook-2.0.2.zip"
       },
-      "released": "2026-12-13",
+      "released": "2026-12-26",
       "screenshots": [
         {
           "caption": {
@@ -7585,7 +7636,7 @@
         "pl": "Paragrafówki i visual novele",
         "pt": "Livros-jogo e visual novels"
       },
-      "version": "2.0.1"
+      "version": "2.0.2"
     },
     {
       "accent_dark": "#818cf8",
@@ -8013,5 +8064,5 @@
       "version": "0.1.34"
     }
   ],
-  "serial": 380
+  "serial": 381
 }
