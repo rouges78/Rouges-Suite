@@ -7550,13 +7550,62 @@
       },
       "id": "mocap",
       "name": "MoCap",
+      "notes": [
+        {
+          "en": [
+            "New panels: undo and redo, confidence in the timeline, before/after ghost, live quality numbers, contacts painted with keys 1-4 and a status bar for errors.",
+            "New export window with retargeting and rig preview; sessions are saved and resumed.",
+            "Bake videos from the command line, watch a folder and use RougesMoCap from ComfyUI; floor contacts now work on steps and stairs."
+          ],
+          "it": [
+            "Nuovi pannelli: annulla e ripeti, affidabilità nella timeline, fantasma prima/dopo, numeri di qualità in tempo reale, contatti dipinti con i tasti 1-4 e barra di stato per gli errori.",
+            "Nuova finestra di esportazione con retargeting e anteprima del rig; le sessioni si salvano e si riprendono.",
+            "Elabora i video da riga di comando, sorveglia una cartella e usa RougesMoCap da ComfyUI; i contatti col suolo funzionano anche su gradini e scale."
+          ],
+          "version": "0.1.2"
+        },
+        {
+          "en": [
+            "\"Reconstruct 3D\" now works in the installed app: the worker it needs is included, so the \"Worker not found\" message no longer appears.",
+            "Reconstruct 3D motion from video with the engines of RGB MoCap (ExMR, FlowHMR, GVHMR), installed separately: pick the engine from the menu next to \"Reconstruct 3D\". The first time, the app asks for the RGB MoCap folder; the result opens as a motion, ready to fix and export."
+          ],
+          "it": [
+            "\"Ricostruisci 3D\" ora funziona nell'app installata: il worker che serve è incluso, quindi il messaggio \"Worker non trovato\" non compare più.",
+            "Ricostruisci il movimento 3D dal video con i motori di RGB MoCap (ExMR, FlowHMR, GVHMR), installato a parte: scegli il motore dal menu accanto a \"Ricostruisci 3D\". La prima volta l'app chiede la cartella di RGB MoCap; il risultato si apre come movimento, pronto da correggere ed esportare."
+          ],
+          "version": "0.1.1"
+        },
+        {
+          "en": [
+            "First build of Rouges-MoCap, in the theme and language chosen in Rouges-Launcher.",
+            "Open a video (button, Ctrl+O or drag and drop) and scrub it frame by frame, even long 1080p videos: a light preview is prepared in the background. FFmpeg is included.",
+            "See the body, hands and face of the people in the video with the 2D overlay, computed on the graphics card.",
+            "Open BVH files and SMPL-X / SMPL-H motions and watch them in the 3D viewport, synchronized with the video and the timeline.",
+            "Feet and hands stop sliding: contacts are detected on their own, can be drawn or fixed by hand on the timeline, and the legs are corrected with IK. Speed, frame rate, seamless loop and smoothing are in the Inspector, and the result can be exported to BVH.",
+            "Feet can also be corrected with NVIDIA's Kimodo method, which blends the fix into the rest of the motion more naturally.",
+            "Export the motion to GLB (skeleton and animation) as well as BVH, ready for Blender and Unreal Engine.",
+            "Convert SMPL-X and SMPL-H motions (.npz, AMASS layout) to BVH or GLB from the command line, with optional smoothing and retargeting onto your own rig (UE5 Manny and Quinn, MetaHuman, Mixamo profiles included). Motion capture from video is not available yet."
+          ],
+          "it": [
+            "Prima versione di Rouges-MoCap, nel tema e nella lingua scelti in Rouges-Launcher.",
+            "Apri un video (pulsante, Ctrl+O o trascinandolo) e scorrilo frame per frame, anche se lungo e a 1080p: un'anteprima leggera viene preparata in background. FFmpeg è incluso.",
+            "Vedi corpo, mani e viso delle persone nel video con l'overlay 2D, calcolato sulla scheda grafica.",
+            "Apri file BVH e movimenti SMPL-X / SMPL-H e guardali nel viewport 3D, sincronizzati con il video e la timeline.",
+            "Piedi e mani non scivolano più: i contatti vengono rilevati da soli, si possono tracciare o correggere a mano sulla timeline e le gambe vengono corrette con l'IK. Velocità, frequenza, ciclo senza stacco e smoothing sono nelle Proprietà, e il risultato si esporta in BVH.",
+            "I piedi si possono correggere anche con il metodo Kimodo di NVIDIA, che raccorda la correzione al resto del movimento in modo più naturale.",
+            "Esporta il movimento anche in GLB (scheletro e animazione), pronto per Blender e Unreal Engine.",
+            "Converti movimenti SMPL-X e SMPL-H (.npz, formato AMASS) in BVH o GLB da riga di comando, con smoothing e retargeting facoltativi sul tuo rig (profili inclusi: UE5 Manny e Quinn, MetaHuman, Mixamo). Il motion capture da video non è ancora disponibile."
+          ],
+          "version": "0.1.0"
+        }
+      ],
       "package": {
         "exe": "RougesMoCap.exe",
-        "sha256": "1f3172e46f9a2b75402a41fee88682ce0e0dd5fb282d6266f1a2bbeb76e5649d",
-        "size": 86984194,
-        "url": "https://github.com/rouges78/Rouges-Suite/releases/download/mocap-v0.1.1/mocap-0.1.1.zip"
+        "sha256": "eba7022ac7919077d1dc1dcac0694360c6744d5179f07b9db19569e03ec5e614",
+        "size": 87224951,
+        "url": "https://github.com/rouges78/Rouges-Suite/releases/download/mocap-v0.1.2/mocap-0.1.2.zip"
       },
-      "released": "2026-12-08",
+      "released": "2026-12-26",
       "screenshots": [
         {
           "caption": {
@@ -7584,7 +7633,7 @@
         "pl": "Motion capture i czyszczenie ruchu",
         "pt": "Captura de movimento e limpeza de animações"
       },
-      "version": "0.1.1"
+      "version": "0.1.2"
     },
     {
       "accent_dark": "#d4b483",
@@ -8210,5 +8259,5 @@
       "version": "0.1.34"
     }
   ],
-  "serial": 382
+  "serial": 383
 }
