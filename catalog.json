@@ -5795,11 +5795,11 @@
       ],
       "package": {
         "exe": "RougesDocuExtract.exe",
-        "sha256": "2c90fac95bdbc27b9c080441e2d91a5d5962014087f1374cd04630dd68d9acfa",
-        "size": 42750848,
-        "url": "https://github.com/rouges78/Rouges-Suite/releases/download/docuextract-v2.0.4/docuextract-2.0.4.zip"
+        "sha256": "b4705ef79c616ef3a882a4c43aa92663ce56345b4d72ebe33ee0a29b6819229f",
+        "size": 42781946,
+        "url": "https://github.com/rouges78/Rouges-Suite/releases/download/docuextract-v2.0.5/docuextract-2.0.5.zip"
       },
-      "released": "2026-12-18",
+      "released": "2026-12-26",
       "screenshots": [
         {
           "caption": {
@@ -5827,7 +5827,7 @@
         "pl": "Dane z włoskich dokumentów tożsamości do CSV",
         "pt": "Dados de documentos de identidade italianos para CSV"
       },
-      "version": "2.0.4"
+      "version": "2.0.5"
     },
     {
       "accent_dark": "#f2b66d",
@@ -7713,5 +7713,5 @@
       "version": "0.1.34"
     }
   ],
-  "serial": 375
+  "serial": 376
 }
