@@ -5243,13 +5243,85 @@
       },
       "id": "grid",
       "name": "Grid",
+      "notes": [
+        {
+          "en": [
+            "Rewind the desktop: pick a past moment and the windows go back there. Ctrl+Alt+Z undoes the last moves, and windows return to their place when monitors come back after sleep.",
+            "Workspaces follow other monitors by zone, match windows better, restore Explorer folders and the monitors' grids, and are in the taskbar Jump List.",
+            "Rules per app open a program in its zone every time; Ctrl+Alt+C cycles the windows of a zone, and two windows can swap places.",
+            "While dragging with Shift the wheel widens the drop zone; each monitor can have its own spacing and IDENTIFY shows its number.",
+            "Grids can be imported from PowerToys FancyZones, previewed while you type a formula, and Rouges-Grid can be driven from the command line."
+          ],
+          "it": [
+            "Riavvolgi il desktop: scegli un momento passato e le finestre tornano lì. Ctrl+Alt+Z annulla le ultime mosse e le finestre tornano al loro posto quando i monitor riappaiono dopo la sospensione.",
+            "Le aree di lavoro seguono per zona anche monitor diversi, riconoscono meglio le finestre, riaprono le cartelle di Esplora file e le griglie dei monitor, e sono nella Jump List della barra delle applicazioni.",
+            "Le regole per app aprono un programma sempre nella sua zona; Ctrl+Alt+C passa tra le finestre di una zona e due finestre si possono scambiare di posto.",
+            "Trascinando con Maiusc la rotella allarga la zona di destinazione; ogni monitor può avere la sua spaziatura e IDENTIFICA ne mostra il numero.",
+            "Le griglie si importano da PowerToys FancyZones, si vedono in anteprima mentre scrivi la formula, e Rouges-Grid si comanda anche da riga di comando."
+          ],
+          "version": "0.2.2"
+        },
+        {
+          "en": [
+            "Rouges-Grid speaks eight languages: English, Italian, Spanish, French, German, Portuguese, Polish and Japanese. It uses the language chosen in Rouges@Launcher, otherwise the Windows display language.",
+            "The language button in the status bar is now a menu with all eight languages."
+          ],
+          "it": [
+            "Rouges-Grid parla otto lingue: inglese, italiano, spagnolo, francese, tedesco, portoghese, polacco e giapponese. Usa la lingua scelta in Rouges@Launcher, altrimenti quella di Windows.",
+            "Il pulsante della lingua nella barra di stato ora è un menu con tutte e otto le lingue."
+          ],
+          "version": "0.2.1"
+        },
+        {
+          "en": [
+            "Workspaces can open the apps that are closed, then put their windows in place; in each workspace you choose which apps, rename it and remove windows from it.",
+            "A workspace can come back by itself when you connect the monitors it was saved with, for example when a laptop goes back on its dock.",
+            "Grids stay on the right monitor after a restart, a dock or a driver update, and the monitors show their model name.",
+            "Grids can be divided into rows first: - 1 1/1,1 is a band on top and two zones below.",
+            "Start with Windows from the Grids tab or the tray menu; the tray menu also has always on top, opacity and borders for the last active window, which replace the Windows tab.",
+            "Hotkeys, the tray menu and a returning workspace show a short message on screen, even with the window closed.",
+            "Zones 1–9 also with Ctrl+Alt+Shift and the number row, for keyboards without a numeric keypad.",
+            "A damaged settings file is kept as settings.bad.json instead of being overwritten, and a log (rouges-grid.log, next to the settings) records what Windows refused and any unexpected error.",
+            "Opacity no longer touches apps that draw their own transparency, and Store apps are no longer mixed up in workspaces.",
+            "Smaller executable (about 11 MB instead of 15)."
+          ],
+          "it": [
+            "I workspace possono aprire le app chiuse e poi mettere a posto le loro finestre; in ogni workspace scegli quali app, lo rinomini e togli le finestre che non servono.",
+            "Un workspace può tornare da solo quando colleghi i monitor con cui l'hai salvato, per esempio quando il portatile torna sul dock.",
+            "Le griglie restano sul monitor giusto dopo un riavvio, un dock o un aggiornamento dei driver, e i monitor mostrano il nome del modello.",
+            "Le griglie si possono dividere prima in righe: - 1 1/1,1 è una fascia in alto e due zone sotto.",
+            "Avvio con Windows dalla scheda Griglie o dal menu dell'icona; il menu dell'icona ha anche primo piano, opacità e bordi per l'ultima finestra attiva, al posto della scheda Finestre.",
+            "Le scorciatoie, il menu dell'icona e un workspace che torna da solo mostrano un breve messaggio sullo schermo, anche a finestra chiusa.",
+            "Zone 1–9 anche con Ctrl+Alt+Maiusc e i numeri sopra le lettere, per le tastiere senza tastierino numerico.",
+            "Un file delle impostazioni danneggiato viene conservato come settings.bad.json invece di essere sovrascritto, e un registro (rouges-grid.log, accanto alle impostazioni) annota cosa ha rifiutato Windows e gli errori imprevisti.",
+            "L'opacità non tocca più le app che disegnano da sé la loro trasparenza, e le app dello Store non si confondono più nei workspace.",
+            "Eseguibile più leggero (circa 11 MB invece di 15)."
+          ],
+          "version": "0.2.0"
+        },
+        {
+          "en": [
+            "First version: a grid for each monitor (2/3 + 1/3, quadrants, columns for ultrawide monitors or your own formula); hold Shift while dragging a window to drop it into a zone.",
+            "Workspaces: save the position and size of all the open windows under a name (Development, Office, Streaming) and restore them with one click, from the tray menu or a hotkey.",
+            "Quick functions on any window: always on top, opacity and borders, from the Windows tab or with global hotkeys on the active window.",
+            "Global hotkeys to move the active window to the next or previous zone, to zone 1–9 or to the next monitor."
+          ],
+          "it": [
+            "Prima versione: una griglia per ogni monitor (2/3 + 1/3, quadranti, colonne per i monitor ultrawide o una tua formula); tieni premuto Maiusc mentre trascini una finestra per metterla in una zona.",
+            "Workspace: salva con un nome la posizione e la dimensione di tutte le finestre aperte (Sviluppo, Ufficio, Streaming) e ripristinale con un clic, dal menu dell'icona o con una scorciatoia.",
+            "Funzioni rapide su qualsiasi finestra: sempre in primo piano, opacità e bordi, dalla scheda Finestre o con le scorciatoie globali sulla finestra attiva.",
+            "Scorciatoie globali per spostare la finestra attiva nella zona successiva o precedente, nella zona 1–9 o sul monitor successivo."
+          ],
+          "version": "0.1.0"
+        }
+      ],
       "package": {
         "exe": "RougesGrid.exe",
-        "sha256": "72e79ef8ff2813e31a7c89ef64babdf1249e44a64fa173b0ee605873e6da4275",
-        "size": 5745588,
-        "url": "https://github.com/rouges78/Rouges-Suite/releases/download/grid-v0.2.1/grid-0.2.1.zip"
+        "sha256": "65939d28b83650038ebc4506be3886a5e7b74b144e5ffdb0ab428b83a3b669ab",
+        "size": 5908921,
+        "url": "https://github.com/rouges78/Rouges-Suite/releases/download/grid-v0.2.2/grid-0.2.2.zip"
       },
-      "released": "2026-11-28",
+      "released": "2026-12-26",
       "screenshots": [
         {
           "caption": {
@@ -5292,7 +5364,7 @@
         "pl": "Siatki dla każdego monitora i obszary robocze okien",
         "pt": "Grades por monitor e espaços de trabalho de janelas"
       },
-      "version": "0.2.1"
+      "version": "0.2.2"
     },
     {
       "accent_dark": "#ff6b81",
@@ -7713,5 +7785,5 @@
       "version": "0.1.34"
     }
   ],
-  "serial": 376
+  "serial": 377
 }
