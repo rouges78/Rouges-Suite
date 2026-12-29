@@ -8267,6 +8267,19 @@
       "notes": [
         {
           "en": [
+            "The movements screen has a button to add a recurring expense or income.",
+            "A movement can be made periodic, with name, account, category and amount already filled in.",
+            "A subscription can be marked as cancelled from its last payment: it leaves the forecast, and the recurring list shows the date of that payment."
+          ],
+          "it": [
+            "Nei movimenti c'è un pulsante per aggiungere una spesa o un'entrata periodica.",
+            "Un movimento si può rendere periodico, con nome, conto, categoria e importo già compilati.",
+            "Un abbonamento si può segnare come disdetto dal suo ultimo pagamento: esce dalla previsione e in Ricorrenze compare la data di quel pagamento."
+          ],
+          "version": "0.1.4"
+        },
+        {
+          "en": [
             "Crédit Agricole card statements (Nexi) are recognised: what you spend comes in as an expense, not as income.",
             "PayPal statements are recognised: each expense carries the name of the shop, and top-ups that were taken back are left out.",
             "The two sides of a transfer are now found up to 7 days apart, instead of 5."
@@ -8320,9 +8333,9 @@
       ],
       "package": {
         "exe": "RougesBudget.exe",
-        "sha256": "df9bbd6eaca46f612cb3b12ce3f2dbfa780eb527cf0b8f205029fb8fd7f5561a",
-        "size": 12338904,
-        "url": "https://github.com/rouges78/Rouges-Suite/releases/download/budget-v0.1.3/budget-0.1.3.zip"
+        "sha256": "63f076e43d5051fe0be78f13fa77aef98da5440068a0e2594e4fc60c85442062",
+        "size": 12373125,
+        "url": "https://github.com/rouges78/Rouges-Suite/releases/download/budget-v0.1.4/budget-0.1.4.zip"
       },
       "released": "2026-12-29",
       "screenshots": [
@@ -8382,7 +8395,7 @@
         "pl": "Finanse osobiste i rodzinne",
         "pt": "Finanças pessoais e da família"
       },
-      "version": "0.1.3"
+      "version": "0.1.4"
     }
   ],
   "bundles": [
@@ -8512,5 +8525,5 @@
       "version": "0.1.36"
     }
   ],
-  "serial": 389
+  "serial": 390
 }
