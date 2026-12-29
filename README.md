@@ -82,6 +82,7 @@ It downloads the same `RougesSetup.exe`, checks its SHA-256 and runs it.
 | <img src="assets/icons/mocap.svg" width="48" alt=""> | **Rouges-MoCap**<br><sub>v0.1.2 · 2026-12-26 · 87 MB</sub> | Motion capture and motion cleanup: opens BVH and SMPL-X / SMPL-H motions, shows them in 3D next to the video, stops feet and hands from sliding, and exports to BVH or GLB for Blender and Unreal Engine, also retargeted onto your own rig. Motion capture from a single video is on its way. |
 | <img src="assets/icons/gamebook.svg" width="48" alt=""> | **Rouges-GamebookStudio**<br><sub>v2.0.2 · 2026-12-26 · 3.5 MB</sub> | Gamebooks and visual novels: write gamebooks with numbered paragraphs linked by choices, see the story as a map, give the reader a character sheet, play the book inside the app and export it to PDF, EPUB or playable HTML. |
 | <img src="assets/icons/calen.svg" width="48" alt=""> | **Rouges-Calen**<br><sub>v0.3.3 · 2026-12-24 · 11 MB</sub> | Calendar with events, tasks, notes, reminders and anniversaries: month, week and agenda views, search, .ics import and export, and Windows notifications even when the window is closed. |
+| <img src="assets/app-icons/wallet-7041d35a.svg" width="48" alt=""> | **Rouges-Budget**<br><sub>v0.1.0 · 2026-12-29 · 12 MB</sub> | Personal and family finance, offline: accounts, budgets, savings and the balance expected for the next 90 days, from CSV bank statements. In Italian only. |
 
 <!-- /apps -->
 
@@ -262,6 +263,14 @@ It downloads the same `RougesSetup.exe`, checks its SHA-256 and runs it.
   <img src="assets/screenshots/calen-2-8c423c5c.png" width="440" alt="New item: event, task, note, reminder or anniversary" title="New item: event, task, note, reminder or anniversary">
 </p>
 
+### Rouges-Budget
+
+<p>
+  <img src="assets/screenshots/budget-1-0e09edd0.png" width="440" alt="The overview: what you can spend, the month and the balance expected for the next 90 days" title="The overview: what you can spend, the month and the balance expected for the next 90 days">
+  <img src="assets/screenshots/budget-2-bb310318.png" width="440" alt="The forecast: each dot is a payment you can drag to another date" title="The forecast: each dot is a payment you can drag to another date">
+  <img src="assets/screenshots/budget-3-18e3c649.png" width="440" alt="The movements, with categories, split expenses and what the bank has confirmed" title="The movements, with categories, split expenses and what the bank has confirmed">
+</p>
+
 <!-- /gallery -->
 
 </details>
@@ -305,7 +314,7 @@ desktop app in Rust? Get in touch through [GitHub](https://github.com/rouges78).
 
 ## Made with Slint
 
-<!-- slint -->Rouges-Launcher, Rouges-FTP, Rouges-FutureNote, Rouges-PDFKing, Rouges-Pc2Pc, Rouges-Kalc+, Rouges-Snap, Rouges-Mixer, Rouges-Unpack, Rouges-ClipVault, Rouges-Env, Rouges-Grid, Rouges-Call, Rouges-DocuExtract, Rouges-CCard and Rouges-Calen<!-- /slint --> are built with
+<!-- slint -->Rouges-Launcher, Rouges-FTP, Rouges-FutureNote, Rouges-PDFKing, Rouges-Pc2Pc, Rouges-Kalc+, Rouges-Snap, Rouges-Mixer, Rouges-Unpack, Rouges-ClipVault, Rouges-Env, Rouges-Grid, Rouges-Call, Rouges-DocuExtract, Rouges-CCard, Rouges-Calen and Rouges-Budget<!-- /slint --> are built with
 [Slint](https://slint.dev), used under the Slint Royalty-free License.
 
 <a href="https://slint.dev"><img src="https://github.com/slint-ui/slint/raw/master/logo/MadeWithSlint-logo-whitebg.png" height="60" alt="Made with Slint"></a>

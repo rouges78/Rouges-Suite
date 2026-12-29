@@ -8130,6 +8130,226 @@
         "pt": "Calendário e lembretes"
       },
       "version": "0.3.3"
+    },
+    {
+      "accent_dark": "#74c69d",
+      "accent_light": "#1b6b45",
+      "description": {
+        "de": "Konten, Budgets und Sparziele, Kontoauszüge als CSV und der erwartete Saldo der nächsten 90 Tage: So weißt du, was du wirklich ausgeben kannst. Funktioniert offline, deine Daten bleiben auf diesem Computer. Die App gibt es nur auf Italienisch.",
+        "en": "Accounts, budgets and savings goals, CSV bank statements and the balance expected for the next 90 days, so you know what you can really spend. It works offline and your data stay on this computer. The app is in Italian only.",
+        "es": "Cuentas, presupuestos y huchas, extractos bancarios CSV y el saldo previsto para los próximos 90 días, para saber cuánto puedes gastar de verdad. Funciona sin conexión y tus datos se quedan en este ordenador. La aplicación está solo en italiano.",
+        "fr": "Comptes, budgets et tirelires, relevés bancaires CSV et solde prévu pour les 90 prochains jours : vous savez ce que vous pouvez vraiment dépenser. L'application fonctionne hors ligne et vos données restent sur cet ordinateur. Elle est uniquement en italien.",
+        "it": "Conti, budget e salvadanai, estratti conto CSV e il saldo previsto per i prossimi 90 giorni: così sai quanto puoi spendere davvero. Funziona senza connessione e i dati restano su questo computer. L'app è solo in italiano.",
+        "ja": "口座、予算、貯金箱、CSV の銀行明細、そして今後 90 日間の予想残高で、本当に使える金額がわかります。オフラインで動作し、データはこのコンピューターに残ります。アプリはイタリア語のみです。",
+        "pl": "Konta, budżety i skarbonki, wyciągi bankowe CSV oraz saldo przewidywane na najbliższe 90 dni, więc wiesz, ile naprawdę możesz wydać. Działa bez połączenia, a dane zostają na tym komputerze. Aplikacja jest tylko po włosku.",
+        "pt": "Contas, orçamentos e cofrinhos, extratos bancários CSV e o saldo previsto para os próximos 90 dias, para você saber quanto pode gastar de verdade. Funciona sem conexão e seus dados ficam neste computador. O aplicativo está só em italiano."
+      },
+      "features": [
+        {
+          "text": {
+            "de": "Versicherung, Kfz-Steuer und andere regelmäßige Ausgaben werden Monat für Monat zurückgelegt, zusammen mit deinen Sparzielen: Was übrig bleibt, kannst du ausgeben.",
+            "en": "Insurance, car tax and other periodic expenses are set aside month by month, together with your savings goals: what is left is the money you can spend.",
+            "es": "El seguro, el impuesto del coche y otros gastos periódicos se apartan mes a mes, junto con tus huchas: lo que queda es el dinero que puedes gastar.",
+            "fr": "L'assurance, les taxes et les autres dépenses périodiques sont mises de côté mois par mois, avec vos tirelires : ce qui reste, c'est l'argent que vous pouvez dépenser.",
+            "it": "Assicurazione, bollo e altre spese periodiche si accantonano mese per mese, insieme ai salvadanai: quello che resta è ciò che puoi spendere.",
+            "ja": "保険や自動車税などの定期的な支出を、貯金箱と一緒に毎月取り分けます。残りが使えるお金です。",
+            "pl": "Ubezpieczenie, podatek od auta i inne okresowe wydatki są odkładane co miesiąc, razem ze skarbonkami: reszta to pieniądze, które możesz wydać.",
+            "pt": "Seguro, imposto do carro e outras despesas periódicas são reservados mês a mês, junto com os cofrinhos: o que sobra é o dinheiro que você pode gastar."
+          },
+          "title": {
+            "de": "Was du wirklich ausgeben kannst",
+            "en": "What you can really spend",
+            "es": "Cuánto puedes gastar de verdad",
+            "fr": "Ce que vous pouvez vraiment dépenser",
+            "it": "Quanto puoi spendere davvero",
+            "ja": "本当に使える金額",
+            "pl": "Ile naprawdę możesz wydać",
+            "pt": "Quanto você pode gastar de verdade"
+          }
+        },
+        {
+          "text": {
+            "de": "Der erwartete Saldo Tag für Tag, mit einer Warnung, bevor er unter deine Grenze fällt. Zieh eine Zahlung im Diagramm auf ein anderes Datum oder probiere einen Kauf aus, bevor du ihn machst.",
+            "en": "The expected balance day by day, with a warning before it goes below your limit. Drag a payment on the chart to try another date, or try a purchase before making it.",
+            "es": "El saldo previsto día a día, con un aviso antes de que baje de tu límite. Arrastra un pago en el gráfico para probar otra fecha, o prueba una compra antes de hacerla.",
+            "fr": "Le solde prévu jour après jour, avec une alerte avant qu'il passe sous votre seuil. Faites glisser un paiement sur le graphique pour essayer une autre date, ou testez un achat avant de le faire.",
+            "it": "Il saldo previsto giorno per giorno, con l'avviso prima che scenda sotto la tua soglia. Trascina una scadenza sul grafico per provare un'altra data, o prova un acquisto prima di farlo.",
+            "ja": "日ごとの予想残高を表示し、設定した下限を割る前に警告します。グラフ上で支払いをドラッグして別の日付を試したり、購入前に影響を確かめたりできます。",
+            "pl": "Przewidywane saldo dzień po dniu, z ostrzeżeniem, zanim spadnie poniżej Twojego progu. Przeciągnij płatność na wykresie, aby wypróbować inną datę, albo sprawdź zakup, zanim go zrobisz.",
+            "pt": "O saldo previsto dia a dia, com um aviso antes que fique abaixo do seu limite. Arraste um pagamento no gráfico para testar outra data, ou teste uma compra antes de fazê-la."
+          },
+          "title": {
+            "de": "Die nächsten 90 Tage",
+            "en": "The next 90 days",
+            "es": "Los próximos 90 días",
+            "fr": "Les 90 prochains jours",
+            "it": "I prossimi 90 giorni",
+            "ja": "今後 90 日間",
+            "pl": "Najbliższe 90 dni",
+            "pt": "Os próximos 90 dias"
+          }
+        },
+        {
+          "text": {
+            "de": "CSV-Auszüge auf das Fenster ziehen, einfügen oder gleich nach dem Download übernehmen. Überschneidungen zählen nie doppelt, und die Saldospalte zeigt, ob eine Zeile fehlt.",
+            "en": "CSV statements dropped on the window, pasted, or offered as soon as they are downloaded. Overlapping statements never count anything twice, and the balance column shows whether a row is missing.",
+            "es": "Extractos CSV soltados en la ventana, pegados o propuestos nada más descargarlos. Si se solapan, nada se cuenta dos veces, y la columna del saldo muestra si falta una línea.",
+            "fr": "Des relevés CSV déposés sur la fenêtre, collés ou proposés dès leur téléchargement. S'ils se chevauchent, rien n'est compté deux fois, et la colonne du solde montre s'il manque une ligne.",
+            "it": "Estratti CSV trascinati sulla finestra, incollati o proposti appena scaricati. Se si sovrappongono niente viene contato due volte, e la colonna del saldo mostra se manca una riga.",
+            "ja": "CSV の明細は、ウィンドウにドロップ、貼り付け、またはダウンロード直後の案内から取り込めます。期間が重なっても二重に数えず、残高の列で行の抜けがわかります。",
+            "pl": "Wyciągi CSV upuszczone na okno, wklejone lub proponowane zaraz po pobraniu. Nakładające się wyciągi niczego nie liczą podwójnie, a kolumna salda pokazuje, czy brakuje wiersza.",
+            "pt": "Extratos CSV soltos na janela, colados ou oferecidos assim que são baixados. Se houver sobreposição, nada é contado duas vezes, e a coluna do saldo mostra se falta uma linha."
+          },
+          "title": {
+            "de": "Auszüge, die aufgehen",
+            "en": "Statements that add up",
+            "es": "Extractos que cuadran",
+            "fr": "Des relevés qui tombent juste",
+            "it": "Estratti conto che tornano",
+            "ja": "計算の合う明細",
+            "pl": "Wyciągi, które się zgadzają",
+            "pt": "Extratos que batem"
+          }
+        },
+        {
+          "text": {
+            "de": "Teile eine Ausgabe mit anderen: Ihr Anteil zählt nicht als deine Ausgabe, und eine einzige Überweisung kann alles begleichen, was dir jemand schuldet.",
+            "en": "Split an expense with others: their share is not counted as your spending, and one transfer can settle everything a person owes you.",
+            "es": "Divide un gasto con otros: su parte no cuenta como gasto tuyo, y una sola transferencia puede saldar todo lo que te debe una persona.",
+            "fr": "Partagez une dépense avec d'autres : leur part ne compte pas dans vos dépenses, et un seul virement peut solder tout ce qu'une personne vous doit.",
+            "it": "Dividi una spesa con altri: la loro parte non conta come spesa tua, e un solo bonifico può saldare tutto quello che una persona ti deve.",
+            "ja": "支出を他の人と分けられます。相手の分は自分の支出に数えず、1 回の振り込みでその人の借りをまとめて精算できます。",
+            "pl": "Podziel wydatek z innymi: ich część nie liczy się jako Twój wydatek, a jeden przelew może uregulować wszystko, co ktoś jest Ci winien.",
+            "pt": "Divida uma despesa com outras pessoas: a parte delas não conta como gasto seu, e uma única transferência pode quitar tudo o que alguém deve a você."
+          },
+          "title": {
+            "de": "Wer dir was schuldet",
+            "en": "Who owes you what",
+            "es": "Quién te debe qué",
+            "fr": "Qui vous doit quoi",
+            "it": "Chi ti deve cosa",
+            "ja": "誰がいくら借りているか",
+            "pl": "Kto ile Ci jest winien",
+            "pt": "Quem deve o quê a você"
+          }
+        },
+        {
+          "text": {
+            "de": "Kein Konto, kein Server. Die Daten liegen in einer einzigen, unverschlüsselten Datei auf diesem Computer, mit einer automatischen Kopie pro Nutzungstag und Strg+Z zum Rückgängigmachen.",
+            "en": "No account and no server. The data are in one file on this computer, not encrypted, with an automatic copy for each day you use the app and Ctrl+Z to undo.",
+            "es": "Sin cuenta y sin servidor. Los datos están en un solo archivo en este ordenador, sin cifrar, con una copia automática por cada día de uso y Ctrl+Z para deshacer.",
+            "fr": "Ni compte ni serveur. Les données tiennent dans un seul fichier sur cet ordinateur, non chiffré, avec une copie automatique par jour d'utilisation et Ctrl+Z pour annuler.",
+            "it": "Nessun account e nessun server. I dati stanno in un solo file su questo computer, non cifrato, con una copia automatica per ogni giorno di utilizzo e Ctrl+Z per annullare.",
+            "ja": "アカウントもサーバーも不要。データはこのコンピューターの 1 つのファイル (暗号化なし) に保存され、使った日ごとに自動でコピーを作成し、Ctrl+Z で元に戻せます。",
+            "pl": "Bez konta i bez serwera. Dane są w jednym, niezaszyfrowanym pliku na tym komputerze, z automatyczną kopią za każdy dzień używania i Ctrl+Z do cofania.",
+            "pt": "Sem conta e sem servidor. Os dados ficam em um único arquivo neste computador, não criptografado, com uma cópia automática por dia de uso e Ctrl+Z para desfazer."
+          },
+          "title": {
+            "de": "Offline, mit Weg zurück",
+            "en": "Offline, with a way back",
+            "es": "Sin conexión y con vuelta atrás",
+            "fr": "Hors ligne, avec retour en arrière",
+            "it": "Senza rete, con la via del ritorno",
+            "ja": "オフラインで、いつでも元に戻せる",
+            "pl": "Bez sieci, z drogą powrotną",
+            "pt": "Sem conexão, com caminho de volta"
+          }
+        }
+      ],
+      "icon": "wallet",
+      "icon_svg": {
+        "sha256": "7041d35af397876181a1fa535ab2fb3d1879cd4f2685b38f252e52c16efc231b",
+        "size": 820,
+        "url": "https://raw.githubusercontent.com/rouges78/Rouges-Suite/main/assets/app-icons/wallet-7041d35a.svg"
+      },
+      "id": "budget",
+      "name": "Budget",
+      "notes": [
+        {
+          "en": [
+            "First version, in Italian only. Everything stays on this computer: no account, no cloud, no connection.",
+            "Accounts, movements, transfers, tags and split expenses, with the money other people owe you kept apart from what you really spend.",
+            "Bank statements from CSV files, dropped on the window, pasted or offered as soon as they are downloaded. Nothing is counted twice, and the balance column proves that no row is missing.",
+            "What you can really spend: periodic expenses are set aside month by month, together with savings goals and monthly budgets.",
+            "The balance expected for the next 90 days, on a chart you can bend by hand to try another date or a purchase, and that tells how often it was right.",
+            "Payments sent to your calendar, a backup copy every day and Ctrl+Z on every change."
+          ],
+          "it": [
+            "Prima versione, solo in italiano. Tutto resta su questo computer: nessun account, nessun cloud, nessuna connessione.",
+            "Conti, movimenti, giroconti, tag e spese divise, con i soldi che gli altri ti devono separati da quello che spendi davvero.",
+            "Estratti conto da file CSV, trascinati sulla finestra, incollati o proposti appena scaricati. Niente viene contato due volte, e la colonna del saldo dimostra che non manca nessuna riga.",
+            "Quanto puoi spendere davvero: le spese periodiche si accantonano mese per mese, insieme ai salvadanai e ai budget mensili.",
+            "Il saldo previsto per i prossimi 90 giorni, su un grafico che pieghi a mano per provare un'altra data o un acquisto, e che dice quanto spesso ci ha azzeccato.",
+            "Le scadenze mandate al tuo calendario, una copia di sicurezza al giorno e Ctrl+Z su ogni modifica."
+          ],
+          "version": "0.1.0"
+        }
+      ],
+      "package": {
+        "exe": "RougesBudget.exe",
+        "sha256": "06cd730b7052991d29cb42dd9f402e885bc016f8f50b11e96e5ea8ed56775529",
+        "size": 12322386,
+        "url": "https://github.com/rouges78/Rouges-Suite/releases/download/budget-v0.1.0/budget-0.1.0.zip"
+      },
+      "released": "2026-12-29",
+      "screenshots": [
+        {
+          "caption": {
+            "de": "Die Übersicht: was du ausgeben kannst, der Monat und der erwartete Saldo der nächsten 90 Tage",
+            "en": "The overview: what you can spend, the month and the balance expected for the next 90 days",
+            "es": "El resumen: cuánto puedes gastar, el mes y el saldo previsto para los próximos 90 días",
+            "fr": "La vue d'ensemble : ce que vous pouvez dépenser, le mois et le solde prévu pour les 90 prochains jours",
+            "it": "La panoramica: quanto puoi spendere, il mese e il saldo previsto per i prossimi 90 giorni",
+            "ja": "概要: 使える金額、今月の収支、今後 90 日間の予想残高",
+            "pl": "Przegląd: ile możesz wydać, bieżący miesiąc i saldo przewidywane na najbliższe 90 dni",
+            "pt": "A visão geral: quanto você pode gastar, o mês e o saldo previsto para os próximos 90 dias"
+          },
+          "sha256": "0e09edd0705e09edcbe404e918422d3acfc6e1bc14a670176673fd5d1a73627d",
+          "size": 133388,
+          "url": "https://raw.githubusercontent.com/rouges78/Rouges-Suite/main/assets/screenshots/budget-1-0e09edd0.png"
+        },
+        {
+          "caption": {
+            "de": "Die Prognose: Jeder Punkt ist eine Zahlung, die du auf ein anderes Datum ziehen kannst",
+            "en": "The forecast: each dot is a payment you can drag to another date",
+            "es": "La previsión: cada punto es un pago que puedes arrastrar a otra fecha",
+            "fr": "La prévision : chaque point est un paiement à faire glisser vers une autre date",
+            "it": "La previsione: ogni punto è una scadenza che puoi trascinare su un'altra data",
+            "ja": "予測: 各点は支払いで、別の日付にドラッグできます",
+            "pl": "Prognoza: każdy punkt to płatność, którą możesz przeciągnąć na inną datę",
+            "pt": "A previsão: cada ponto é um pagamento que você pode arrastar para outra data"
+          },
+          "sha256": "bb310318392f695b64bb81f941c514d2a813cf91a28ae1e4dc4f4aa513a6d608",
+          "size": 139158,
+          "url": "https://raw.githubusercontent.com/rouges78/Rouges-Suite/main/assets/screenshots/budget-2-bb310318.png"
+        },
+        {
+          "caption": {
+            "de": "Die Umsätze mit Kategorien, geteilten Ausgaben und dem, was die Bank bestätigt hat",
+            "en": "The movements, with categories, split expenses and what the bank has confirmed",
+            "es": "Los movimientos, con categorías, gastos divididos y lo que el banco ha confirmado",
+            "fr": "Les opérations, avec catégories, dépenses partagées et ce que la banque a confirmé",
+            "it": "I movimenti, con categorie, spese divise e quello che la banca ha confermato",
+            "ja": "取引一覧: カテゴリ、分割した支出、銀行で確認済みの項目",
+            "pl": "Transakcje z kategoriami, podzielonymi wydatkami i tym, co potwierdził bank",
+            "pt": "As movimentações, com categorias, despesas divididas e o que o banco confirmou"
+          },
+          "sha256": "18e3c649242a80f7b9ad554e7ca37d8b951a03f9d4da004e85d6b4c5fe664a19",
+          "size": 175301,
+          "url": "https://raw.githubusercontent.com/rouges78/Rouges-Suite/main/assets/screenshots/budget-3-18e3c649.png"
+        }
+      ],
+      "subtitle": {
+        "de": "Finanzen für dich und die Familie",
+        "en": "Personal and family finance",
+        "es": "Finanzas personales y familiares",
+        "fr": "Finances personnelles et familiales",
+        "it": "Finanza personale e familiare",
+        "ja": "個人と家族の家計管理",
+        "pl": "Finanse osobiste i rodzinne",
+        "pt": "Finanças pessoais e da família"
+      },
+      "version": "0.1.0"
     }
   ],
   "bundles": [
@@ -8259,5 +8479,5 @@
       "version": "0.1.35"
     }
   ],
-  "serial": 384
+  "serial": 385
 }
