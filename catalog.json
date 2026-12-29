@@ -8267,6 +8267,17 @@
       "notes": [
         {
           "en": [
+            "Statements of Crédit Agricole Italia are recognised on their own: import the CSV of the bank as it is.",
+            "Amounts that a bank writes with an apostrophe in front are now read."
+          ],
+          "it": [
+            "Gli estratti di Crédit Agricole Italia vengono riconosciuti da soli: importa il CSV della banca così com'è.",
+            "Ora vengono letti anche gli importi che la banca scrive con un apostrofo davanti."
+          ],
+          "version": "0.1.2"
+        },
+        {
+          "en": [
             "The program file no longer contains the user name of the computer it was built on. The app works as before."
           ],
           "it": [
@@ -8296,9 +8307,9 @@
       ],
       "package": {
         "exe": "RougesBudget.exe",
-        "sha256": "b6f6fde3f3b1f965754b9f31573b2548036037c774209c22434447b2370706e4",
-        "size": 12321665,
-        "url": "https://github.com/rouges78/Rouges-Suite/releases/download/budget-v0.1.1/budget-0.1.1.zip"
+        "sha256": "b20beb7296f25e5f8f72deb94eaa06140279cb3562f87ab3e20fb35a970acdba",
+        "size": 12322321,
+        "url": "https://github.com/rouges78/Rouges-Suite/releases/download/budget-v0.1.2/budget-0.1.2.zip"
       },
       "released": "2026-12-29",
       "screenshots": [
@@ -8358,7 +8369,7 @@
         "pl": "Finanse osobiste i rodzinne",
         "pt": "Finanças pessoais e da família"
       },
-      "version": "0.1.1"
+      "version": "0.1.2"
     }
   ],
   "bundles": [
@@ -8488,5 +8499,5 @@
       "version": "0.1.36"
     }
   ],
-  "serial": 387
+  "serial": 388
 }
