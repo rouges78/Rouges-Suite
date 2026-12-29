@@ -82,7 +82,7 @@ It downloads the same `RougesSetup.exe`, checks its SHA-256 and runs it.
 | <img src="assets/icons/mocap.svg" width="48" alt=""> | **Rouges-MoCap**<br><sub>v0.1.2 · 2026-12-26 · 87 MB</sub> | Motion capture and motion cleanup: opens BVH and SMPL-X / SMPL-H motions, shows them in 3D next to the video, stops feet and hands from sliding, and exports to BVH or GLB for Blender and Unreal Engine, also retargeted onto your own rig. Motion capture from a single video is on its way. |
 | <img src="assets/icons/gamebook.svg" width="48" alt=""> | **Rouges-GamebookStudio**<br><sub>v2.0.2 · 2026-12-26 · 3.5 MB</sub> | Gamebooks and visual novels: write gamebooks with numbered paragraphs linked by choices, see the story as a map, give the reader a character sheet, play the book inside the app and export it to PDF, EPUB or playable HTML. |
 | <img src="assets/icons/calen.svg" width="48" alt=""> | **Rouges-Calen**<br><sub>v0.3.3 · 2026-12-24 · 11 MB</sub> | Calendar with events, tasks, notes, reminders and anniversaries: month, week and agenda views, search, .ics import and export, and Windows notifications even when the window is closed. |
-| <img src="assets/app-icons/wallet-7041d35a.svg" width="48" alt=""> | **Rouges-Budget**<br><sub>v0.1.0 · 2026-12-29 · 12 MB</sub> | Personal and family finance, offline: accounts, budgets, savings and the balance expected for the next 90 days, from CSV bank statements. In Italian only. |
+| <img src="assets/app-icons/wallet-7041d35a.svg" width="48" alt=""> | **Rouges-Budget**<br><sub>v0.1.1 · 2026-12-29 · 12 MB</sub> | Personal and family finance, offline: accounts, budgets, savings and the balance expected for the next 90 days, from CSV bank statements. In Italian only. |
 
 <!-- /apps -->
 

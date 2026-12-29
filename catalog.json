@@ -8267,6 +8267,15 @@
       "notes": [
         {
           "en": [
+            "The program file no longer contains the user name of the computer it was built on. The app works as before."
+          ],
+          "it": [
+            "Il file del programma non contiene più il nome utente del computer su cui è stato compilato. L'app funziona come prima."
+          ],
+          "version": "0.1.1"
+        },
+        {
+          "en": [
             "First version, in Italian only. Everything stays on this computer: no account, no cloud, no connection.",
             "Accounts, movements, transfers, tags and split expenses, with the money other people owe you kept apart from what you really spend.",
             "Bank statements from CSV files, dropped on the window, pasted or offered as soon as they are downloaded. Nothing is counted twice, and the balance column proves that no row is missing.",
@@ -8287,9 +8296,9 @@
       ],
       "package": {
         "exe": "RougesBudget.exe",
-        "sha256": "06cd730b7052991d29cb42dd9f402e885bc016f8f50b11e96e5ea8ed56775529",
-        "size": 12322386,
-        "url": "https://github.com/rouges78/Rouges-Suite/releases/download/budget-v0.1.0/budget-0.1.0.zip"
+        "sha256": "b6f6fde3f3b1f965754b9f31573b2548036037c774209c22434447b2370706e4",
+        "size": 12321665,
+        "url": "https://github.com/rouges78/Rouges-Suite/releases/download/budget-v0.1.1/budget-0.1.1.zip"
       },
       "released": "2026-12-29",
       "screenshots": [
@@ -8349,7 +8358,7 @@
         "pl": "Finanse osobiste i rodzinne",
         "pt": "Finanças pessoais e da família"
       },
-      "version": "0.1.0"
+      "version": "0.1.1"
     }
   ],
   "bundles": [
@@ -8479,5 +8488,5 @@
       "version": "0.1.35"
     }
   ],
-  "serial": 385
+  "serial": 386
 }
