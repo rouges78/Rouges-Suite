@@ -7947,6 +7947,25 @@
       "notes": [
         {
           "en": [
+            "Quick capture reads a start and an end: \"Meeting tomorrow from 3pm to 4pm\", \"9:00-10:30\", also past midnight.",
+            "Search also finds the place, ignores accents and shows the next occurrence of a repeating item first.",
+            "Syncing two PCs puts together different changes to the same item (ticked on one, renamed on the other) instead of making a copy. Update both PCs.",
+            "Syncing and saving no longer lose information added by a newer version of Calen.",
+            "Calen now appears among the apps that open webcal links. If you had turned on \"Open .ics files and webcal links with Calen\", turn it on again from the tray icon's menu.",
+            "Subscribed calendars that have not changed are no longer downloaded again at every start."
+          ],
+          "it": [
+            "La cattura rapida legge inizio e fine: «Riunione domani dalle 15 alle 16», «9:00-10:30», anche oltre la mezzanotte.",
+            "La ricerca trova anche il luogo, ignora gli accenti e mostra per prima la prossima occorrenza degli elementi che si ripetono.",
+            "La sincronizzazione tra due PC unisce le modifiche diverse allo stesso elemento (spuntato su uno, rinominato sull'altro) invece di creare una copia. Aggiorna entrambi i PC.",
+            "Sincronizzando e salvando non si perdono più le informazioni aggiunte da una versione più nuova di Calen.",
+            "Calen compare tra le app che aprono i link webcal. Se avevi acceso «Apri i file .ics e i link webcal con Calen», riaccendila dal menu dell'icona vicino all'orologio.",
+            "I calendari in abbonamento che non sono cambiati non vengono più riscaricati a ogni avvio."
+          ],
+          "version": "0.3.4"
+        },
+        {
+          "en": [
             "The Join and Plan buttons, and those of the preparation steps and shift types, no longer stretch across the whole row.",
             "Quick capture now reads a weekday written with a date, such as \"Friday 15 January\", as that date."
           ],
@@ -8069,24 +8088,15 @@
             "Le impostazioni ora si salvano in modo sicuro: un arresto improvviso non può danneggiarle."
           ],
           "version": "0.2.2"
-        },
-        {
-          "en": [
-            "Safer calendar server sync: your password is only sent to the server you typed, it is never saved unencrypted, and addresses with a user name inside are refused."
-          ],
-          "it": [
-            "Sincronizzazione col server di calendario più sicura: la password va solo al server che hai scritto, non viene mai salvata in chiaro e gli indirizzi con un nome utente dentro sono rifiutati."
-          ],
-          "version": "0.2.1"
         }
       ],
       "package": {
         "exe": "RougesCalen.exe",
-        "sha256": "0c0d802a27c1bb8da9529b865396a140c12bb3246d51ca63247d76e74842cf3d",
-        "size": 11467226,
-        "url": "https://github.com/rouges78/Rouges-Suite/releases/download/calen-v0.3.3/calen-0.3.3.zip"
+        "sha256": "03c072467c23a76047aa6671f7b0c80ac51c201564d1ee7f0ecc25442a0b0bd7",
+        "size": 11558565,
+        "url": "https://github.com/rouges78/Rouges-Suite/releases/download/calen-v0.3.4/calen-0.3.4.zip"
       },
-      "released": "2026-12-24",
+      "released": "2027-01-01",
       "screenshots": [
         {
           "caption": {
@@ -8129,7 +8139,7 @@
         "pl": "Kalendarz i przypomnienia",
         "pt": "Calendário e lembretes"
       },
-      "version": "0.3.3"
+      "version": "0.3.4"
     },
     {
       "accent_dark": "#74c69d",
@@ -8525,5 +8535,5 @@
       "version": "0.1.36"
     }
   ],
-  "serial": 390
+  "serial": 391
 }
